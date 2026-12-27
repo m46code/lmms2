@@ -24,14 +24,11 @@
 
 #include "AudioFileProcessorWaveView.h"
 
-#include "AudioFileProcessor.h"
-#include "AudioFileProcessorView.h"
 #include "Sample.h"
 #include "ConfigManager.h"
 #include "DeprecationHelper.h"
-#include "SampleThumbnailRenderer.h"
+#include "SampleThumbnail.h"
 #include "FontHelper.h"
-#include "lmms_math.h"
 
 
 #include <QPainter>
@@ -86,7 +83,8 @@ AudioFileProcessorWaveView::AudioFileProcessorWaveView(QWidget* parent, int w, i
 	m_isDragging(false),
 	m_reversed(false),
 	m_framesPlayed(0),
-	m_animation(ConfigManager::inst()->value("ui", "animateafp").toInt())
+	m_animation(ConfigManager::inst()->value("ui", "animateafp").toInt()),
+	m_sampleThumbnail(*buf)
 {
 	setFixedSize(w, h);
 	setMouseTracking(true);
@@ -200,7 +198,6 @@ void AudioFileProcessorWaveView::mouseMoveEvent(QMouseEvent * me)
 
 void AudioFileProcessorWaveView::wheelEvent(QWheelEvent * we)
 {
-	if (we->angleDelta().y() == 0) { return; }
 	zoom(we->angleDelta().y() > 0);
 	update();
 }
@@ -349,17 +346,17 @@ void AudioFileProcessorWaveView::updateGraph()
 	QPainter p(&m_graph);
 	p.setPen(QColor(255, 255, 255));
 
-	const auto model = static_cast<AudioFileProcessorView*>(parent())->castModel<AudioFileProcessor>();
-	const auto param = SampleThumbnailRenderer::VisualizationParameters{
-		.cache = model->sampleThumbnailCache(),
-		.rect = m_graph.rect(),
-		.sampleStart = normalizePosition(m_from, m_sample->sampleSize()),
-		.sampleEnd = normalizePosition(m_to, m_sample->sampleSize()),
+	m_sampleThumbnail = SampleThumbnail{*m_sample};
+
+	const auto param = SampleThumbnail::VisualizeParameters{
+		.sampleRect = m_graph.rect(),
 		.amplification = m_sample->amplification(),
+		.sampleStart = static_cast<float>(m_from) / m_sample->sampleSize(),
+		.sampleEnd = static_cast<float>(m_to) / m_sample->sampleSize(),
 		.reversed = m_sample->reversed(),
 	};
 
-	SampleThumbnailRenderer::visualize(p, param);
+	m_sampleThumbnail.visualize(param, p);
 }
 
 void AudioFileProcessorWaveView::zoom(const bool out)

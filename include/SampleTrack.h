@@ -26,7 +26,6 @@
 #define LMMS_SAMPLE_TRACK_H
 
 #include "AudioBusHandle.h"
-#include "MixerChannelLcdModel.h"
 #include "Track.h"
 
 
@@ -95,7 +94,7 @@ public slots:
 private:
 	FloatModel m_volumeModel;
 	FloatModel m_panningModel;
-	MixerChannelLcdModel m_mixerChannelModel;
+	IntModel m_mixerChannelModel;
 	AudioBusHandle m_audioBusHandle;
 	bool m_isPlaying;
 

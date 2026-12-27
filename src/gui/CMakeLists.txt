@@ -36,7 +36,7 @@ SET(LMMS_SRCS
 	gui/ProjectNotes.cpp
 	gui/RowTableView.cpp
 	gui/SampleTrackWindow.cpp
-	gui/SampleThumbnailRenderer.cpp
+	gui/SampleThumbnail.cpp
 	gui/SendButtonIndicator.cpp
 	gui/SideBar.cpp
 	gui/SideBarWidget.cpp
@@ -53,6 +53,16 @@ SET(LMMS_SRCS
 	gui/editors/AutomationEditor.cpp
 	gui/editors/Editor.cpp
 	gui/editors/PatternEditor.cpp
+	gui/editors/MidiSketchDialog.cpp
+	gui/editors/ChannelRackWidget.cpp
+	gui/MediaBrowser.cpp
+	gui/editors/PlaylistWidget.cpp
+	gui/ThemeTweakerDialog.cpp
+	gui/GlobalThemeEditorDialog.cpp
+	gui/ElementThemeEditorDialog.cpp
+	InstrumentPickerDialog.cpp
+	gui/DeviceChainStrip.cpp
+	gui/ReaperFxChainDialog.cpp
 	gui/editors/PianoRoll.cpp
 	gui/editors/PositionLine.cpp
 	gui/editors/Rubberband.cpp

@@ -58,6 +58,7 @@ SET(LMMS_PLUGIN_LIST
 	FreeBoy
 	Patman
 	PeakControllerEffect
+	PitchCraft
 	GigPlayer
 	ReverbSC
 	Sf2Player
@@ -65,9 +66,11 @@ SET(LMMS_PLUGIN_LIST
 	Sid
 	SlewDistortion
 	SlicerT
+	SpectralQ4
 	SpectrumAnalyzer
 	StereoEnhancer
 	StereoMatrix
+	StudioSampler
 	Stk
 	TapTempo
 	VstBase

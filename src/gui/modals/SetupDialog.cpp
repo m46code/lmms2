@@ -32,8 +32,6 @@
 #include <QLineEdit>
 #include <QScrollArea>
 
-#include <algorithm>
-
 #include "AudioEngine.h"
 #include "embed.h"
 #include "Engine.h"
@@ -52,10 +50,12 @@
 #include "AudioAlsaSetupWidget.h"
 #include "AudioDummy.h"
 #include "AudioJack.h"
+#include "AudioOss.h"
 #include "AudioPortAudio.h"
 #include "AudioPulseAudio.h"
 #include "AudioSdl.h"
 #include "AudioSndio.h"
+#include "AudioSoundIo.h"
 
 // Platform-specific midi-interface classes.
 #include "MidiAlsaRaw.h"
@@ -63,6 +63,7 @@
 #include "MidiApple.h"
 #include "MidiDummy.h"
 #include "MidiJack.h"
+#include "MidiOss.h"
 #include "MidiSndio.h"
 #include "MidiWinMM.h"
 
@@ -242,7 +243,7 @@ SetupDialog::SetupDialog(ConfigTab tab_to_open) :
 		m_printNoteLabels, SLOT(toggleNoteLabels(bool)), false);
 	addCheckBox(tr("Show fader ticks"), guiGroupBox, guiGroupLayout,
 		m_showFaderTicks, SLOT(toggleShowFaderTicks(bool)), false);
-	addCheckBox(tr("Use compact track buttons by default"), guiGroupBox, guiGroupLayout,
+	addCheckBox(tr("Enable compact track buttons"), guiGroupBox, guiGroupLayout,
 		m_compactTrackButtons, SLOT(toggleCompactTrackButtons(bool)), true);
 	addCheckBox(tr("Enable one instrument-track-window mode"), guiGroupBox, guiGroupLayout,
 		m_oneInstrumentTrackWindow, SLOT(toggleOneInstrumentTrackWindow(bool)), true);
@@ -526,9 +527,19 @@ SetupDialog::SetupDialog(ConfigTab tab_to_open) :
 			new AudioPortAudioSetupWidget(as_w);
 #endif
 
+#ifdef LMMS_HAVE_SOUNDIO
+	m_audioIfaceSetupWidgets[AudioSoundIo::name()] =
+			new AudioSoundIo::setupWidget(as_w);
+#endif
+
 #ifdef LMMS_HAVE_SDL
 	m_audioIfaceSetupWidgets[AudioSdl::name()] =
 			new AudioSdl::setupWidget(as_w);
+#endif
+
+#ifdef LMMS_HAVE_OSS
+	m_audioIfaceSetupWidgets[AudioOss::name()] =
+			new AudioOss::setupWidget(as_w);
 #endif
 
 #ifdef LMMS_HAVE_SNDIO
@@ -588,7 +599,7 @@ SetupDialog::SetupDialog(ConfigTab tab_to_open) :
 
 	auto setSampleRate = [this, sampleRateLabel](int sampleRate)
 	{	
-		const auto it = std::ranges::find(SUPPORTED_SAMPLERATES, sampleRate);
+		const auto it = std::find(SUPPORTED_SAMPLERATES.begin(), SUPPORTED_SAMPLERATES.end(), sampleRate);
 		const auto index = it == SUPPORTED_SAMPLERATES.end() ? 0 : std::distance(SUPPORTED_SAMPLERATES.begin(), it);
 
 		m_sampleRate = SUPPORTED_SAMPLERATES[index];
@@ -692,6 +703,11 @@ SetupDialog::SetupDialog(ConfigTab tab_to_open) :
 #ifdef LMMS_HAVE_JACK
 	m_midiIfaceSetupWidgets[MidiJack::name()] =
 			MidiSetupWidget::create<MidiJack>(ms_w);
+#endif
+
+#ifdef LMMS_HAVE_OSS
+	m_midiIfaceSetupWidgets[MidiOss::name()] =
+			MidiSetupWidget::create<MidiOss>(ms_w);
 #endif
 
 #ifdef LMMS_HAVE_SNDIO

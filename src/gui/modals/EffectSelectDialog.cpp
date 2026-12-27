@@ -81,18 +81,18 @@ EffectSelectDialog::EffectSelectDialog(QWidget* parent) :
 	m_sourceModel.setHorizontalHeaderItem(0, new QStandardItem(tr("Name")));
 	m_sourceModel.setHorizontalHeaderItem(1, new QStandardItem(tr("Type")));
 	int row = 0;
-	for (const auto& key : m_effectKeys)
+	for (EffectKeyList::ConstIterator it = m_effectKeys.begin(); it != m_effectKeys.end(); ++it)
 	{
 		QString name;
 		QString type;
-		if (key.desc->subPluginFeatures)
+		if (it->desc->subPluginFeatures)
 		{
-			name = key.displayName();
-			type = key.desc->displayName;
+			name = it->displayName();
+			type = it->desc->displayName;
 		}
 		else
 		{
-			name = key.desc->displayName;
+			name = it->desc->displayName;
 			type = "LMMS";
 		}
 		m_sourceModel.setItem(row, 0, new QStandardItem(name));

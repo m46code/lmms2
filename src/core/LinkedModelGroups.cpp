@@ -128,7 +128,7 @@ void LinkedModelGroup::clearModels()
 
 bool LinkedModelGroup::containsModel(const QString &name) const
 {
-	return m_models.contains(name.toStdString());
+	return m_models.find(name.toStdString()) != m_models.end();
 }
 
 

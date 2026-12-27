@@ -43,11 +43,15 @@ const std::array<ProjectRenderer::FileEncodeDevice, 5> ProjectRenderer::fileEnco
 {
 
 	FileEncodeDevice{ ProjectRenderer::ExportFileFormat::Wave,
-		QT_TR_NOOP("WAV (*.wav)"), ".wav", &AudioFileWave::getInst},
+		QT_TRANSLATE_NOOP( "ProjectRenderer", "WAV (*.wav)" ),
+					".wav", &AudioFileWave::getInst },
 	FileEncodeDevice{ ProjectRenderer::ExportFileFormat::Flac,
-		QT_TR_NOOP("FLAC (*.flac)"), ".flac", &AudioFileFlac::getInst},
+		QT_TRANSLATE_NOOP("ProjectRenderer", "FLAC (*.flac)"),
+		".flac",
+		&AudioFileFlac::getInst
+	},
 	FileEncodeDevice{ ProjectRenderer::ExportFileFormat::Ogg,
-		QT_TR_NOOP("OGG (*.ogg)"),
+		QT_TRANSLATE_NOOP( "ProjectRenderer", "OGG (*.ogg)" ),
 					".ogg",
 #ifdef LMMS_HAVE_OGGVORBIS
 					&AudioFileOgg::getInst
@@ -55,8 +59,8 @@ const std::array<ProjectRenderer::FileEncodeDevice, 5> ProjectRenderer::fileEnco
 					nullptr
 #endif
 									},
-	FileEncodeDevice{ProjectRenderer::ExportFileFormat::MP3,
-		QT_TR_NOOP("MP3 (*.mp3)"),
+	FileEncodeDevice{ ProjectRenderer::ExportFileFormat::MP3,
+		QT_TRANSLATE_NOOP( "ProjectRenderer", "MP3 (*.mp3)" ),
 					".mp3",
 #ifdef LMMS_HAVE_MP3LAME
 					&AudioFileMP3::getInst
@@ -214,7 +218,7 @@ void ProjectRenderer::updateConsoleProgress()
 	prog[cols] = 0;
 
 	const auto activity = "|/-\\";
-	std::ranges::fill(buf, 0);
+	std::fill(buf.begin(), buf.end(), 0);
 	std::snprintf(buf.data(), buf.size(), "\r|%s|    %3d%%   %c  ", prog.data(), m_progress,
 							activity[rot] );
 	rot = ( rot+1 ) % 4;

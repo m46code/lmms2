@@ -183,23 +183,18 @@ struct Audio : public VisitablePort<Audio, PortBase>
 {
 	Audio(std::size_t bufferSize, bool isSidechain);
 
-	//! @brief Copy buffer passed by LMMS into our ports
-	//! @param lmmsBuf The buffer to copy from
+	//! Copy buffer passed by LMMS into our ports
 	//! @param channel channel index into each sample frame
-	//! @param frames The length of the buffer @p lmmsBuf
-	void copyBuffersFromCore(const SampleFrame* lmmsBuf, unsigned channel, f_cnt_t frames);
-
-	//! @brief Add buffer passed by LMMS into our ports, and halve the result
-	//! @param lmmsBuf The buffer to average from
+	void copyBuffersFromCore(const SampleFrame* lmmsBuf,
+		unsigned channel, f_cnt_t frames);
+	//! Add buffer passed by LMMS into our ports, and halve the result
 	//! @param channel channel index into each sample frame
-	//! @param frames The length of the buffer @p lmmsBuf
-	void averageWithBuffersFromCore(const SampleFrame* lmmsBuf, unsigned channel, f_cnt_t frames);
-
-	//! @brief Copy our ports into buffers passed by LMMS
-	//! @param lmmsBuf The buffer to copy into
+	void averageWithBuffersFromCore(const SampleFrame* lmmsBuf,
+		unsigned channel, f_cnt_t frames);
+	//! Copy our ports into buffers passed by LMMS
 	//! @param channel channel index into each sample frame
-	//! @param frames The length of the buffer @p lmmsBuf
-	void copyBuffersToCore(SampleFrame* lmmsBuf, unsigned channel, f_cnt_t frames) const;
+	void copyBuffersToCore(SampleFrame* lmmsBuf,
+		unsigned channel, f_cnt_t frames) const;
 
 	bool isSideChain() const { return m_sidechain; }
 	bool isOptional() const { return m_optional; }
@@ -207,7 +202,8 @@ struct Audio : public VisitablePort<Audio, PortBase>
 	std::size_t bufferSize() const { return m_buffer.size(); }
 
 private:
-	std::vector<float> m_buffer; //!< The buffer where Lv2 reads/writes the data from/to
+	//! the buffer where Lv2 reads/writes the data from/to
+	std::vector<float> m_buffer;
 	bool m_sidechain;
 
 	// the only case when data of m_buffer may be referenced:

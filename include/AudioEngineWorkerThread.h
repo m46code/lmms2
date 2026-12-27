@@ -110,7 +110,7 @@ public:
 
 
 private:
-	void run() noexcept override;
+	void run() override;
 
 	static JobQueue globalJobQueue;
 	static QWaitCondition * queueReadyWaitCond;

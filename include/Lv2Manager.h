@@ -133,15 +133,16 @@ public:
 
 	static bool pluginIsUnstable(const char* pluginUri)
 	{
-		return unstablePlugins.contains(pluginUri);
+		return unstablePlugins.find(pluginUri) != unstablePlugins.end();
 	}
 	static bool pluginIsOnlyUsefulWithUi(const char* pluginUri)
 	{
-		return pluginsOnlyUsefulWithUi.contains(pluginUri);
+		return pluginsOnlyUsefulWithUi.find(pluginUri) != pluginsOnlyUsefulWithUi.end();
 	}
 	static bool pluginIsUnstableWithBuffersizeLessEqual32(const char* pluginUri)
 	{
-		return unstablePluginsBuffersizeLessEqual32.contains(pluginUri);
+		return unstablePluginsBuffersizeLessEqual32.find(pluginUri) !=
+			unstablePluginsBuffersizeLessEqual32.end();
 	}
 
 	//! Whether the user generally wants a UI (and we generally support that)

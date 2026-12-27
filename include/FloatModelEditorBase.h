@@ -155,7 +155,7 @@ protected:
 
 	const SimpleTextFloat& textFloat() const { return *s_textFloat; }
 
-	virtual void setPosition(const QPoint & p);
+	void setPosition(const QPoint & p);
 
 	inline float pageSize() const
 	{

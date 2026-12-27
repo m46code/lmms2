@@ -262,7 +262,7 @@ PatmanInstrument::LoadError PatmanInstrument::loadPatch(
 			fclose( fd ); \
 			return( LoadError::IO ); \
 		} \
-		x = byteswapIfBE<unsigned short>(tmpshort);
+		x = (unsigned short)swap16IfBE( tmpshort );
 
 #define READ_LONG( x ) \
 		if ( fread( &x, 4, 1, fd ) != 1 ) \
@@ -270,7 +270,7 @@ PatmanInstrument::LoadError PatmanInstrument::loadPatch(
 			fclose( fd ); \
 			return( LoadError::IO ); \
 		} \
-		x = byteswapIfBE<unsigned int>(x);
+		x = (unsigned)swap32IfBE( x );
 
 		// skip wave name, fractions
 		SKIP_BYTES( 7 + 1 );
@@ -311,7 +311,7 @@ PatmanInstrument::LoadError PatmanInstrument::loadPatch(
 					fclose( fd );
 					return( LoadError::IO );
 				}
-				sample = byteswapIfBE(sample);
+				sample = swap16IfBE( sample );
 				if( modes & MODES_UNSIGNED )
 				{
 					sample ^= 0x8000;

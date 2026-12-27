@@ -53,7 +53,7 @@ protected:
 	Knob * m_amountKnob;
 	Knob * m_attackKnob;
 	Knob * m_decayKnob;
-	Knob * m_thresholdKnob;
+	Knob * m_tresholdKnob;
 	LedCheckBox * m_muteLed;
 
 	LedCheckBox * m_absLed;

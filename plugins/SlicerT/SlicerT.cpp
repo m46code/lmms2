@@ -31,7 +31,6 @@
 #include "Engine.h"
 #include "InstrumentTrack.h"
 #include "PathUtil.h"
-#include "SampleCache.h"
 #include "SlicerTView.h"
 #include "Song.h"
 #include "embed.h"
@@ -307,18 +306,7 @@ std::vector<Note> SlicerT::getMidi()
 
 void SlicerT::updateFile(QString file)
 {
-	const auto path = PathUtil::stringToPath(file);
-
-	// TODO: Return an error value back to the caller (via std::expected or our own polyfill)
-	auto buffer = SampleCache::instance().fetchBuffer(path);
-	if (!buffer) { return; }
-
-	// TODO: Return an error value back to the caller (via std::expected or our own polyfill)
-	auto thumbnailCache = SampleCache::instance().fetchThumbnailCache(path);
-	if (!thumbnailCache) { return; }
-
-	m_originalSample = Sample{std::move(buffer)};
-	m_sampleThumbnailCache = std::move(thumbnailCache);
+	if (auto buffer = SampleBuffer::fromFile(file)) { m_originalSample = Sample(std::move(buffer)); }
 
 	findBPM();
 	findSlices();
@@ -361,22 +349,10 @@ void SlicerT::loadSettings(const QDomElement& element)
 {
 	if (auto srcFile = element.attribute("src"); !srcFile.isEmpty())
 	{
-		const auto path = PathUtil::stringToPath(srcFile);
-
-		if (std::filesystem::exists(path))
+		if (QFileInfo(PathUtil::toAbsolute(srcFile)).exists())
 		{
-			auto buffer = SampleCache::instance().fetchBuffer(path);
-			auto sampleThumbnailCache = SampleCache::instance().fetchThumbnailCache(path);
-
-			if (buffer && sampleThumbnailCache)
-			{
-				m_originalSample = Sample{std::move(buffer)};
-				m_sampleThumbnailCache = std::move(sampleThumbnailCache);
-			}
-			else
-			{
-				Engine::getSong()->collectError(tr("Failed to load sample: %1").arg(srcFile));
-			}
+			auto buffer = SampleBuffer::fromFile(srcFile);
+			m_originalSample = Sample(std::move(buffer));
 		}
 		else
 		{
@@ -387,8 +363,7 @@ void SlicerT::loadSettings(const QDomElement& element)
 	else if (auto sampleData = element.attribute("sampledata"); !sampleData.isEmpty())
 	{
 		auto buffer = SampleBuffer::fromBase64(sampleData);
-		m_originalSample = Sample{std::move(buffer)};
-		m_sampleThumbnailCache = std::make_shared<const SampleThumbnailCache>(m_originalSample.buffer());
+		m_originalSample = Sample(std::move(buffer));
 	}
 
 	if (!element.attribute("totalSlices").isEmpty())

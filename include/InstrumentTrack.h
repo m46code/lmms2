@@ -26,6 +26,7 @@
 #ifndef LMMS_INSTRUMENT_TRACK_H
 #define LMMS_INSTRUMENT_TRACK_H
 
+
 #include "AudioBusHandle.h"
 #include "InstrumentFunctions.h"
 #include "InstrumentSoundShaping.h"
@@ -33,11 +34,11 @@
 #include "Midi.h"
 #include "MidiEventProcessor.h"
 #include "MidiPort.h"
-#include "MixerChannelLcdModel.h"
 #include "NotePlayHandle.h"
 #include "Piano.h"
 #include "Plugin.h"
 #include "Track.h"
+
 
 namespace lmms
 {
@@ -173,24 +174,10 @@ public:
 	}
 
 	bool keyRangeImport() const;
-
-	//! @brief Check if there is a valid mapping for the given key and it is within defined of range.
 	bool isKeyMapped(int key) const;
-
-	//! @brief Return first mapped key, based on currently selected keymap or user selection.
-	//! @return Number ranging from 0 to NumKeys -1
 	int firstKey() const;
-
-	//! @brief Return last mapped key, based on currently selected keymap or user selection.
-	//! @return Number ranging from 0 to NumKeys -1
 	int lastKey() const;
-
-	//! @brief Return base key number, based on currently selected keymap or user selection.
-	//! @return Number ranging from 0 to NumKeys -1
 	int baseNote() const;
-
-	//! @brief Return frequency assigned to the base key, based on currently selected keymap.
-	//! @return Frequency in Hz
 	float baseFreq() const;
 
 	Piano *pianoModel()
@@ -250,9 +237,7 @@ public:
 	
 	void replaceInstrument(DataFile dataFile);
 
-	//! @brief Automatically assign a midi controller to this track, based on the midiautoassign setting
-	//! @param assign Set to true to connect the midi device, set to false to disconnect
-	void autoAssignMidiDevice(bool assign);
+	void autoAssignMidiDevice( bool );
 
 	//! Returns a non-owning pointer to the model for the knob at the given index in the track's MIDI CC rack
 	FloatModel* midiCCModel(int index) const { return m_midiCCModel[index].get(); }
@@ -279,6 +264,7 @@ protected slots:
 	void updatePitch();
 	void updatePitchRange();
 	void updateMixerChannel();
+
 
 private:
 	void processCCEvent(int controller);
@@ -313,7 +299,7 @@ private:
 
 	FloatModel m_pitchModel;
 	IntModel m_pitchRangeModel;
-	MixerChannelLcdModel m_mixerChannelModel;
+	IntModel m_mixerChannelModel;
 	BoolModel m_useMasterPitchModel;
 
 	Instrument * m_instrument;

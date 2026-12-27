@@ -204,7 +204,7 @@ void MidiWinMM::handleInputEvent( HMIDIIN hm, DWORD ev )
 	}
 
 	const MidiPortList & l = m_inputSubs[d];
-	for (auto port : l)
+	for (MidiPortList::ConstIterator it = l.begin(); it != l.end(); ++it)
 	{
 		switch (cmdtype)
 		{
@@ -214,11 +214,11 @@ void MidiWinMM::handleInputEvent( HMIDIIN hm, DWORD ev )
 			case MidiControlChange:
 			case MidiProgramChange:
 			case MidiChannelPressure:
-				port->processInEvent(MidiEvent(cmdtype, chan, par1, par2 & 0xff, &hm));
+				(*it)->processInEvent(MidiEvent(cmdtype, chan, par1, par2 & 0xff, &hm));
 				break;
 
 			case MidiPitchBend:
-				port->processInEvent(MidiEvent(cmdtype, chan, par1 + par2 * 128, 0, &hm));
+				(*it)->processInEvent(MidiEvent(cmdtype, chan, par1 + par2 * 128, 0, &hm));
 				break;
 
 			default:

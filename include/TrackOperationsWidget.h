@@ -36,42 +36,24 @@ class AutomatableButton;
 class TrackGrip;
 class TrackView;
 
-//! @brief The grip and the mute/solo buttons of a track.
 class TrackOperationsWidget : public QWidget
 {
 	Q_OBJECT
 public:
-
-	//! @brief Create a new TrackOperationsWidget
-	//! @param parent The TrackView to contain this widget
-	TrackOperationsWidget(TrackView* parent);
-
+	TrackOperationsWidget( TrackView * parent );
 	~TrackOperationsWidget() override = default;
 
 	TrackGrip* getTrackGrip() const { return m_trackGrip; }
 
 protected:
-	//! @brief Repaint the trackOperationsWidget
-	//!
-	//! Only things that's done for now is to paint the background with the brush of the window from the palette.
-	void paintEvent(QPaintEvent* pe) override;
-
-	//! @brief Show a message box warning the user that this track is about to be closed
+	void paintEvent( QPaintEvent * pe ) override;
 	bool confirmRemoval();
 
 
 private slots:
-	void cloneTrack();  //!< Clone this track
-	void removeTrack(); //!< Remove this track from the track list
-
-	//! @brief Update the trackOperationsWidget context menu
-	//!
-	//! For all track types, we have the Clone and Remove options.
-	//! For instrument-tracks we also offer the MIDI-control-menu
-	//! For automation tracks, extra options: turn on/off recording on all Clips (same should be added for sample tracks
-	//! when sampletrack recording is implemented)
+	void cloneTrack();
+	void removeTrack();
 	void updateMenu();
-
 	void selectTrackColor();
 	void randomizeTrackColor();
 	void resetTrackColor();
@@ -79,7 +61,7 @@ private slots:
 	void toggleRecording(bool on);
 	void recordingOn();
 	void recordingOff();
-	void clearTrack(); //!< Clears all Clips from the track
+	void clearTrack();
 
 private:
 	TrackView * m_trackView;
@@ -93,7 +75,8 @@ private:
 
 signals:
 	void trackRemovalScheduled( lmms::gui::TrackView * t );
-};
+
+} ;
 
 
 } // namespace lmms::gui

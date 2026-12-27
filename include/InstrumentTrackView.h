@@ -89,10 +89,7 @@ private slots:
 	void midiOutSelected();
 	void midiConfigChanged();
 
-	//! @brief Assign a specific mixer Channel for this track
-	void assignMixerLine(int channelIndex);
-
-	//! @brief Create and assign a new mixer Channel for this track
+	void assignMixerLine( int channelIndex );
 	void createMixerLine();
 
 	void handleConfigChange(QString cls, QString attr, QString value);

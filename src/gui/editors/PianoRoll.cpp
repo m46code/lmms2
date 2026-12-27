@@ -63,6 +63,7 @@
 #include "lmms_math.h"
 #include "MainWindow.h"
 #include "MidiClip.h"
+#include "MidiSketchDialog.h"
 #include "PatternStore.h"
 #include "PianoView.h"
 #include "PositionLine.h"
@@ -106,26 +107,23 @@ const int PR_TOP_MARGIN = 18;
 const int PR_RIGHT_MARGIN = SCROLLBAR_SIZE;
 
 
-//! @brief Width of area used for resizing (the grip at the end of a note)
+//! Width of area used for resizing (the grip at the end of a note)
 constexpr int RESIZE_GRIP_WIDTH = 9;
-
-//! @brief The maximum fraction of the note width that the resize grip is allowed to take up
+//! The maximum fraction of the note width that the resize grip is allowed to take up
 constexpr float RESIZE_GRIP_MAX_WIDTH_FRACTION = 0.25f;
 
-//! @brief Width of line for setting volume/panning of note
-constexpr int NOTE_EDIT_LINE_WIDTH = 3;
+// width of line for setting volume/panning of note
+const int NOTE_EDIT_LINE_WIDTH = 3;
 
-//! @brief Key where to start
-constexpr int INITIAL_START_KEY = Octave::Octave_4 + Key::C;
+// key where to start
+const int INITIAL_START_KEY = Octave::Octave_4 + Key::C;
 
-//! @brief Number of each note to provide in quantization and note lengths
-constexpr int NUM_EVEN_LENGTHS = 6;
+// number of each note to provide in quantization and note lengths
+const int NUM_EVEN_LENGTHS = 6;
+const int NUM_TRIPLET_LENGTHS = 5;
 
-//! @brief Number of each note to provide in quantization and note lengths
-constexpr int NUM_TRIPLET_LENGTHS = 5;
-
-//! @brief Radius of the automation node circles which appear when pitchbending a note
-constexpr int DETUNING_HANDLE_RADIUS = 3;
+// Radius of the automation node circles which appear when pitchbending a note
+const int DETUNING_HANDLE_RADIUS = 3;
 
 SimpleTextFloat * PianoRoll::s_textFloat = nullptr;
 
@@ -354,10 +352,6 @@ PianoRoll::PianoRoll() :
 	// Set up note length model
 	m_noteLenModel.addItem( tr( "Last note" ),
 					std::make_unique<PixmapLoader>( "edit_draw" ) );
-
-	m_noteLenModel.addItem(tr("Draw (Shift+Click)"),
-					std::make_unique<PixmapLoader>("edit_draw"));
-
 	const auto pixmaps = std::array<std::string, 11>{"whole", "half", "quarter", "eighth",
 						"sixteenth", "thirtysecond", "triplethalf",
 						"tripletquarter", "tripleteighth",
@@ -533,9 +527,10 @@ void PianoRoll::markSemiTone(SemiToneMarkerAction i, bool fromMenu)
 			break;
 		case SemiToneMarkerAction::MarkCurrentSemiTone:
 		{
-			if (auto it = std::ranges::find(m_markedSemiTones, key); it != m_markedSemiTones.end())
+			QList<int>::iterator it = std::find( m_markedSemiTones.begin(), m_markedSemiTones.end(), key );
+			if( it != m_markedSemiTones.end() )
 			{
-				m_markedSemiTones.erase(it);
+				m_markedSemiTones.erase( it );
 			}
 			else
 			{
@@ -550,9 +545,11 @@ void PianoRoll::markSemiTone(SemiToneMarkerAction i, bool fromMenu)
 			if ( m_markedSemiTones.contains(key) )
 			{
 				// lets erase all of the ones that match this by octave
+				QList<int>::iterator i;
 				for (int octave : aok)
 				{
-					if (auto i = std::ranges::find(m_markedSemiTones, octave); i != m_markedSemiTones.end())
+					i = std::find(m_markedSemiTones.begin(), m_markedSemiTones.end(), octave);
+					if (i != m_markedSemiTones.end())
 					{
 						m_markedSemiTones.erase(i);
 					}
@@ -673,8 +670,8 @@ void PianoRoll::glueNotes()
 		m_midiClip->addJournalCheckPoint();
 
 		// Sort notes on key and then pos.
-		std::ranges::sort(selectedNotes,
-			[](const Note* note, const Note* compareNote)
+		std::sort(selectedNotes.begin(), selectedNotes.end(),
+			[](const Note * note, const Note * compareNote) -> bool
 			{
 				if (note->key() == compareNote->key())
 				{
@@ -738,11 +735,11 @@ void PianoRoll::fitNoteLengths(bool fill)
 	}
 	else if (!fill)
 	{
-		std::ranges::sort(notes, Note::lessThan);
+		std::sort(notes.begin(), notes.end(), Note::lessThan);
 	}
 	if (fill)
 	{
-		std::ranges::sort(notes, {}, [](Note* n) { return n->endPos(); });
+		std::sort(notes.begin(), notes.end(), [](Note* n1, Note* n2) { return n1->endPos() < n2->endPos(); });
 	}
 
 	int length;
@@ -810,6 +807,216 @@ void PianoRoll::reverseNotes()
 	update();
 	getGUI()->songEditor()->update();
 	Engine::getSong()->setModified();
+}
+
+void PianoRoll::openMidiSketch()
+{
+	if (!hasValidMidiClip()) { return; }
+
+	auto mapLmmsScale = [](const QString& name) -> midisketch::ScaleType {
+		const QString lower = name.toLower();
+		if (lower.contains("harmonic minor")) { return midisketch::ScaleType::HarmonicMinor; }
+		if (lower.contains("melodic minor")) { return midisketch::ScaleType::MelodicMinor; }
+		if (lower.contains("pentatonic") && lower.contains("minor")) { return midisketch::ScaleType::MinorPentatonic; }
+		if (lower.contains("pentatonic") && lower.contains("major")) { return midisketch::ScaleType::MajorPentatonic; }
+		if (lower.contains("blues")) { return midisketch::ScaleType::Blues; }
+		if (lower.contains("dorian")) { return midisketch::ScaleType::Dorian; }
+		if (lower.contains("phrygian")) { return midisketch::ScaleType::Phrygian; }
+		if (lower.contains("lydian")) { return midisketch::ScaleType::Lydian; }
+		if (lower.contains("mixolydian")) { return midisketch::ScaleType::Mixolydian; }
+		if (lower.contains("major")) { return midisketch::ScaleType::Major; }
+		if (lower.contains("chromatic")) { return midisketch::ScaleType::Chromatic; }
+		return midisketch::ScaleType::NaturalMinor;
+	};
+
+	const int initialRoot = (m_keyModel.value() > 0) ? ((m_keyModel.value() - 1) % 12) : 0;
+	const auto initialScale = mapLmmsScale(m_scaleModel.currentText());
+
+	auto* dialog = new MidiSketchDialog(initialRoot, initialScale, isSelection(), this);
+	dialog->setAttribute(Qt::WA_DeleteOnClose);
+
+	auto toSketchNotes = [](const NoteVector& src) {
+		std::vector<midisketch::SketchNote> out;
+		out.reserve(src.size());
+		for (const Note* n : src)
+		{
+			out.push_back(midisketch::SketchNote{
+				static_cast<int>(n->pos()),
+				static_cast<int>(n->length()),
+				n->key(),
+				static_cast<int>(n->getVolume()),
+				static_cast<int>(n->getPanning())
+			});
+		}
+		return out;
+	};
+
+	auto commitGeneratedNotes = [this](const std::vector<midisketch::SketchNote>& generated,
+									midisketch::ApplyMode applyMode) {
+		if (!hasValidMidiClip() || generated.empty()) { return; }
+		m_midiClip->addJournalCheckPoint();
+
+		NoteVector selected = getSelectedNotes();
+		int offsetTick = 0;
+
+		if (applyMode == midisketch::ApplyMode::ReplaceClip)
+		{
+			m_midiClip->clearNotes();
+		}
+		else if (applyMode == midisketch::ApplyMode::ReplaceSelection && !selected.empty())
+		{
+			auto bounds = boundsForNotes(selected);
+			if (bounds.has_value())
+			{
+				offsetTick = static_cast<int>(bounds->start);
+			}
+			for (Note* n : selected)
+			{
+				m_midiClip->removeNote(n);
+			}
+		}
+
+		for (const auto& sn : generated)
+		{
+			Note newNote(
+				TimePos(std::max(1, sn.length)),
+				TimePos(std::max(0, sn.pos + offsetTick)),
+				midisketch::clampMidiKey(sn.key),
+				static_cast<volume_t>(midisketch::clampVolume(sn.volume)),
+				static_cast<panning_t>(std::clamp(sn.panning, -100, 100))
+			);
+			m_midiClip->addNote(newNote, false);
+		}
+
+		m_midiClip->rearrangeAllNotes();
+		m_midiClip->updateLength();
+		update();
+		getGUI()->songEditor()->update();
+		Engine::getSong()->setModified();
+	};
+
+	auto applyTransform = [this, &toSketchNotes](auto&& transformFn) {
+		if (!hasValidMidiClip()) { return; }
+		const NoteVector selected = getSelectedNotes();
+		const bool hadSelection = !selected.empty();
+		const NoteVector target = hadSelection ? selected : m_midiClip->notes();
+		if (target.empty()) { return; }
+
+		m_midiClip->addJournalCheckPoint();
+		auto sketch = toSketchNotes(target);
+		transformFn(sketch);
+
+		if (hadSelection)
+		{
+			for (Note* n : selected)
+			{
+				m_midiClip->removeNote(n);
+			}
+		}
+		else
+		{
+			m_midiClip->clearNotes();
+		}
+
+		for (const auto& sn : sketch)
+		{
+			Note newNote(
+				TimePos(std::max(1, sn.length)),
+				TimePos(std::max(0, sn.pos)),
+				midisketch::clampMidiKey(sn.key),
+				static_cast<volume_t>(midisketch::clampVolume(sn.volume)),
+				static_cast<panning_t>(std::clamp(sn.panning, -100, 100))
+			);
+			if (hadSelection)
+			{
+				newNote.setSelected(true);
+			}
+			m_midiClip->addNote(newNote, false);
+		}
+
+		m_midiClip->rearrangeAllNotes();
+		m_midiClip->updateLength();
+		update();
+		getGUI()->songEditor()->update();
+		Engine::getSong()->setModified();
+	};
+
+	connect(dialog, &MidiSketchDialog::generateChordsRequested, this,
+		[commitGeneratedNotes](const midisketch::ChordProgressionParams& params, midisketch::ApplyMode applyMode) {
+			const auto notes = midisketch::generateChordProgression(params, TimePos::ticksPerBar());
+			commitGeneratedNotes(notes, applyMode);
+		});
+
+	connect(dialog, &MidiSketchDialog::generateMelodyRequested, this,
+		[this, toSketchNotes, commitGeneratedNotes](const midisketch::MelodySketchParams& params,
+													 bool followClipChords,
+													 midisketch::ApplyMode applyMode) {
+			std::vector<midisketch::SketchNote> guide;
+			if (followClipChords && hasValidMidiClip())
+			{
+				guide = toSketchNotes(m_midiClip->notes());
+			}
+			const auto notes = midisketch::generateMelodySketch(params, guide, TimePos::ticksPerBar());
+			commitGeneratedNotes(notes, applyMode);
+		});
+
+	connect(dialog, &MidiSketchDialog::humanizeRequested, this,
+		[applyTransform](const midisketch::HumanizeParams& params) {
+			applyTransform([params](std::vector<midisketch::SketchNote>& sketch) {
+				midisketch::humanizeNotes(sketch, params);
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::chopRequested, this,
+		[applyTransform](midisketch::ChopDivision div) {
+			applyTransform([div](std::vector<midisketch::SketchNote>& sketch) {
+				sketch = midisketch::chopNotes(sketch, div, TimePos::ticksPerBar());
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::invertRequested, this,
+		[applyTransform](int rootPc, midisketch::ScaleType scale) {
+			applyTransform([rootPc, scale](std::vector<midisketch::SketchNote>& sketch) {
+				if (sketch.empty()) { return; }
+				int sum = 0;
+				for (const auto& n : sketch) { sum += n.key; }
+				const int anchor = sum / static_cast<int>(sketch.size());
+				midisketch::invertNotes(sketch, anchor, rootPc, scale);
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::retrogradeRequested, this,
+		[applyTransform]() {
+			applyTransform([](std::vector<midisketch::SketchNote>& sketch) {
+				midisketch::retrogradeNotes(sketch);
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::legatoRequested, this,
+		[this, applyTransform]() {
+			const int endTick = hasValidMidiClip() ? static_cast<int>(m_midiClip->length()) : -1;
+			applyTransform([endTick](std::vector<midisketch::SketchNote>& sketch) {
+				midisketch::legatoNotes(sketch, endTick);
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::randomizeVelocityRequested, this,
+		[applyTransform](int minVol, int maxVol, uint32_t seed) {
+			applyTransform([minVol, maxVol, seed](std::vector<midisketch::SketchNote>& sketch) {
+				midisketch::randomizeVelocity(sketch, minVol, maxVol, seed);
+			});
+		});
+
+	connect(dialog, &MidiSketchDialog::octaveBounceRequested, this,
+		[applyTransform](float probability, int deltaOctaves, uint32_t seed) {
+			applyTransform([probability, deltaOctaves, seed](std::vector<midisketch::SketchNote>& sketch) {
+				midisketch::octaveBounce(sketch, probability, deltaOctaves, seed);
+			});
+		});
+
+	dialog->show();
+	dialog->raise();
+	dialog->activateWindow();
 }
 
 
@@ -1850,25 +2057,13 @@ void PianoRoll::mousePressEvent(QMouseEvent * me )
 					// the mouse.  We do this here instead of in note.quantized
 					// because live notes should still be quantized at the half.
 					TimePos note_pos( pos_ticks - ( quantization() / 2 ) );
-
-					bool drawingNote = false;
-					if ((me->modifiers() & Qt::ShiftModifier) || (newNoteLen() == -1))
-					{
-						// Draw note instead of placing
-						drawingNote = true;
-					}
-
-					TimePos note_len = drawingNote ? TimePos(0, quantization()) : newNoteLen();
-
-					m_minResizeLen = 1;
+					TimePos note_len( newNoteLen() );
 
 					Note new_note( note_len, note_pos, key_num );
 					new_note.setSelected( true );
 					new_note.setPanning( m_lastNotePanning );
 					new_note.setVolume( m_lastNoteVolume );
 					created_new_note = m_midiClip->addNote( new_note );
-
-					if (drawingNote) { m_drawingNewNote = created_new_note; }
 
 					const InstrumentFunctionNoteStacking::Chord & chord = InstrumentFunctionNoteStacking::ChordTable::getInstance()
 						.getChordByName( m_chordModel.currentText() );
@@ -1976,8 +2171,8 @@ void PianoRoll::mousePressEvent(QMouseEvent * me )
 						m_midiClip->addJournalCheckPoint();
 					}
 
-					// Otherwise : If note is being drawn resize it ; Else move it
-					m_action = m_drawingNewNote ? Action::ResizeNote : Action::MoveNote;
+					// otherwise move it
+					m_action = Action::MoveNote;
 
 					// set move-cursor
 					setCursor( Qt::SizeAllCursor );
@@ -2380,8 +2575,6 @@ void PianoRoll::computeSelectedNotes(bool shift)
 
 void PianoRoll::mouseReleaseEvent( QMouseEvent * me )
 {
-	m_drawingNewNote = nullptr; // Stop drawing new note if doing so
-
 	bool mustRepaint = false;
 
 	s_textFloat->hide();
@@ -2997,7 +3190,7 @@ void PianoRoll::setupSelectedChords()
 		if (note->pos() >= maxTime && maxTime != -1)
 		{
 			// Sort the notes by key before adding the chord to the vector
-			std::ranges::sort(currentChord, {}, &Note::key);
+			std::sort(currentChord.begin(), currentChord.end(), [](Note* a, Note* b){ return a->key() < b->key(); });
 			m_selectedChords.push_back(currentChord);
 			currentChord.clear();
 			maxTime = note->endPos();
@@ -3050,7 +3243,7 @@ void PianoRoll::updateStrumPos(QMouseEvent* me, bool initial, bool warp)
 				// if this is the clicked note, calculate it's ratio up the chord
 				if (note == clickedNote && chord.size() > 1)
 				{
-					m_strumHeightRatio = 1.f * std::distance(chord.begin(), std::ranges::find(chord, clickedNote)) / (chord.size() - 1);
+					m_strumHeightRatio = 1.f * std::distance(chord.begin(), std::find(chord.begin(), chord.end(), clickedNote)) / (chord.size() - 1);
 				}
 			}
 		}
@@ -3200,10 +3393,9 @@ void PianoRoll::dragNotes(int x, int y, bool alt, bool shift, bool ctrl)
 			off_ticks = floor(off_ticks / quantization()) * quantization();
 		}
 
-		auto selectedNotes = m_drawingNewNote ? std::vector({m_drawingNewNote}) : getSelectedNotes();
+		auto selectedNotes = getSelectedNotes();
 
-		// Only apply shifting algorithm if a note isn't currently being drawn (which requires shift to be held)
-		if (shift && !m_drawingNewNote)
+		if (shift)
 		{
 			// Algorithm:
 			// Relative to the starting point of the left-most selected note,
@@ -3270,7 +3462,7 @@ void PianoRoll::dragNotes(int x, int y, bool alt, bool shift, bool ctrl)
 
 				m_lenOfNewNotes = note->length();
 			}
-			if (ctrl || (selectionCount() == 1))
+			if (ctrl || selectionCount() == 1)
 			{
 				// if holding ctrl or only one note is selected, reposition posterior notes
 				for (Note *note : notes)
@@ -3285,7 +3477,7 @@ void PianoRoll::dragNotes(int x, int y, bool alt, bool shift, bool ctrl)
 		}
 		else
 		{
-			// shift is not pressed (or note is being drawn); stretch length of selected notes but not their position
+			// shift is not pressed; stretch length of selected notes but not their position
 			int minLength = alt ? 1 : m_minResizeLen.getTicks();
 
 			if (m_gridMode == GridMode::Snap)
@@ -4124,7 +4316,7 @@ void PianoRoll::wheelEvent(QWheelEvent * we )
 			}
 		}
 
-		if (nv.size() > 0 && we->angleDelta().y() != 0)
+		if( nv.size() > 0 )
 		{
 			const int step = (we->angleDelta().y() > 0 ? 1 : -1) * (we->inverted() ? -1 : 1);
 
@@ -4135,8 +4327,11 @@ void PianoRoll::wheelEvent(QWheelEvent * we )
 					volume_t vol = qBound<int>( MinVolume, n->getVolume() + step, MaxVolume );
 					n->setVolume( vol );
 				}
-				const bool allVolumesEqual = std::ranges::all_of(nv,
-					[nv](const Note* note) { return note->getVolume() == nv[0]->getVolume(); });
+				bool allVolumesEqual = std::all_of( nv.begin(), nv.end(),
+					[nv](const Note *note)
+					{
+						return note->getVolume() == nv[0]->getVolume();
+					});
 				if ( allVolumesEqual )
 				{
 					// show the volume hover-text only if all notes have the
@@ -4153,8 +4348,11 @@ void PianoRoll::wheelEvent(QWheelEvent * we )
 					panning_t pan = qBound(PanningLeft, static_cast<panning_t>(n->getPanning() + step), PanningRight);
 					n->setPanning(pan);
 				}
-				const bool allPansEqual = std::ranges::all_of(nv,
-					[nv](const Note* note) { return note->getPanning() == nv[0]->getPanning(); });
+				bool allPansEqual = std::all_of( nv.begin(), nv.end(),
+					[nv](const Note *note)
+					{
+						return note->getPanning() == nv[0]->getPanning();
+					});
 				if ( allPansEqual )
 				{
 					// show the pan hover-text only if all notes have the same
@@ -5078,10 +5276,6 @@ TimePos PianoRoll::newNoteLen() const
 	{
 		return m_lenOfNewNotes;
 	}
-	else if (m_noteLenModel.value() == 1)
-	{
-		return -1;
-	}
 
 	QString text = m_noteLenModel.currentText();
 	return DefaultTicksPerBar / text.right( text.length() - 2 ).toInt();
@@ -5334,7 +5528,19 @@ PianoRollWindow::PianoRollWindow() :
 	noteToolsButton->addAction(maxLengthAction);
 	noteToolsButton->addAction(reverseAction);
 
+	auto midiSketchAction = new QAction(embed::getIconPixmap("arp_random"), tr("MIDISketch..."), this);
+	midiSketchAction->setToolTip(tr("Open MIDISketch composition & transform assistant (Ctrl+Shift+M)"));
+	midiSketchAction->setShortcut(keySequence(Qt::CTRL, Qt::SHIFT, Qt::Key_M));
+	connect(midiSketchAction, &QAction::triggered, m_editor, &PianoRoll::openMidiSketch);
+	noteToolsButton->addAction(midiSketchAction);
+
+	auto midiSketchButton = new QToolButton(m_toolBar);
+	midiSketchButton->setDefaultAction(midiSketchAction);
+	midiSketchButton->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
+	midiSketchButton->setText(tr("MIDISketch"));
+
 	notesActionsToolBar->addWidget(noteToolsButton);
+	notesActionsToolBar->addWidget(midiSketchButton);
 
 	addToolBarBreak();
 

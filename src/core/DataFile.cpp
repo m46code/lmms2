@@ -26,7 +26,6 @@
 
 #include "DataFile.h"
 
-#include <array>
 #include <algorithm>
 #include <cmath>
 #include <map>
@@ -72,23 +71,23 @@ const DataFile::ResourcesMap DataFile::ELEMENTS_WITH_RESOURCES = {
 
 // Vector with all the upgrade methods
 const std::vector<DataFile::UpgradeMethod> DataFile::UPGRADE_METHODS = {
-	&DataFile::upgrade_0_2_1_20070501           , &DataFile::upgrade_0_2_1_20070508,
-	&DataFile::upgrade_0_3_0_rc2                , &DataFile::upgrade_0_3_0,
-	&DataFile::upgrade_0_4_0_20080104           , &DataFile::upgrade_0_4_0_20080118,
-	&DataFile::upgrade_0_4_0_20080129           , &DataFile::upgrade_0_4_0_20080409,
-	&DataFile::upgrade_0_4_0_20080607           , &DataFile::upgrade_0_4_0_20080622,
-	&DataFile::upgrade_0_4_0_beta1              , &DataFile::upgrade_0_4_0_rc2,
-	&DataFile::upgrade_1_0_99                   , &DataFile::upgrade_1_1_0,
-	&DataFile::upgrade_1_1_91                   , &DataFile::upgrade_1_2_0_rc3,
-	&DataFile::upgrade_1_3_0                    ,
-	&DataFile::upgrade_mixerRename              , &DataFile::upgrade_bbTcoRename,
-	&DataFile::upgrade_hoistTrackName           , &DataFile::upgrade_noHiddenClipNames,
-	&DataFile::upgrade_automationNodes          , &DataFile::upgrade_extendedNoteRange,
-	&DataFile::upgrade_defaultTripleOscillatorHQ, &DataFile::upgrade_sampleAndHold,
-	&DataFile::upgrade_midiCCIndexing           , &DataFile::upgrade_loopsRename,
-	&DataFile::upgrade_noteTypes                , &DataFile::upgrade_fixCMTDelays,
-	&DataFile::upgrade_fixBassLoopsTypo         , &DataFile::findProblematicLadspaPlugins,
-	&DataFile::upgrade_noHiddenAutomationTracks,
+	&DataFile::upgrade_0_2_1_20070501   ,   &DataFile::upgrade_0_2_1_20070508,
+	&DataFile::upgrade_0_3_0_rc2        ,   &DataFile::upgrade_0_3_0,
+	&DataFile::upgrade_0_4_0_20080104   ,   &DataFile::upgrade_0_4_0_20080118,
+	&DataFile::upgrade_0_4_0_20080129   ,   &DataFile::upgrade_0_4_0_20080409,
+	&DataFile::upgrade_0_4_0_20080607   ,   &DataFile::upgrade_0_4_0_20080622,
+	&DataFile::upgrade_0_4_0_beta1      ,   &DataFile::upgrade_0_4_0_rc2,
+	&DataFile::upgrade_1_0_99           ,   &DataFile::upgrade_1_1_0,
+	&DataFile::upgrade_1_1_91           ,   &DataFile::upgrade_1_2_0_rc3,
+	&DataFile::upgrade_1_3_0            ,   &DataFile::upgrade_noHiddenClipNames,
+	&DataFile::upgrade_automationNodes  ,   &DataFile::upgrade_extendedNoteRange,
+	&DataFile::upgrade_defaultTripleOscillatorHQ,
+	&DataFile::upgrade_mixerRename      ,   &DataFile::upgrade_bbTcoRename,
+	&DataFile::upgrade_sampleAndHold    ,   &DataFile::upgrade_midiCCIndexing,
+	&DataFile::upgrade_loopsRename      ,   &DataFile::upgrade_noteTypes,
+	&DataFile::upgrade_fixCMTDelays     ,   &DataFile::upgrade_fixBassLoopsTypo,
+	&DataFile::findProblematicLadspaPlugins,
+	&DataFile::upgrade_noHiddenAutomationTracks
 };
 
 // Vector of all versions that have upgrade routines.
@@ -528,6 +527,20 @@ bool DataFile::copyResources(const QString& resourcesDir)
 
 
 
+/**
+ * @brief This recursive method will go through all XML nodes of the DataFile
+ *        and check whether any of them have local paths. If they are not on
+ *        our list of elements that can have local paths we return true,
+ *        indicating that we potentially have plugins with local paths that
+ *        would be a security issue. The Song class can then abort loading
+ *        this project.
+ * @param parent The parent node being iterated. When called
+ *        without arguments, this will be an empty element that will be
+ *        ignored (since the second parameter will be true).
+ * @param firstCall Defaults to true, and indicates to this recursive
+ *        method whether this is the first call. If it is it will use the
+ *        root element as the parent.
+ */
 bool DataFile::hasLocalPlugins(QDomElement parent /* = QDomElement()*/, bool firstCall /* = true*/) const
 {
 	// If this is the first iteration of the recursion we use the root element
@@ -585,7 +598,8 @@ bool DataFile::hasLocalPlugins(QDomElement parent /* = QDomElement()*/, bool fir
 
 DataFile::Type DataFile::type( const QString& typeName )
 {
-	const auto it = std::ranges::find(s_types, typeName, &TypeDescStruct::m_name);
+	const auto it = std::find_if(s_types.begin(), s_types.end(),
+		[&typeName](const TypeDescStruct& type) { return type.m_name == typeName; });
 	if (it != s_types.end()) { return it->m_type; }
 
 	// compat code
@@ -992,13 +1006,13 @@ void DataFile::upgrade_0_4_0_20080622()
 		el.setTagName( "automationpattern" );
 	}
 
-	std::array typoedThings{elementsByTagName("bbtrack"), elementsByTagName("bbtco")};
-	const auto typo = QRegularExpression{"^Beat/Baseline "};
-	const auto fixed = QString{"Beat/Bassline "};
-	for (auto& t : typoedThings) for (auto i = 0; i < t.length(); ++i)
+	list = elementsByTagName( "bbtrack" );
+	for( int i = 0; !list.item( i ).isNull(); ++i )
 	{
-		auto el = t.item(i).toElement();
-		el.setAttribute("name", el.attribute("name").replace(typo, fixed));
+		QDomElement el = list.item( i ).toElement();
+		QString s = el.attribute( "name" );
+		s.replace(QRegularExpression("^Beat/Baseline "), "Beat/Bassline");
+		el.setAttribute( "name", s );
 	}
 }
 
@@ -1631,29 +1645,6 @@ void DataFile::upgrade_1_3_0()
 			}
 		}
 	}
-
-	// Prior to v1.3, colors were stored as a raw integer. These must be
-	// upgraded to hex values
-	std::array colorfulThings{
-		elementsByTagName("track"),
-		elementsByTagName("mixerchannel"),
-		elementsByTagName("automationclip"), elementsByTagName("automationpattern"), // old <automationclip>
-		elementsByTagName("patternclip"), elementsByTagName("bbtco"), // old <patternclip>
-		elementsByTagName("sampleclip"), elementsByTagName("sampletco"), // old <sampleclip>
-		elementsByTagName("midiclip"), elementsByTagName("pattern") // old <midiclip>
-	};
-	for (auto &t : colorfulThings) for (auto i = 0; i < t.length(); ++i)
-	{
-		auto el = t.item(i).toElement();
-		if (!el.hasAttribute("color")) continue;
-		const auto s = el.attribute("color");
-		if (QColor{s}.isValid()) continue; // TODO Qt 6.4: Use QColor::isValidColorName()
-		bool ok;
-		if (auto i = s.toUInt(&ok); ok)
-		{
-			if (auto c = QColor{i}; c.isValid()) { el.setAttribute("color", c.name()); }
-		}
-	}
 }
 
 void DataFile::upgrade_noHiddenAutomationTracks()
@@ -1703,7 +1694,9 @@ void DataFile::upgrade_noHiddenAutomationTracks()
 
 void DataFile::upgrade_noHiddenClipNames()
 {
-	constexpr auto clearDefaultNames = [](QDomNodeList clips, QString trackName)
+	QDomNodeList tracks = elementsByTagName("track");
+
+	auto clearDefaultNames = [](QDomNodeList clips, QString trackName)
 	{
 		for (int j = 0; j < clips.size(); ++j)
 		{
@@ -1713,20 +1706,24 @@ void DataFile::upgrade_noHiddenClipNames()
 		}
 	};
 
-	auto tracks = elementsByTagName("track");
 	for (int i = 0; i < tracks.size(); ++i)
 	{
-		auto track = tracks.item(i).toElement();
-		const auto trackName = track.attribute("name", "");
-		clearDefaultNames(track.elementsByTagName("midiclip"), trackName);
-		clearDefaultNames(track.elementsByTagName("automationclip"), trackName);
-		clearDefaultNames(track.elementsByTagName("patternclip"), trackName);
+		QDomElement track = tracks.item(i).toElement();
+		QString trackName = track.attribute("name", "");
+
+		QDomNodeList instClips = track.elementsByTagName("pattern");
+		QDomNodeList autoClips = track.elementsByTagName("automationpattern");
+		QDomNodeList bbClips = track.elementsByTagName("bbtco");
+
+		clearDefaultNames(instClips, trackName);
+		clearDefaultNames(autoClips, trackName);
+		clearDefaultNames(bbClips, trackName);
 	}
 }
 
 void DataFile::upgrade_automationNodes()
 {
-	QDomNodeList autoPatterns = elementsByTagName("automationclip");
+	QDomNodeList autoPatterns = elementsByTagName("automationpattern");
 
 	// Go through all automation patterns
 	for (int i = 0; i < autoPatterns.size(); ++i)
@@ -1807,6 +1804,11 @@ void DataFile::upgrade_fixCMTDelays()
 }
 
 
+/** \brief Note range has been extended to match MIDI specification
+ *
+ * The non-standard note range previously affected all MIDI-based instruments
+ * except OpulenZ, and made them sound an octave lower than they should (#1857).
+ */
 void DataFile::upgrade_extendedNoteRange()
 {
 	auto root = documentElement();
@@ -1816,6 +1818,11 @@ void DataFile::upgrade_extendedNoteRange()
 }
 
 
+/** \brief TripleOscillator switched to using high-quality, alias-free oscillators by default
+ *
+ * Older projects were made without this feature and would sound differently if loaded
+ * with the new default setting. This upgrade routine preserves their old behavior.
+ */
 void DataFile::upgrade_defaultTripleOscillatorHQ()
 {
 	QDomNodeList tripleoscillators = elementsByTagName("tripleoscillator");
@@ -2004,6 +2011,8 @@ void DataFile::upgrade_loopsRename()
 	mapSrcAttributeInElementsWithResources(namesToNamesWithBPMsMap);
 }
 
+//! Update MIDI CC indexes, so that they are counted from 0. Older releases of LMMS
+//! count the CCs from 1.
 void DataFile::upgrade_midiCCIndexing()
 {
 	static constexpr std::array attributesToUpdate{"inputcontroller", "outputcontroller"};
@@ -2073,21 +2082,6 @@ void DataFile::upgrade_fixBassLoopsTypo()
 	};
 
 	mapSrcAttributeInElementsWithResources(replacementMap);
-}
-
-void DataFile::upgrade_hoistTrackName()
-{
-	auto tracks = elementsByTagName("track");
-	for (auto i = 0; i < tracks.length(); ++i)
-	{
-		auto track = tracks.item(i).toElement();
-		if (!track.attribute("name", "").isEmpty()) continue;
-		auto child = tracks.item(i).firstChild().toElement();
-		// First child should always be a <*track>; see Track::saveTrack()
-		if (!child.hasAttribute("name")) continue;
-		track.setAttribute("name", child.attribute("name"));
-		child.removeAttribute("name");
-	}
 }
 
 void DataFile::upgrade()

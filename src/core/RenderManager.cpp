@@ -22,7 +22,6 @@
  *
  */
 
-#include <stdexcept>
 #include <QDir>
 #include <QRegularExpression>
 
@@ -92,11 +91,6 @@ void RenderManager::renderNextTrack()
 // Render the song into individual tracks
 void RenderManager::renderTracks()
 {
-	if (!QDir().mkpath(m_outputPath))
-	{
-		throw std::runtime_error{"Could not create directory to contain rendered tracks"};
-	}
-
 	const TrackContainer::TrackList& tl = Engine::getSong()->tracks();
 
 	// find all currently unnmuted tracks -- we want to render these.

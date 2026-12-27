@@ -24,7 +24,9 @@
  */
 
 #include "AudioFileWave.h"
+#include "endian_handling.h"
 #include "AudioEngine.h"
+
 
 namespace lmms
 {
@@ -110,9 +112,11 @@ void AudioFileWave::writeBuffer(const SampleFrame* _ab, const f_cnt_t _frames)
 	}
 	else
 	{
-		auto buf = std::vector<int_sample_t>(_frames * channels());
-		toInt16leInterleaved(std::span{_ab, _frames}, buf);
-		sf_writef_short(m_sf, buf.data(), _frames);
+		auto buf = new int_sample_t[_frames * channels()];
+		convertToS16(_ab, _frames, buf, !isLittleEndian());
+
+		sf_writef_short( m_sf, buf, _frames );
+		delete[] buf;
 	}
 }
 

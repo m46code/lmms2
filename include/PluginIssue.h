@@ -26,7 +26,6 @@
 #define LMMS_PLUGIN_ISSUE_H
 
 #include <QDebug>
-#include <compare>
 #include <string>
 
 namespace lmms
@@ -76,7 +75,8 @@ public:
 	{
 	}
 	PluginIssueType type() const { return m_issueType; }
-	auto operator<=>(const PluginIssue&) const = default;
+	bool operator==(const PluginIssue& other) const;
+	bool operator<(const PluginIssue& other) const;
 	friend QDebug operator<<(QDebug stream, const PluginIssue& iss);
 };
 

@@ -75,27 +75,32 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
     <message>
         <location filename="../../include/AudioAlsa.h" line="76"/>
         <source>ALSA (Advanced Linux Sound Architecture)</source>
-        <translation>ALSA (Advanced Linux Sound Architecture)</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../include/AudioDummy.h" line="53"/>
         <source>Dummy (no sound output)</source>
-        <translation>Dummy (Kein Tonausgang)</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../include/AudioJack.h" line="75"/>
         <source>JACK (JACK Audio Connection Kit)</source>
-        <translation>JACK (Jack Audio Connection Kit)</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../include/AudioPortAudio.h" line="79"/>
+        <location filename="../../include/AudioOss.h" line="58"/>
+        <source>OSS (Open Sound System)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../../include/AudioPortAudio.h" line="83"/>
         <source>PortAudio</source>
-        <translation>PortAudio</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../include/AudioPulseAudio.h" line="58"/>
+        <location filename="../../include/AudioPulseAudio.h" line="59"/>
         <source>PulseAudio</source>
-        <translation>PulseAudio</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../include/AudioSdl.h" line="50"/>
@@ -108,481 +113,619 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioSdl.cpp" line="190"/>
+        <location filename="../../include/AudioSoundIo.h" line="69"/>
+        <source>soundio</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../../src/core/audio/AudioSdl.cpp" line="226"/>
         <source>[System Default]</source>
         <translation>[Systemstandard]</translation>
     </message>
 </context>
 <context>
+    <name>ExportProjectDialog</name>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="26"/>
+        <source>Export project</source>
+        <translation>Projekt exportieren</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="32"/>
+        <source>Export as loop (remove extra bar)</source>
+        <translation>Als Schleife exportieren (Zusatztakt entfernen)</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="39"/>
+        <source>Export between loop markers</source>
+        <translation>Export zwischen den Schleifenmarkierungen</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="61"/>
+        <source>Render Looped Section:</source>
+        <translation>Schleifenabschnitt rendern:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="68"/>
+        <source> time(s)</source>
+        <translation> mal</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="89"/>
+        <source>File format settings</source>
+        <translation>Dateiformateinstellungen</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="95"/>
+        <source>File format:</source>
+        <translation>Dateiformat:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="120"/>
+        <source>Sampling rate:</source>
+        <translation>Sample-Rate:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="148"/>
+        <source>Bit depth:</source>
+        <translation>Bittiefe:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="159"/>
+        <source>16 Bit integer</source>
+        <translation>16 Bit Ganzzahl</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="164"/>
+        <source>24 Bit integer</source>
+        <translation>24 Bit Ganzzahl</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="169"/>
+        <source>32 Bit float</source>
+        <translation>32 Bit Fließkommazahl</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="195"/>
+        <source>Stereo mode:</source>
+        <translation>Stereomodus:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="206"/>
+        <source>Mono</source>
+        <translation>Mono</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="211"/>
+        <source>Stereo</source>
+        <translation>Stereo</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="216"/>
+        <source>Joint stereo</source>
+        <translation>Verbund-Stereo</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="242"/>
+        <source>Compression level:</source>
+        <translation>Kompressionsstufe:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="274"/>
+        <source>Bitrate:</source>
+        <translation>Bitrate:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="285"/>
+        <source>64 KBit/s</source>
+        <translation>64 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="290"/>
+        <source>128 KBit/s</source>
+        <translation>128 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="295"/>
+        <source>160 KBit/s</source>
+        <translation>160 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="300"/>
+        <source>192 KBit/s</source>
+        <translation>192 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="305"/>
+        <source>256 KBit/s</source>
+        <translation>256 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="310"/>
+        <source>320 KBit/s</source>
+        <translation>320 KBit/s</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="354"/>
+        <source>Start</source>
+        <translation>Start</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/export_project.ui" line="361"/>
+        <source>Cancel</source>
+        <translation>Abbrechen</translation>
+    </message>
+</context>
+<context>
     <name>InstrumentFunctionNoteStacking</name>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="44"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="43"/>
         <source>octave</source>
         <translation>Oktave</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="45"/>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="117"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="44"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="116"/>
         <source>Major</source>
         <translation>Dur</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="46"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="45"/>
         <source>Majb5</source>
         <translation>Durb5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="47"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="46"/>
         <source>minor</source>
         <translation>moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="48"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="47"/>
         <source>minb5</source>
         <translation>mollb5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="49"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="48"/>
         <source>sus2</source>
         <translation>sus2</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="50"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="49"/>
         <source>sus4</source>
         <translation>sus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="51"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="50"/>
         <source>aug</source>
         <translation>aug</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="52"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="51"/>
         <source>augsus4</source>
         <translation>augsus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="53"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="52"/>
         <source>tri</source>
         <translation>tri</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="55"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="54"/>
         <source>6</source>
         <translation>6</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="56"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="55"/>
         <source>6sus4</source>
         <translation>6sus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="57"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="56"/>
         <source>6add9</source>
         <translation>6add9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="58"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="57"/>
         <source>m6</source>
         <translation>m6</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="59"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="58"/>
         <source>m6add9</source>
         <translation>m6add9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="61"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="60"/>
         <source>7</source>
         <translation>7</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="62"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="61"/>
         <source>7sus4</source>
         <translation>7sus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="63"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="62"/>
         <source>7#5</source>
         <translation>7#5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="64"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="63"/>
         <source>7b5</source>
         <translation>7b5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="65"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="64"/>
         <source>7#9</source>
         <translation>7#9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="66"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="65"/>
         <source>7b9</source>
         <translation>7b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="67"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="66"/>
         <source>7#5#9</source>
         <translation>7#5#9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="68"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="67"/>
         <source>7#5b9</source>
         <translation>7#5b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="69"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="68"/>
         <source>7b5b9</source>
         <translation>7b5b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="70"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="69"/>
         <source>7add11</source>
         <translation>7add11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="71"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="70"/>
         <source>7add13</source>
         <translation>7add13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="72"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="71"/>
         <source>7#11</source>
         <translation>7#11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="73"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="72"/>
         <source>Maj7</source>
         <translation>Maj7</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="74"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="73"/>
         <source>Maj7b5</source>
         <translation>Maj7b5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="75"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="74"/>
         <source>Maj7#5</source>
         <translation>Maj7#5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="76"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="75"/>
         <source>Maj7#11</source>
         <translation>Maj7#11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="77"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="76"/>
         <source>Maj7add13</source>
         <translation>Maj7add13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="78"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="77"/>
         <source>m7</source>
         <translation>m7</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="79"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="78"/>
         <source>m7b5</source>
         <translation>m7b5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="80"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="79"/>
         <source>m7b9</source>
         <translation>m7b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="81"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="80"/>
         <source>m7add11</source>
         <translation>m7add11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="82"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="81"/>
         <source>m7add13</source>
         <translation>m7add13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="83"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="82"/>
         <source>m-Maj7</source>
         <translation>m-Maj7</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="84"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="83"/>
         <source>m-Maj7add11</source>
         <translation>m-Maj7add11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="85"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="84"/>
         <source>m-Maj7add13</source>
         <translation>m-Maj7add13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="87"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="86"/>
         <source>9</source>
         <translation>9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="88"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="87"/>
         <source>9sus4</source>
         <translation>9sus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="89"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="88"/>
         <source>add9</source>
         <translation>add9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="90"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="89"/>
         <source>9#5</source>
         <translation>9#5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="91"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="90"/>
         <source>9b5</source>
         <translation>9b5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="92"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="91"/>
         <source>9#11</source>
         <translation>9#11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="93"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="92"/>
         <source>9b13</source>
         <translation>9b13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="94"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="93"/>
         <source>Maj9</source>
         <translation>Maj9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="95"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="94"/>
         <source>Maj9sus4</source>
         <translation>Maj9sus4</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="96"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="95"/>
         <source>Maj9#5</source>
         <translation>Maj9#5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="97"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="96"/>
         <source>Maj9#11</source>
         <translation>Maj9#11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="98"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="97"/>
         <source>m9</source>
         <translation>m9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="99"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="98"/>
         <source>madd9</source>
         <translation>madd9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="100"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="99"/>
         <source>m9b5</source>
         <translation>m9b5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="101"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="100"/>
         <source>m9-Maj7</source>
         <translation>m9-Maj7</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="103"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="102"/>
         <source>11</source>
         <translation>11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="104"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="103"/>
         <source>11b9</source>
         <translation>11b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="105"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="104"/>
         <source>Maj11</source>
         <translation>Maj11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="106"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="105"/>
         <source>m11</source>
         <translation>m11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="107"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="106"/>
         <source>m-Maj11</source>
         <translation>m-Maj11</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="109"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="108"/>
         <source>13</source>
         <translation>13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="110"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="109"/>
         <source>13#9</source>
         <translation>13#9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="111"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="110"/>
         <source>13b9</source>
         <translation>13b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="112"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="111"/>
         <source>13b5b9</source>
         <translation>13b5b9</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="113"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="112"/>
         <source>Maj13</source>
         <translation>Maj13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="114"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="113"/>
         <source>m13</source>
         <translation>m13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="115"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="114"/>
         <source>m-Maj13</source>
         <translation>m-Maj13</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="118"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="117"/>
         <source>Harmonic minor</source>
         <translation>Harmonisches Moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="119"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="118"/>
         <source>Melodic minor</source>
         <translation>Melodisches Moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="120"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="119"/>
         <source>Whole tone</source>
         <translation>Ganze Töne</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="121"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="120"/>
         <source>Diminished</source>
         <translation>Vermindert</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="122"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="121"/>
         <source>Major pentatonic</source>
         <translation>Pentatonisches Dur</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="123"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="122"/>
         <source>Minor pentatonic</source>
         <translation>Pentatonisches Moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="124"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="123"/>
         <source>Jap in sen</source>
         <translation>Jap in sen</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="125"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="124"/>
         <source>Major bebop</source>
         <translation>Dur Bebop</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="126"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="125"/>
         <source>Dominant bebop</source>
         <translation>Dominanter Bebop</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="127"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="126"/>
         <source>Blues</source>
         <translation>Blues</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="128"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="127"/>
         <source>Arabic</source>
         <translation>Arabisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="129"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="128"/>
         <source>Enigmatic</source>
         <translation>Enigmatisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="130"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="129"/>
         <source>Neopolitan</source>
         <translation>Neopolitanisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="131"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="130"/>
         <source>Neopolitan minor</source>
         <translation>Neopolitanisches Moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="132"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="131"/>
         <source>Hungarian minor</source>
         <translation>Zigeunermoll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="133"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="132"/>
         <source>Dorian</source>
         <translation>Dorisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="134"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="133"/>
         <source>Phrygian</source>
         <translation>Phrygisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="135"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="134"/>
         <source>Lydian</source>
         <translation>Lydisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="136"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="135"/>
         <source>Mixolydian</source>
         <translation>Mixolydisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="137"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="136"/>
         <source>Aeolian</source>
         <translation>Äolisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="138"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="137"/>
         <source>Locrian</source>
         <translation>Locrisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="139"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="138"/>
         <source>Minor</source>
         <translation>Moll</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="140"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="139"/>
         <source>Chromatic</source>
         <translation>Chromatisch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="141"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="140"/>
         <source>Half-Whole Diminished</source>
         <translation>Halbton-Ganzton-Leiter</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="143"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="142"/>
         <source>5</source>
         <translation>5</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="144"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="143"/>
         <source>Phrygian dominant</source>
         <translation>Phrygisch-dominant</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="145"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="144"/>
         <source>Persian</source>
         <translation>Persisch</translation>
     </message>
@@ -615,6 +758,11 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation type="unfinished"/>
     </message>
     <message>
+        <location filename="../../include/MidiOss.h" line="54"/>
+        <source>OSS Raw-MIDI (Open Sound System)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
         <location filename="../../include/MidiSndio.h" line="55"/>
         <source>sndio MIDI</source>
         <translation type="unfinished"/>
@@ -635,41 +783,43 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="67"/>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="71"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="67"/>
         <source>Bank selector</source>
         <translation>Bankwähler</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="92"/>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="96"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="92"/>
         <source>Bank</source>
         <translation>Bank</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="98"/>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="102"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="98"/>
         <source>Program selector</source>
         <translation>Programmwähler</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="123"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="123"/>
         <source>Patch</source>
         <translation>Patch</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="128"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="128"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="173"/>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="146"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="173"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
         <location filename="../../plugins/GigPlayer/PatchesDialog.ui" line="192"/>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="165"/>
+        <location filename="../../plugins/Sf2Player/PatchesDialog.ui" line="192"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
@@ -687,7 +837,7 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation>Ein natives Verstärker-Plugin</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="48"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="49"/>
         <source>Simple sampler with various settings for using samples (e.g. drums) in an instrument-track</source>
         <translation>Einfacher Sampler mit verschiedenen Einstellungen zum Benutzen von Samples (z.B. Trommeln) in einer Instrumentenspur</translation>
     </message>
@@ -782,7 +932,7 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation>Plugin, um beliebige LADSPA-Effekte in LMMS nutzen zu können.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="69"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="86"/>
         <source>Incomplete monophonic imitation TB-303</source>
         <translation>Unvollständiger monophonischer TB303-Klon</translation>
     </message>
@@ -822,7 +972,7 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation>Ein NES-ähnlicher Synthesizer</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="72"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="71"/>
         <source>2-operator FM Synth</source>
         <translation>2-Operator-FM-Synth</translation>
     </message>
@@ -847,12 +997,12 @@ Wenn Sie daran interessiert sind, LMMS in eine andere Sprache zu übersetzen ode
         <translation>Hallalgorithmus von Sean Costello</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="73"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="64"/>
         <source>Player for SoundFont files</source>
         <translation>Wiedergabe von SoundFont-Dateien</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sfxr/Sfxr.cpp" line="55"/>
+        <location filename="../../plugins/Sfxr/Sfxr.cpp" line="66"/>
         <source>LMMS port of sfxr</source>
         <translation>LMMS-Portierung von sfxr</translation>
     </message>
@@ -881,12 +1031,12 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../plugins/Stk/Mallets/Mallets.cpp" line="59"/>
         <source>Tuneful things to bang on</source>
-        <translation>Gegenstände, die nach etwas klingen, wenn man drauf herumklöppelt</translation>
+        <translation>Gegenstände, die nach etwas klingen, wenn man drauf rumkloppt</translation>
     </message>
     <message>
         <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="56"/>
         <source>Three powerful oscillators you can modulate in several ways</source>
-        <translation>Drei mächtige Oszillatoren, die sich auf mehrere Arten modulieren lassen</translation>
+        <translation>Drei mächtige Oszillatoren, die Sie auf mehrere Weisen modulieren können</translation>
     </message>
     <message>
         <location filename="../../plugins/Vectorscope/Vectorscope.cpp" line="39"/>
@@ -894,7 +1044,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Ein Stereofeldvisualisierer.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="69"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="76"/>
         <source>VST-host for using VST(i)-plugins within LMMS</source>
         <translation>VST-Host zum Benutzen von VST(i)-Plugins innerhalb von LMMS</translation>
     </message>
@@ -934,11 +1084,6 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Ein Allpassfilter, der extrem hohe Ordnungen ermöglicht.</translation>
     </message>
     <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterEffect.cpp" line="42"/>
-        <source>A frequency shifter (not a pitch shifter) and barberpole phaser plugin</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
         <location filename="../../plugins/GranularPitchShifter/GranularPitchShifterEffect.cpp" line="42"/>
         <source>Granular pitch shifter</source>
         <translation>Granularer Tonhöhen-Shifter</translation>
@@ -949,17 +1094,12 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Aufwärts-/Abwärts-Multiband-Kompressions-Plugin, betrieben vom unheimlichen Ältestengott LOMMUS.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Oscilloscope/Oscilloscope.cpp" line="39"/>
-        <source>Oscilloscope plugin to display the incoming audio waveform</source>
+        <location filename="../../plugins/SlewDistortion/SlewDistortion.cpp" line="39"/>
+        <source>A 2-band distortion and slew rate limiter plugin.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/SlewDistortion/SlewDistortion.cpp" line="39"/>
-        <source>A 2-band distortion and slew rate limiter plugin.</source>
-        <translation>Ein 2-Band-Verzerrer und Anstiegsgeschwindigkeitsbegrenzer-Plugin</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="46"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="47"/>
         <source>Basic Slicer</source>
         <translation>Grundlegender Slicer</translation>
     </message>
@@ -977,7 +1117,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Plugin nicht gefunden.</translation>
     </message>
     <message>
-        <location filename="../../src/core/PluginFactory.cpp" line="188"/>
+        <location filename="../../src/core/PluginFactory.cpp" line="192"/>
         <source>LMMS plugin %1 does not have a plugin descriptor named %2!</source>
         <translation>LMMS-Plugin %1 hat keinen Plugindeskriptor namens %2!</translation>
     </message>
@@ -1037,40 +1177,14 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>%1 (nicht unterstützt)</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2038"/>
+        <location filename="../../src/core/DataFile.cpp" line="2061"/>
         <source>LADSPA plugins</source>
         <translation>LADSPA-Plugins</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2039"/>
+        <location filename="../../src/core/DataFile.cpp" line="2062"/>
         <source>The project contains %1 LADSPA plugin(s) which might have not been restored correctly! Please check the project.</source>
         <translation>Das Projekt enthält %1 LADSPA-Plugin(s), welche möglicherweise nicht ordnungsgemäß wiederhergestellt wurden. Bitte überprüfen Sie das Projekt.</translation>
-    </message>
-    <message>
-        <location filename="../../src/core/SampleBuffer.cpp" line="88"/>
-        <location filename="../../src/core/SampleBuffer.cpp" line="118"/>
-        <source>Failed to load sample</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/core/SampleBuffer.cpp" line="89"/>
-        <source>The sample may be corrupted or unsupported.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/core/SampleBuffer.cpp" line="93"/>
-        <source>Failed to load sample at path %1, the file may not exist, be corrupted, or is unsupported.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/core/SampleBuffer.cpp" line="118"/>
-        <source>The sample size is invalid.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/core/SampleBuffer.cpp" line="122"/>
-        <source>Failed to load Base64 sample, invalid size</source>
-        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../src/core/lv2/Lv2SubPluginFeatures.cpp" line="159"/>
@@ -1107,74 +1221,89 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <source>failed to load description</source>
         <translation>konnte Beschreibung nicht laden</translation>
     </message>
+    <message>
+        <location filename="../../src/gui/SampleLoader.cpp" line="40"/>
+        <source>Open audio file</source>
+        <translation>Audiodatei öffnen</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/SampleLoader.cpp" line="122"/>
+        <source>Error loading sample</source>
+        <translation>Fehler beim Laden des Samples</translation>
+    </message>
 </context>
 <context>
     <name>QWidget</name>
     <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="67"/>
         <location filename="../../plugins/VstEffect/VstSubPluginFeatures.cpp" line="49"/>
         <source>Name: </source>
         <translation>Name: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="78"/>
+        <source>Maker: </source>
+        <translation>Hersteller: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="93"/>
+        <source>Copyright: </source>
+        <translation>Copyright: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="103"/>
+        <source>Requires Real Time: </source>
+        <translation>Benötigt Echtzeit: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="105"/>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="111"/>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="117"/>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="106"/>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="112"/>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="118"/>
+        <source>No</source>
+        <translation>Nein</translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="109"/>
+        <source>Real Time Capable: </source>
+        <translation>Echtzeitfähig: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="115"/>
+        <source>In Place Broken: </source>
+        <translation>In-Place kaputt: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="121"/>
+        <source>Channels In: </source>
+        <translation>Eingangskanäle: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="125"/>
+        <source>Channels Out: </source>
+        <translation>Ausgangskanäle: </translation>
+    </message>
+    <message>
+        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="70"/>
+        <source>File: %1</source>
+        <translation>Datei: %1</translation>
     </message>
     <message>
         <location filename="../../plugins/VstEffect/VstSubPluginFeatures.cpp" line="50"/>
         <source>File: </source>
         <translation>Datei: </translation>
     </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="76"/>
-        <source>&lt;b&gt;Name: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="77"/>
-        <source>&lt;b&gt;File: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="78"/>
-        <source>&lt;b&gt;Author: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="79"/>
-        <source>&lt;b&gt;Copyright: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="80"/>
-        <source>&lt;b&gt;Channels: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="80"/>
-        <source>%1 in, %2 out</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="86"/>
-        <source>&lt;b&gt;Real-time Dependency: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="87"/>
-        <source>This plugin has a real-time dependency (e.g. listens to a MIDI device) so its output must not be cached or subject to significant latency.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="95"/>
-        <source>&lt;b&gt;Not Real-time Capable: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/LadspaEffect/LadspaSubPluginFeatures.cpp" line="96"/>
-        <source>This plugin is not suitable for use in a &amp;lsquo;hard real-time&amp;rsquo; environment.</source>
-        <translation type="unfinished"/>
-    </message>
 </context>
 <context>
     <name>VstPlugin</name>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="370"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="376"/>
         <location filename="../../plugins/VstEffect/VstEffect.cpp" line="125"/>
         <source>The VST plugin %1 could not be loaded.</source>
         <translation>Das VST Plugin %1 konnte nicht geladen werden.</translation>
@@ -1216,62 +1345,62 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::AudioFileProcessor</name>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="71"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="72"/>
         <source>Amplify</source>
         <translation>Verstärkung</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="72"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="73"/>
         <source>Start of sample</source>
         <translation>Sample-Anfang</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="73"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="74"/>
         <source>End of sample</source>
         <translation>Sample-Ende</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="74"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="75"/>
         <source>Loopback point</source>
         <translation>Wiederholungspunkt</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="75"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="76"/>
         <source>Reverse sample</source>
         <translation>Sample umkehren</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="76"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="77"/>
         <source>Loop mode</source>
         <translation>Wiederholungsmodus</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="77"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="78"/>
         <source>Stutter</source>
         <translation>Stottern</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="78"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="79"/>
         <source>Interpolation mode</source>
         <translation>Interpolationsmodus</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="96"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="97"/>
         <source>None</source>
         <translation>Keiner</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="97"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="98"/>
         <source>Linear</source>
         <translation>Linear</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="98"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="99"/>
         <source>Sinc</source>
         <translation>Sinc</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="223"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessor.cpp" line="224"/>
         <source>Sample not found</source>
         <translation>Sample nicht gefunden</translation>
     </message>
@@ -1279,40 +1408,66 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::AudioJack</name>
     <message>
-        <location filename="../../src/core/audio/AudioJack.cpp" line="141"/>
+        <location filename="../../src/core/audio/AudioJack.cpp" line="152"/>
         <source>JACK client restarted</source>
         <translation>JACK-Client neugestartet</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioJack.cpp" line="142"/>
+        <location filename="../../src/core/audio/AudioJack.cpp" line="153"/>
         <source>LMMS was kicked by JACK for some reason. Therefore the JACK backend of LMMS has been restarted. You will have to make manual connections again.</source>
         <translation>LMMS wurde aus irgendeinem Grund von JACK gekickt. Aus diesem Grund wurde das JACK-Backend von LMMS neu gestartet. Sie müssen manuelle Verbindungen erneut vornehmen.</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioJack.cpp" line="149"/>
+        <location filename="../../src/core/audio/AudioJack.cpp" line="160"/>
         <source>JACK server down</source>
         <translation>JACK-Server nicht erreichbar</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioJack.cpp" line="150"/>
+        <location filename="../../src/core/audio/AudioJack.cpp" line="161"/>
         <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore LMMS is unable to proceed. You should save your project and restart JACK and LMMS.</source>
         <translation>Der JACK-Server scheint heruntergefahren worden zu sein und es war nicht möglich, eine neue Instanz zu starten. LMMS ist daher nicht in der Lage, fortzufahren. Sie sollten Ihr Projekt speichern und JACK und LMMS neustarten.</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioJack.cpp" line="480"/>
+        <location filename="../../src/core/audio/AudioJack.cpp" line="520"/>
         <source>Client name</source>
         <translation>Clientname</translation>
     </message>
 </context>
 <context>
-    <name>lmms::AudioPulseAudio</name>
+    <name>lmms::AudioOss</name>
     <message>
-        <location filename="../../src/core/audio/AudioPulseAudio.cpp" line="260"/>
+        <location filename="../../src/core/audio/AudioOss.cpp" line="289"/>
         <source>Device</source>
         <translation>Gerät</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioPulseAudio.cpp" line="271"/>
+        <location filename="../../src/core/audio/AudioOss.cpp" line="300"/>
+        <source>Channels</source>
+        <translation>Kanäle</translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioPortAudio::setupWidget</name>
+    <message>
+        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="379"/>
+        <source>Backend</source>
+        <translation>Backend</translation>
+    </message>
+    <message>
+        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="382"/>
+        <source>Device</source>
+        <translation>Gerät</translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioPulseAudio</name>
+    <message>
+        <location filename="../../src/core/audio/AudioPulseAudio.cpp" line="298"/>
+        <source>Device</source>
+        <translation>Gerät</translation>
+    </message>
+    <message>
+        <location filename="../../src/core/audio/AudioPulseAudio.cpp" line="309"/>
         <source>Channels</source>
         <translation>Kanäle</translation>
     </message>
@@ -1320,12 +1475,12 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::AudioSdl::setupWidget</name>
     <message>
-        <location filename="../../src/core/audio/AudioSdl.cpp" line="202"/>
+        <location filename="../../src/core/audio/AudioSdl.cpp" line="238"/>
         <source>Playback device</source>
         <translation>Wiedergabegerät</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioSdl.cpp" line="208"/>
+        <location filename="../../src/core/audio/AudioSdl.cpp" line="244"/>
         <source>Input device</source>
         <translation>Eingabegerät</translation>
     </message>
@@ -1333,14 +1488,27 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::AudioSndio</name>
     <message>
-        <location filename="../../src/core/audio/AudioSndio.cpp" line="163"/>
+        <location filename="../../src/core/audio/AudioSndio.cpp" line="172"/>
         <source>Device</source>
         <translation>Gerät</translation>
     </message>
     <message>
-        <location filename="../../src/core/audio/AudioSndio.cpp" line="174"/>
+        <location filename="../../src/core/audio/AudioSndio.cpp" line="183"/>
         <source>Channels</source>
         <translation>Kanäle</translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioSoundIo::setupWidget</name>
+    <message>
+        <location filename="../../src/core/audio/AudioSoundIo.cpp" line="441"/>
+        <source>Backend</source>
+        <translation>Backend</translation>
+    </message>
+    <message>
+        <location filename="../../src/core/audio/AudioSoundIo.cpp" line="444"/>
+        <source>Device</source>
+        <translation>Gerät</translation>
     </message>
 </context>
 <context>
@@ -1366,32 +1534,42 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Wert &amp;einfügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="90"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="88"/>
+        <source>Edit song-global automation</source>
+        <translation>Song-globale Automation bearbeiten</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="93"/>
+        <source>Remove song-global automation</source>
+        <translation>Song-globale Automation entfernen</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="102"/>
         <source>Remove all linked controls</source>
         <translation>Alle verknüpften Controller entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="101"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="113"/>
         <source>Connected to %1</source>
         <translation>Verbunden mit %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="105"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="117"/>
         <source>Connected to controller</source>
         <translation>Verbunden mit Controller</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="111"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="123"/>
         <source>Edit connection...</source>
         <translation>Verbindung bearbeiten …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="114"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="126"/>
         <source>Remove connection</source>
         <translation>Verbindung entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/AutomatableModelView.cpp" line="120"/>
+        <location filename="../../src/gui/AutomatableModelView.cpp" line="132"/>
         <source>Connect to controller...</source>
         <translation>Mit Controller verbinden …</translation>
     </message>
@@ -1399,7 +1577,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::AutomationClip</name>
     <message>
-        <location filename="../../src/core/AutomationClip.cpp" line="879"/>
+        <location filename="../../src/core/AutomationClip.cpp" line="914"/>
         <source>Drag a control while pressing &lt;%1&gt;</source>
         <translation>Ein Steuerelement mit &lt;%1&gt; hier her ziehen</translation>
     </message>
@@ -1468,7 +1646,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../plugins/Bitcrush/BitcrushControls.cpp" line="42"/>
         <source>Output clip</source>
-        <translation>Ausgangsübersteuerung</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/Bitcrush/BitcrushControls.cpp" line="43"/>
@@ -1499,8 +1677,8 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::Clip</name>
     <message>
-        <location filename="../../src/core/Clip.cpp" line="46"/>
-        <location filename="../../src/core/Clip.cpp" line="67"/>
+        <location filename="../../src/core/Clip.cpp" line="52"/>
+        <location filename="../../src/core/Clip.cpp" line="79"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
@@ -1605,7 +1783,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="56"/>
         <source>Audition</source>
-        <translation>Vorsprechen</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="57"/>
@@ -1630,12 +1808,12 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="61"/>
         <source>Tilt</source>
-        <translation>Neigung</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="62"/>
         <source>Tilt Frequency</source>
-        <translation>Neigungsfrequenz</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/Compressor/CompressorControls.cpp" line="63"/>
@@ -1689,7 +1867,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../include/DetuningHelper.h" line="56"/>
         <source>Note detuning</source>
-        <translation>Notenverstimmung</translation>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -1915,7 +2093,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     <message>
         <location filename="../../include/DummyEffect.h" line="139"/>
         <source>NOT FOUND</source>
-        <translation>NICHT GEFUNDEN</translation>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -1949,17 +2127,17 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::Effect</name>
     <message>
-        <location filename="../../src/core/Effect.cpp" line="49"/>
+        <location filename="../../src/core/Effect.cpp" line="48"/>
         <source>Effect enabled</source>
         <translation>Effekt eingeschaltet</translation>
     </message>
     <message>
-        <location filename="../../src/core/Effect.cpp" line="50"/>
+        <location filename="../../src/core/Effect.cpp" line="49"/>
         <source>Wet/Dry mix</source>
         <translation>Wet/Dry-Mix</translation>
     </message>
     <message>
-        <location filename="../../src/core/Effect.cpp" line="51"/>
+        <location filename="../../src/core/Effect.cpp" line="50"/>
         <source>Decay</source>
         <translation>Abfallzeit</translation>
     </message>
@@ -1998,77 +2176,77 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::EnvelopeAndLfoParameters</name>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="99"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="100"/>
         <source>Env pre-delay</source>
         <translation>Hüll-Vorverzögerung</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="100"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="101"/>
         <source>Env attack</source>
         <translation>Hüll-Anschwellzeit (attack)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="101"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="102"/>
         <source>Env hold</source>
         <translation>Hüll-Haltezeit (hold)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="102"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="103"/>
         <source>Env decay</source>
         <translation>Hüll-Abfallzeit (decay)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="103"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="104"/>
         <source>Env sustain</source>
         <translation>Hüll-Dauerpegel (sustain)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="104"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="105"/>
         <source>Env release</source>
         <translation>Hüll-Ausklingzeit (release)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="105"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="106"/>
         <source>Env mod amount</source>
         <translation>Hüll.-Mod.-intensität</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="113"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="114"/>
         <source>LFO pre-delay</source>
         <translation>LFO-Vorverzögerung</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="114"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="115"/>
         <source>LFO attack</source>
         <translation>LFO-Anschwellzeit (attack)</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="117"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="118"/>
         <source>LFO frequency</source>
         <translation>LFO-Frequenz</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="118"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="119"/>
         <source>LFO mod amount</source>
         <translation>LFO-Mod.-intensität</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="119"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="120"/>
         <source>LFO wave shape</source>
         <translation>LFO-Wellenform</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="120"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="121"/>
         <source>LFO frequency x 100</source>
         <translation>LFO-Frequenz ×100</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="121"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="122"/>
         <source>Modulate env amount</source>
         <translation>Hüllkurvenintensität modulieren</translation>
     </message>
     <message>
-        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="393"/>
+        <location filename="../../src/core/EnvelopeAndLfoParameters.cpp" line="394"/>
         <source>Sample not found</source>
         <translation>Sample nicht gefunden</translation>
     </message>
@@ -2571,97 +2749,97 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::InstrumentFunctionArpeggio</name>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="303"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="302"/>
         <source>Arpeggio</source>
         <translation>Arpeggio</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="305"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="304"/>
         <source>Arpeggio type</source>
         <translation>Arpeggiotyp</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="306"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="305"/>
         <source>Arpeggio range</source>
         <translation>Arpeggio-Bereich</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="307"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="306"/>
         <source>Note repeats</source>
         <translation>Notenwiederholungen</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="308"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="307"/>
         <source>Cycle steps</source>
         <translation>Zyklusschritte</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="309"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="308"/>
         <source>Skip rate</source>
         <translation>Übersprungsrate</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="310"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="309"/>
         <source>Miss rate</source>
         <translation>Verfehlrate</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="311"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="310"/>
         <source>Arpeggio time</source>
         <translation>Arpeggio-Zeit</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="312"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="311"/>
         <source>Arpeggio gate</source>
         <translation>Arpeggio-Gate</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="313"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="312"/>
         <source>Arpeggio direction</source>
         <translation>Arpeggio-Richtung</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="314"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="313"/>
         <source>Arpeggio mode</source>
         <translation>Arpeggio-Modus</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="322"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="321"/>
         <source>Up</source>
         <translation>Hoch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="323"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="322"/>
         <source>Down</source>
         <translation>Runter</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="324"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="323"/>
         <source>Up and down</source>
         <translation>Hoch und runter</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="325"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="324"/>
         <source>Down and up</source>
         <translation>Runter und hoch</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="326"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="325"/>
         <source>Random</source>
         <translation>Zufällig</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="329"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="328"/>
         <source>Free</source>
         <translation>Frei</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="330"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="329"/>
         <source>Sort</source>
         <translation>Sortiert</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="331"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="330"/>
         <source>Sync</source>
         <translation>Synchron</translation>
     </message>
@@ -2669,17 +2847,17 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::InstrumentFunctionNoteStacking</name>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="212"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="211"/>
         <source>Chords</source>
         <translation>Akkorde</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="214"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="213"/>
         <source>Chord type</source>
         <translation>Akkordtyp</translation>
     </message>
     <message>
-        <location filename="../../src/core/InstrumentFunctions.cpp" line="215"/>
+        <location filename="../../src/core/InstrumentFunctions.cpp" line="214"/>
         <source>Chord range</source>
         <translation>Akkord-Bereich</translation>
     </message>
@@ -2831,7 +3009,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::InstrumentTrack</name>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="339"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="345"/>
         <location filename="../../src/tracks/InstrumentTrack.cpp" line="106"/>
         <source>Default preset</source>
         <translation>Standard-Preset</translation>
@@ -3241,57 +3419,57 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::Lb302Synth</name>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="218"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="284"/>
         <source>VCF Cutoff Frequency</source>
         <translation>VCF-Kennfrequenz</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="219"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="285"/>
         <source>VCF Resonance</source>
         <translation>VCF-Resonanz</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="220"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="286"/>
         <source>VCF Envelope Mod</source>
         <translation>VCF-Hüllkurvenintensität</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="221"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="287"/>
         <source>VCF Envelope Decay</source>
         <translation>VCF-Hüllkurvenabfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="222"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="288"/>
         <source>Distortion</source>
         <translation>Verzerrung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="223"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="289"/>
         <source>Waveform</source>
         <translation>Wellenform</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="224"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="290"/>
         <source>Slide Decay</source>
         <translation>Slide-Abfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="225"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="291"/>
         <source>Slide</source>
         <translation>Slide</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="226"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="292"/>
         <source>Accent</source>
         <translation>Betonung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="227"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="293"/>
         <source>Dead</source>
         <translation>Stumpf</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="228"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="294"/>
         <source>24dB/oct Filter</source>
         <translation>24db/Okt-Filter</translation>
     </message>
@@ -3299,42 +3477,42 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::LfoController</name>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="41"/>
+        <location filename="../../src/core/LfoController.cpp" line="42"/>
         <source>LFO Controller</source>
         <translation>LFO-Controller</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="42"/>
+        <location filename="../../src/core/LfoController.cpp" line="43"/>
         <source>Base value</source>
         <translation>Grundwert</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="43"/>
+        <location filename="../../src/core/LfoController.cpp" line="44"/>
         <source>Oscillator speed</source>
         <translation>Oszillator-Geschwindigkeit</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="44"/>
+        <location filename="../../src/core/LfoController.cpp" line="45"/>
         <source>Oscillator amount</source>
         <translation>Oszillator-Stärke</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="45"/>
+        <location filename="../../src/core/LfoController.cpp" line="46"/>
         <source>Oscillator phase</source>
         <translation>Oszillator-Phase</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="47"/>
+        <location filename="../../src/core/LfoController.cpp" line="48"/>
         <source>Oscillator waveform</source>
         <translation>Oszillator-Wellenform</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="48"/>
+        <location filename="../../src/core/LfoController.cpp" line="49"/>
         <source>Frequency Multiplier</source>
         <translation>Frequenzmultiplikator</translation>
     </message>
     <message>
-        <location filename="../../src/core/LfoController.cpp" line="248"/>
+        <location filename="../../src/core/LfoController.cpp" line="249"/>
         <source>Sample not found</source>
         <translation>Sample nicht gefunden</translation>
     </message>
@@ -3608,7 +3786,7 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <location filename="../../src/core/midi/MidiJack.cpp" line="60"/>
         <source>The JACK server seems to be shut down.</source>
         <extracomment>When JACK(JACK Audio Connection Kit) disconnects, it will show the following message (dialog message)</extracomment>
-        <translation>Der JACK Server scheint heruntergefahren zu sein.</translation>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -3672,29 +3850,29 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::Mixer</name>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="766"/>
+        <location filename="../../src/core/Mixer.cpp" line="764"/>
         <source>Master</source>
         <translation>Master</translation>
     </message>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="766"/>
+        <location filename="../../src/core/Mixer.cpp" line="764"/>
+        <location filename="../../src/core/Mixer.cpp" line="886"/>
         <location filename="../../src/core/Mixer.cpp" line="888"/>
-        <location filename="../../src/core/Mixer.cpp" line="890"/>
         <source>Channel %1</source>
         <translation>Kanal %1</translation>
     </message>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="767"/>
+        <location filename="../../src/core/Mixer.cpp" line="765"/>
         <source>Volume</source>
         <translation>Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="768"/>
+        <location filename="../../src/core/Mixer.cpp" line="766"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="769"/>
+        <location filename="../../src/core/Mixer.cpp" line="767"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
@@ -3702,8 +3880,8 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::MixerRoute</name>
     <message>
-        <location filename="../../src/core/Mixer.cpp" line="48"/>
-        <location filename="../../src/core/Mixer.cpp" line="58"/>
+        <location filename="../../src/core/Mixer.cpp" line="46"/>
+        <location filename="../../src/core/Mixer.cpp" line="56"/>
         <source>Amount to send from channel %1 to channel %2</source>
         <translation>Anteil, der von Kanal %1 zu Kanal %2 gesendet werden soll</translation>
     </message>
@@ -4186,120 +4364,120 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
         <translation>Osz 3 – Unt LFO 2</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="299"/>
-        <location filename="../../plugins/Monstro/Monstro.h" line="317"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="325"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="343"/>
         <source>Sine wave</source>
         <translation>Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="300"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="326"/>
         <source>Bandlimited Triangle wave</source>
         <translation>Bandbegrenzte Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="301"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="327"/>
         <source>Bandlimited Saw wave</source>
         <translation>Bandbegrenzte Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="302"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="328"/>
         <source>Bandlimited Ramp wave</source>
         <translation>Bandbegrenzte Rampenwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="303"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="329"/>
         <source>Bandlimited Square wave</source>
         <translation>Bandbegrenzte Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="304"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="330"/>
         <source>Bandlimited Moog saw wave</source>
         <translation>Bandbegrenzte Moog-Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="305"/>
-        <location filename="../../plugins/Monstro/Monstro.h" line="323"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="331"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="349"/>
         <source>Soft square wave</source>
         <translation>Weiche Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="306"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="332"/>
         <source>Absolute sine wave</source>
         <translation>Absolute Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="307"/>
-        <location filename="../../plugins/Monstro/Monstro.h" line="325"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="333"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="351"/>
         <source>Exponential wave</source>
         <translation>Exponentielle Welle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="308"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="334"/>
         <source>White noise</source>
         <translation>Weißes Rauschen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="309"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="335"/>
         <source>Digital Triangle wave</source>
         <translation>Digitale Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="310"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="336"/>
         <source>Digital Saw wave</source>
         <translation>Digitale Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="311"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="337"/>
         <source>Digital Ramp wave</source>
         <translation>Digitale Rampenwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="312"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="338"/>
         <source>Digital Square wave</source>
         <translation>Digitale Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="313"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="339"/>
         <source>Digital Moog saw wave</source>
         <translation>Digitale Moog-Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="318"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="344"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="319"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="345"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="320"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="346"/>
         <source>Ramp wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="321"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="347"/>
         <source>Square wave</source>
         <translation>Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="322"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="348"/>
         <source>Moog saw wave</source>
         <translation>Moog-Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="324"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="350"/>
         <source>Abs. sine wave</source>
         <translation>Abs. Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="326"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="352"/>
         <source>Random</source>
         <translation>Zufällig</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.h" line="327"/>
+        <location filename="../../plugins/Monstro/Monstro.h" line="353"/>
         <source>Random smooth</source>
         <translation>Zufällig gleitend</translation>
     </message>
@@ -4485,147 +4663,147 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::OpulenzInstrument</name>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="99"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="98"/>
         <source>Patch</source>
         <translation>Patch</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="100"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="99"/>
         <source>Op 1 attack</source>
         <translation>Op-1-Anschwellzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="101"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="100"/>
         <source>Op 1 decay</source>
         <translation>Op-1-Abfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="102"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="101"/>
         <source>Op 1 sustain</source>
         <translation>Op-1-Dauerpegel</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="103"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="102"/>
         <source>Op 1 release</source>
         <translation>Op-1-Ausklingzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="104"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="103"/>
         <source>Op 1 level</source>
         <translation>Op-1-Stärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="105"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="104"/>
         <source>Op 1 level scaling</source>
         <translation>Op-1-Stärkenskalierung</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="106"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="105"/>
         <source>Op 1 frequency multiplier</source>
         <translation>Op-1-Frequenzmultiplikator</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="107"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="106"/>
         <source>Op 1 feedback</source>
         <translation>Op-1-Rückkopplung</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="108"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="107"/>
         <source>Op 1 key scaling rate</source>
         <translation>Op-1-Tonart-Skalierungsrate</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="109"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="108"/>
         <source>Op 1 percussive envelope</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="110"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="109"/>
         <source>Op 1 tremolo</source>
         <translation>Op-1-Tremolo</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="111"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="110"/>
         <source>Op 1 vibrato</source>
         <translation>Op-1-Vibrato</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="116"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="115"/>
         <source>Op 1 waveform</source>
         <translation>Op-1-Wellenform</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="119"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="118"/>
         <source>Op 2 attack</source>
         <translation>Op-2-Anschwellzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="120"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="119"/>
         <source>Op 2 decay</source>
         <translation>Op-2-Abfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="121"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="120"/>
         <source>Op 2 sustain</source>
         <translation>Op-2-Dauerpegel</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="122"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="121"/>
         <source>Op 2 release</source>
         <translation>Op-2-Ausklingzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="123"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="122"/>
         <source>Op 2 level</source>
         <translation>Op-2-Stärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="124"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="123"/>
         <source>Op 2 level scaling</source>
         <translation>Op-2-Stärkenskalierung</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="125"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="124"/>
         <source>Op 2 frequency multiplier</source>
         <translation>Op-2-Frequenzmultiplikator</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="126"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="125"/>
         <source>Op 2 key scaling rate</source>
         <translation>Op-2-Tonart-Skalierungsrate</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="127"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="126"/>
         <source>Op 2 percussive envelope</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="128"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="127"/>
         <source>Op 2 tremolo</source>
         <translation>Op-2-Tremolo</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="129"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="128"/>
         <source>Op 2 vibrato</source>
         <translation>Op-2-Vibrato</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="134"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="133"/>
         <source>Op 2 waveform</source>
         <translation>Op-2-Wellenform</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="136"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="135"/>
         <source>FM</source>
         <translation>FM</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="137"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="136"/>
         <source>Vibrato depth</source>
         <translation>Vibrato-Tiefe</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="138"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="137"/>
         <source>Tremolo depth</source>
         <translation>Tremolo-Tiefe</translation>
     </message>
@@ -4646,29 +4824,29 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::OscillatorObject</name>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="537"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="557"/>
         <source>Osc %1 waveform</source>
         <translation>Oszillator %1 Wellenform</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="539"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="559"/>
         <source>Osc %1 harmonic</source>
         <translation>Oszillator %1 Harmonie</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="541"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="561"/>
         <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="74"/>
         <source>Osc %1 volume</source>
         <translation>Oszillator %1 Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="543"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="563"/>
         <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="76"/>
         <source>Osc %1 panning</source>
         <translation>Oszillator %1 Balance</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="545"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="565"/>
         <source>Osc %1 stereo detuning</source>
         <translation>Oszillator-%1-Stereoverstimmung</translation>
     </message>
@@ -4709,34 +4887,6 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
     </message>
 </context>
 <context>
-    <name>lmms::OscilloscopeControls</name>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControls.cpp" line="36"/>
-        <source>Amplitude</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControls.cpp" line="37"/>
-        <source>Length</source>
-        <translation>Länge</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControls.cpp" line="38"/>
-        <source>Phase</source>
-        <translation>Phase</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControls.cpp" line="39"/>
-        <source>Pause</source>
-        <translation>Pause</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControls.cpp" line="40"/>
-        <source>Stereo</source>
-        <translation>Stereo</translation>
-    </message>
-</context>
-<context>
     <name>lmms::PatternTrack</name>
     <message>
         <location filename="../../src/tracks/PatternTrack.cpp" line="49"/>
@@ -4770,42 +4920,42 @@ Dieser Chip wurde in Commodore-64-Computern genutzt.</translation>
 <context>
     <name>lmms::PeakControllerEffectControls</name>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="42"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="41"/>
         <source>Base value</source>
         <translation>Grundwert</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="43"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="42"/>
         <source>Modulation amount</source>
         <translation>Modulationsintensität</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="44"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="43"/>
         <source>Attack</source>
         <translation>Anschwellzeit (attack)</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="45"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="44"/>
         <source>Release</source>
         <translation>Ausklingzeit (release)</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="46"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="45"/>
         <source>Treshold</source>
         <translation>Schwellwert</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="47"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="46"/>
         <source>Mute output</source>
         <translation>Ausgang stumm</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="48"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="47"/>
         <source>Absolute value</source>
         <translation>Absolutwert</translation>
     </message>
     <message>
-        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="49"/>
+        <location filename="../../plugins/PeakControllerEffect/PeakControllerEffectControls.cpp" line="48"/>
         <source>Amount multiplicator</source>
         <translation>Intensitätsfaktor</translation>
     </message>
@@ -5038,7 +5188,7 @@ Grund: »%2«</translation>
 <context>
     <name>lmms::SampleClip</name>
     <message>
-        <location filename="../../src/core/SampleClip.cpp" line="330"/>
+        <location filename="../../src/core/SampleClip.cpp" line="316"/>
         <source>Sample not found</source>
         <translation>Sample nicht gefunden</translation>
     </message>
@@ -5078,72 +5228,72 @@ Grund: »%2«</translation>
 <context>
     <name>lmms::Sf2Instrument</name>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="143"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="134"/>
         <source>Bank</source>
         <translation>Bank</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="144"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="135"/>
         <source>Patch</source>
         <translation>Patch</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="145"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="136"/>
         <source>Gain</source>
         <translation>Verstärkung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="146"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="137"/>
         <source>Reverb</source>
         <translation>Hall</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="147"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="138"/>
         <source>Reverb room size</source>
         <translation>Hallraumgröße</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="148"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="139"/>
         <source>Reverb damping</source>
         <translation>Halldämpfung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="149"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="140"/>
         <source>Reverb width</source>
         <translation>Hallweite</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="150"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="141"/>
         <source>Reverb level</source>
         <translation>Hallstärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="151"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="142"/>
         <source>Chorus</source>
         <translation>Chorus</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="152"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="143"/>
         <source>Chorus voices</source>
         <translation>Chorusstimmen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="153"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="144"/>
         <source>Chorus level</source>
         <translation>Chorusstärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="154"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="145"/>
         <source>Chorus speed</source>
         <translation>Chorusgeschwindigkeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="155"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="146"/>
         <source>Chorus depth</source>
         <translation>Chorustiefe</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="409"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="406"/>
         <source>A soundfont %1 could not be loaded.</source>
         <translation>Eine Soundfont %1 konnte nicht geladen werden.</translation>
     </message>
@@ -5151,7 +5301,7 @@ Grund: »%2«</translation>
 <context>
     <name>lmms::SfxrInstrument</name>
     <message>
-        <location filename="../../plugins/Sfxr/Sfxr.cpp" line="345"/>
+        <location filename="../../plugins/Sfxr/Sfxr.cpp" line="354"/>
         <source>Wave</source>
         <translation>Welle</translation>
     </message>
@@ -5194,22 +5344,22 @@ Grund: »%2«</translation>
     <message>
         <location filename="../../plugins/SlewDistortion/SlewDistortionControls.cpp" line="37"/>
         <source>Type 1</source>
-        <translation>Typ 1</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/SlewDistortion/SlewDistortionControls.cpp" line="38"/>
         <source>Type 2</source>
-        <translation>Typ 2</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/SlewDistortion/SlewDistortionControls.cpp" line="39"/>
         <source>Drive 1</source>
-        <translation>Laufwerk 1</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/SlewDistortion/SlewDistortionControls.cpp" line="40"/>
         <source>Drive 2</source>
-        <translation>Laufwerk 2</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../plugins/SlewDistortion/SlewDistortionControls.cpp" line="41"/>
@@ -5415,32 +5565,38 @@ Grund: »%2«</translation>
 <context>
     <name>lmms::SlicerT</name>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="60"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="61"/>
         <source>Note threshold</source>
         <translation>Notenschwellwert</translation>
     </message>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="61"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="62"/>
         <source>FadeOut</source>
         <translation>Ausblenden</translation>
     </message>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="62"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="63"/>
         <source>Original bpm</source>
         <translation>Ursprüngliche bpm</translation>
     </message>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="63"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="64"/>
         <source>Slice snap</source>
         <translation>Slice einrasten</translation>
     </message>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="64"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="65"/>
         <source>BPM sync</source>
         <translation>BPM-Sync.</translation>
     </message>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="359"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="340"/>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="376"/>
+        <source>slice_%1</source>
+        <translation>slice_%1</translation>
+    </message>
+    <message>
+        <location filename="../../plugins/SlicerT/SlicerT.cpp" line="360"/>
         <source>Sample not found: %1</source>
         <translation>Sample nicht gefunden: %1</translation>
     </message>
@@ -5463,32 +5619,32 @@ Grund: »%2«</translation>
         <translation>Master-Tonhöhe</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1040"/>
+        <location filename="../../src/core/Song.cpp" line="1052"/>
         <source>Aborting project load</source>
         <translation>Projektladen abbrechen</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1041"/>
+        <location filename="../../src/core/Song.cpp" line="1053"/>
         <source>Project file contains local paths to plugins, which could be used to run malicious code.</source>
         <translation>Projektdatei enthält lokale Pfaden zu Plugins, welche benutzt werden können, um Schadcode auszuführen.</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1046"/>
+        <location filename="../../src/core/Song.cpp" line="1058"/>
         <source>Can&apos;t load project: Project file contains local paths to plugins.</source>
         <translation>Projekt kann nicht geladen werden: Projektdatei enthält lokale Pfade zu Plugins.</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1198"/>
+        <location filename="../../src/core/Song.cpp" line="1214"/>
         <source>LMMS Error report</source>
         <translation>LMMS-Fehlerbericht</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1491"/>
+        <location filename="../../src/core/Song.cpp" line="1511"/>
         <source> (repeated %1 times)</source>
         <translation> (%1 mal wiederholt)</translation>
     </message>
     <message>
-        <location filename="../../src/core/Song.cpp" line="1498"/>
+        <location filename="../../src/core/Song.cpp" line="1518"/>
         <source>The following errors occurred while loading: </source>
         <translation>Die folgenden Fehler sind beim Laden aufgetreten: </translation>
     </message>
@@ -5527,12 +5683,12 @@ Grund: »%2«</translation>
 <context>
     <name>lmms::Track</name>
     <message>
-        <location filename="../../src/core/Track.cpp" line="54"/>
+        <location filename="../../src/core/Track.cpp" line="64"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/core/Track.cpp" line="55"/>
+        <location filename="../../src/core/Track.cpp" line="65"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
@@ -5625,12 +5781,12 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::VestigeInstrument</name>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="358"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="364"/>
         <source>Loading plugin</source>
         <translation>Lade Plugin</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="359"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="365"/>
         <source>Please wait while loading the VST plugin...</source>
         <translation>Bitte warten, während das VST-Plugin geladen wird …</translation>
     </message>
@@ -5749,43 +5905,43 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::VstPlugin</name>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="535"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="506"/>
         <source>Open Preset</source>
         <translation>Preset öffnen</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="535"/>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="633"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="506"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="582"/>
         <source>VST Plugin Preset (*.fxp *.fxb)</source>
         <translation>VST-Plugin-Preset (*.fxp *.fxb)</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="629"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="578"/>
         <source>: default</source>
         <translation>: Standard</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="632"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="581"/>
         <source>Save Preset</source>
         <translation>Preset speichern</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="632"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="581"/>
         <source>.fxp</source>
         <translation>.fxp</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="647"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="596"/>
         <source>.FXP</source>
         <translation>.FXP</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="647"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="596"/>
         <source>.FXB</source>
         <translation>.FXB</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="649"/>
+        <location filename="../../plugins/VstBase/VstPlugin.cpp" line="598"/>
         <source>.fxb</source>
         <translation>.fxb</translation>
     </message>
@@ -6050,7 +6206,7 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::graphModel</name>
     <message>
-        <location filename="../../src/gui/widgets/Graph.cpp" line="467"/>
+        <location filename="../../src/gui/widgets/Graph.cpp" line="462"/>
         <source>Graph</source>
         <translation>Graph</translation>
     </message>
@@ -6058,42 +6214,42 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::gui::AmplifierControlDialog</name>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="57"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="56"/>
         <source>VOL</source>
         <translation>LAU</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="57"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="56"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="58"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="57"/>
         <source>PAN</source>
         <translation>BAL</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="58"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="57"/>
         <source>Panning:</source>
         <translation>Balance:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="59"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="58"/>
         <source>LEFT</source>
         <translation>LINKS</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="59"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="58"/>
         <source>Left gain:</source>
         <translation>Linke Verstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="60"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="59"/>
         <source>RIGHT</source>
         <translation>RECHTS</translation>
     </message>
     <message>
-        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="60"/>
+        <location filename="../../plugins/Amplifier/AmplifierControlDialog.cpp" line="59"/>
         <source>Right gain:</source>
         <translation>Rechte Verstärkung:</translation>
     </message>
@@ -6144,22 +6300,22 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
         <translation>Samplewiedergabe über Noten hinweg fortsetzen</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="119"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="120"/>
         <source>Amplify:</source>
         <translation>Verstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="123"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="124"/>
         <source>Start point:</source>
         <translation>Startpunkt:</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="127"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="128"/>
         <source>End point:</source>
         <translation>Endpunkt:</translation>
     </message>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="131"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorView.cpp" line="132"/>
         <source>Loopback point:</source>
         <translation>Schleifenrückkehrpunkt:</translation>
     </message>
@@ -6167,48 +6323,9 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::gui::AudioFileProcessorWaveView</name>
     <message>
-        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorWaveView.cpp" line="310"/>
+        <location filename="../../plugins/AudioFileProcessor/AudioFileProcessorWaveView.cpp" line="304"/>
         <source>Sample length:</source>
         <translation>Samplelänge:</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::AudioPortAudioSetupWidget</name>
-    <message>
-        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="276"/>
-        <source>Input device</source>
-        <translation>Eingabegerät</translation>
-    </message>
-    <message>
-        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="277"/>
-        <source>Output device</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="284"/>
-        <source>Backend</source>
-        <translation>Backend</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::AudioPortAudioSetupWidget::DeviceSelectorWidget</name>
-    <message>
-        <location filename="../../src/core/audio/AudioPortAudio.cpp" line="224"/>
-        <source>Channels</source>
-        <translation>Kanäle</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::AutomatableSlider</name>
-    <message>
-        <location filename="../../src/gui/widgets/AutomatableSlider.cpp" line="121"/>
-        <source>Set value</source>
-        <translation>Wert setzen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/widgets/AutomatableSlider.cpp" line="122"/>
-        <source>Please enter a new value between %1 and %2:</source>
-        <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
 </context>
 <context>
@@ -6259,7 +6376,7 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
         <translation>»%1« trennen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/AutomationClipView.cpp" line="438"/>
+        <location filename="../../src/gui/clips/AutomationClipView.cpp" line="436"/>
         <source>Model is already connected to this clip.</source>
         <translation>Modell ist bereits mit diesem Clip verbunden.</translation>
     </message>
@@ -6267,147 +6384,147 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::gui::AutomationEditor</name>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="345"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="356"/>
         <source>Edit Value</source>
         <translation>Wert bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="347"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="358"/>
         <source>New outValue</source>
         <translation>Neuer outValue</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="348"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="359"/>
         <source>New inValue</source>
         <translation>Neuer inValue</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="1057"/>
-        <source>Double-click on an automation clip in Song Editor to open it here</source>
-        <translation type="unfinished"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="1416"/>
+        <source>Please open an automation clip by double-clicking on it!</source>
+        <translation>Bitte öffnen Sie einen Automations-Clip, indem Sie ihn doppelklicken!</translation>
     </message>
 </context>
 <context>
     <name>lmms::gui::AutomationEditorWindow</name>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2013"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2054"/>
         <source>Play/pause current clip (Space)</source>
         <translation>Aktuellen Clip abspielen/pausieren (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2015"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2056"/>
         <source>Stop playing of current clip (Space)</source>
         <translation>Wiedergabe des aktuellen Clips stoppen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2018"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2059"/>
         <source>Edit actions</source>
         <translation>Aktionen bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2021"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2062"/>
         <source>Draw mode (Shift+D)</source>
         <translation>Zeichnenmodus (Umschalt+D)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2026"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2066"/>
         <source>Erase mode (Shift+E)</source>
         <translation>Radiermodus (Umschalt+E)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2029"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2069"/>
         <source>Draw outValues mode (Shift+C)</source>
         <translation>outValues-Zeichnen-Modus (Umschalt+C)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2032"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2072"/>
         <source>Edit tangents mode (Shift+T)</source>
         <translation>Tangenten-Bearbeiten-Modus (Umschalt+T)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2036"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2076"/>
         <source>Flip vertically</source>
         <translation>Vertikal spiegeln</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2037"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2077"/>
         <source>Flip horizontally</source>
         <translation>Horizontal spiegeln</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2049"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2089"/>
         <source>Interpolation controls</source>
         <translation>Interpolationsregler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2054"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2094"/>
         <source>Discrete progression</source>
         <translation>Diskretes Fortschreiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2058"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2098"/>
         <source>Linear progression</source>
         <translation>Lineares Fortschreiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2060"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2100"/>
         <source>Cubic Hermite progression</source>
         <translation>Kubisch hermitesches Fortschreiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2067"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2107"/>
         <source>Tension value for spline</source>
         <translation>Spannungswert für Spline</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2076"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2116"/>
         <source>Tension: </source>
         <translation>Spannung: </translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2084"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2124"/>
         <source>Zoom controls</source>
         <translation>Zoom-Regler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2091"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2131"/>
         <source>Horizontal zooming</source>
         <translation>Horizontales zoomen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2109"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2149"/>
         <source>Vertical zooming</source>
         <translation>Vertikales zoomen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2130"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2170"/>
         <source>Quantization controls</source>
         <translation>Quantisierungssteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2137"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2177"/>
         <source>Quantization</source>
         <translation>Quantisierung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2146"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2186"/>
         <source>Clear ghost notes</source>
         <translation>Geistnoten leeren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2178"/>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2294"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2218"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2334"/>
         <source>Automation Editor - no clip</source>
         <translation>Automations-Editor – kein Clip</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2182"/>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2298"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2222"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2338"/>
         <source>Automation Editor - %1</source>
         <translation>Automations-Editor – %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2235"/>
+        <location filename="../../src/gui/editors/AutomationEditor.cpp" line="2275"/>
         <source>Model is already connected to this clip.</source>
         <translation>Modell ist bereits mit diesem Clip verbunden.</translation>
     </message>
@@ -6678,7 +6795,7 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
         <translation>Nur Regler mit einer Verbindng anzeigen.</translation>
     </message>
     <message>
-        <location filename="../../plugins/CarlaBase/Carla.cpp" line="859"/>
+        <location filename="../../plugins/CarlaBase/Carla.cpp" line="870"/>
         <source> - Parameters</source>
         <translation> - Parameter</translation>
     </message>
@@ -6686,119 +6803,119 @@ Bitte stellen Sie sicher, dass Sie Leserechte auf diese Datei sowie das Verzeich
 <context>
     <name>lmms::gui::ClipView</name>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="525"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="697"/>
         <source>Current position</source>
         <translation>Aktuelle Position</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="533"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="705"/>
         <source>Current length</source>
         <translation>Aktuelle Länge</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="534"/>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="801"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="706"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="985"/>
         <source>%1:%2 (%3:%4 to %5:%6)</source>
         <translation>%1:%2 (%3:%4 bis %5:%6)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="555"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="727"/>
         <source>Press &lt;%1&gt; and drag to make a copy.</source>
         <translation>&lt;%1&gt; drücken und ziehen, um eine Kopie zu erstellen.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="560"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="732"/>
         <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized splitting.
 Press &lt;Shift&gt; for destructive splitting.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="561"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="733"/>
         <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized splitting.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="565"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="737"/>
         <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized resizing.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="567"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="739"/>
         <source>Hint</source>
         <translation>Tipp</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="888"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1086"/>
         <source>Delete (middle mousebutton)</source>
         <translation>Löschen (mittlere Maustaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="889"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1087"/>
         <source>Delete selection (middle mousebutton)</source>
         <translation>Auswahl löschen (mittlere Maustaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="897"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1095"/>
         <source>Cut</source>
         <translation>Ausschneiden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="898"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1096"/>
         <source>Cut selection</source>
         <translation>Auswahl ausschneiden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="905"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1103"/>
         <source>Copy</source>
         <translation>Kopieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="906"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1104"/>
         <source>Copy selection</source>
         <translation>Auswahl kopieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="911"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1109"/>
         <source>Paste</source>
         <translation>Einfügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="925"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1117"/>
         <source>Mute/unmute (&lt;%1&gt; + middle click)</source>
         <translation>Stumm/Laut schalten (&lt;%1&gt; + Mittelklick)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="926"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1118"/>
         <source>Mute/unmute selection (&lt;%1&gt; + middle click)</source>
         <translation>Auswahl stummschalten / Stummschaltung aufheben (&lt;%1&gt; + Mittelklick)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="931"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1123"/>
         <source>Clip color</source>
         <translation>Clip-Farbe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="933"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1125"/>
         <source>Change</source>
         <translation>Ändern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="934"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1126"/>
         <source>Reset</source>
         <translation>Zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="935"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1127"/>
         <source>Pick random</source>
         <translation>Zufällig wählen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="940"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1132"/>
         <source>Disable auto-resize</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/clips/ClipView.cpp" line="940"/>
+        <location filename="../../src/gui/clips/ClipView.cpp" line="1132"/>
         <source>Enable auto-resize</source>
         <translation type="unfinished"/>
     </message>
@@ -7258,42 +7375,42 @@ Press &lt;Shift&gt; for destructive splitting.</source>
 <context>
     <name>lmms::gui::ControllerView</name>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="69"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="70"/>
         <source>Controls</source>
         <translation>Steuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="128"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="147"/>
         <source>Rename controller</source>
         <translation>Controller umbenennen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="129"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="148"/>
         <source>Enter the new name for this controller</source>
         <translation>Geben Sie einen neuen Namen für diesen Controller ein</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="136"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="155"/>
         <source>LFO</source>
         <translation>LFO</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="160"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="179"/>
         <source>Move &amp;up</source>
         <translation>Nach &amp;oben verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="161"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="180"/>
         <source>Move &amp;down</source>
         <translation>Nach &amp;unten verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="164"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="183"/>
         <source>&amp;Remove this controller</source>
         <translation>Diesen Controller &amp;entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ControllerView.cpp" line="165"/>
+        <location filename="../../src/gui/ControllerView.cpp" line="184"/>
         <source>Re&amp;name this controller</source>
         <translation>Diesen Controller umbe&amp;nennen</translation>
     </message>
@@ -7359,14 +7476,14 @@ Press &lt;Shift&gt; for destructive splitting.</source>
 <context>
     <name>lmms::gui::DelayControlsDialog</name>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="48"/>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="47"/>
         <source>DELAY</source>
         <translation>VERZÖ</translation>
     </message>
     <message>
         <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="51"/>
-        <source>Delay time:</source>
-        <translation>Verzögerungszeit:</translation>
+        <source>Delay time</source>
+        <translation>Verzögerungszeit</translation>
     </message>
     <message>
         <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="53"/>
@@ -7375,8 +7492,8 @@ Press &lt;Shift&gt; for destructive splitting.</source>
     </message>
     <message>
         <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="57"/>
-        <source>Feedback amount:</source>
-        <translation>Rückkopplungsstärke:</translation>
+        <source>Feedback amount</source>
+        <translation>Rückkopplungsstärke</translation>
     </message>
     <message>
         <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="59"/>
@@ -7384,95 +7501,95 @@ Press &lt;Shift&gt; for destructive splitting.</source>
         <translation>RATE</translation>
     </message>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="62"/>
-        <source>LFO frequency:</source>
-        <translation>LFO-Frequenz:</translation>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="63"/>
+        <source>LFO frequency</source>
+        <translation>LFO-Frequenz</translation>
     </message>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="64"/>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="65"/>
         <source>AMNT</source>
         <translation>STÄ</translation>
     </message>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="67"/>
-        <source>LFO amount:</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="69"/>
+        <source>LFO amount</source>
+        <translation>LFO-Stärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="70"/>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="72"/>
         <source>Out gain</source>
         <translation>Aus-Verst.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="74"/>
-        <source>Gain:</source>
-        <translation>Verstärkung:</translation>
+        <location filename="../../plugins/Delay/DelayControlsDialog.cpp" line="76"/>
+        <source>Gain</source>
+        <translation>Verstärkung</translation>
     </message>
 </context>
 <context>
     <name>lmms::gui::DispersionControlDialog</name>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="50"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="49"/>
         <source>AMOUNT</source>
         <translation>STÄRKE</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="51"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="50"/>
         <source>Number of all-pass filters</source>
         <translation>Anzahl der Allpassfilter</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="54"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="53"/>
         <source>FREQ</source>
         <translation>FREQ</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="56"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="55"/>
         <source>Frequency:</source>
         <translation>Frequenz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="56"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="55"/>
         <source>Hz</source>
         <translation>Hz</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="59"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="58"/>
         <source>RESO</source>
         <translation>RESO</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="61"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="60"/>
         <source>Resonance:</source>
         <translation>Resonanz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="61"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="60"/>
         <source>octaves</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="64"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="63"/>
         <source>FEED</source>
         <translation>RÜKO</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="66"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="65"/>
         <source>Feedback:</source>
         <translation>Rückkopplung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="69"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="68"/>
         <source>DC Offset Removal</source>
         <translation>DC-Offset-Entfernung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="71"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="70"/>
         <source>DC</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="73"/>
+        <location filename="../../plugins/Dispersion/DispersionControlDialog.cpp" line="72"/>
         <source>Remove DC Offset</source>
         <translation>DC-Offset entfernen</translation>
     </message>
@@ -7480,68 +7597,68 @@ Press &lt;Shift&gt; for destructive splitting.</source>
 <context>
     <name>lmms::gui::DualFilterControlDialog</name>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="57"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="61"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="55"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="59"/>
         <source>FREQ</source>
         <translation>FREQ</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="57"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="61"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="55"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="59"/>
         <source>Cutoff frequency</source>
         <translation>Kennfrequenz</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="58"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="62"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="56"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="60"/>
         <source>RESO</source>
         <translation>RESO</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="58"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="62"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="56"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="60"/>
         <source>Resonance</source>
         <translation>Resonanz</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="59"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="63"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="57"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="61"/>
         <source>GAIN</source>
         <translation>VRST</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="59"/>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="63"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="57"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="61"/>
         <source>Gain</source>
         <translation>Verstärkung</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="60"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="58"/>
         <source>MIX</source>
         <translation>MIX</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="60"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="58"/>
         <source>Mix</source>
         <translation>Mischung</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="65"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="66"/>
         <source>Filter 1 enabled</source>
         <translation>Filter 1 aktiviert</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="66"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="67"/>
         <source>Filter 2 enabled</source>
         <translation>Filter 2 aktiviert</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="70"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="71"/>
         <source>Enable/disable filter 1</source>
         <translation>Filter 1 aktivieren/deaktivieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="73"/>
+        <location filename="../../plugins/DualFilter/DualFilterControlDialog.cpp" line="74"/>
         <source>Enable/disable filter 2</source>
         <translation>Filter 2 aktivieren/deaktivieren</translation>
     </message>
@@ -7554,91 +7671,91 @@ Press &lt;Shift&gt; for destructive splitting.</source>
         <translation>EING</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="66"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="67"/>
         <source>Input gain:</source>
         <translation>Eingangsverstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="68"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="69"/>
         <source>OUTPUT</source>
         <translation>AUSG</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="72"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="74"/>
         <source>Output gain:</source>
         <translation>Ausgabeverstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="74"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="76"/>
         <source>ATTACK</source>
         <translation>ATTACK</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="77"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="79"/>
         <source>Peak attack time:</source>
         <translation>Spitzen-Anschwellzeit:</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="79"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="81"/>
         <source>RELEASE</source>
         <translation>RELEASE</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="82"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="84"/>
         <source>Peak release time:</source>
         <translation>Spitzen-Ausklingzeit:</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="86"/>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="91"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="88"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="93"/>
         <source>Reset wavegraph</source>
         <translation>Wellenform zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="93"/>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="98"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="95"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="100"/>
         <source>Smooth wavegraph</source>
         <translation>Wellenform glätten</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="100"/>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="105"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="102"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="107"/>
         <source>Increase wavegraph amplitude by 1 dB</source>
         <translation>Die Amplitude des Wellengraphs um 1dB erhöhen</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="107"/>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="112"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="109"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="114"/>
         <source>Decrease wavegraph amplitude by 1 dB</source>
         <translation>Die Amplitude des Wellengraphs um 1dB vermindern</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="115"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="117"/>
         <source>Stereo mode: maximum</source>
         <translation>Stereomodus: maximum</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="120"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="122"/>
         <source>Process based on the maximum of both stereo channels</source>
         <translation>Basierend auf dem Maximum beider Stereokanäle verarbeiten</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="122"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="124"/>
         <source>Stereo mode: average</source>
         <translation>Stereomodus: Durchschnitt</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="127"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="129"/>
         <source>Process based on the average of both stereo channels</source>
         <translation>Basierend auf dem Durchschnitt beider Stereokanäle verarbeiten</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="129"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="131"/>
         <source>Stereo mode: unlinked</source>
         <translation>Stereomodus: unverknüpft</translation>
     </message>
     <message>
-        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="134"/>
+        <location filename="../../plugins/DynamicsProcessor/DynamicsProcessorControlDialog.cpp" line="136"/>
         <source>Process each stereo channel independently</source>
         <translation>Jeden Stereokanal unabhängig verarbeiten</translation>
     </message>
@@ -7646,32 +7763,32 @@ Press &lt;Shift&gt; for destructive splitting.</source>
 <context>
     <name>lmms::gui::Editor</name>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="100"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="102"/>
         <source>Transport controls</source>
         <translation>Transportsteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="108"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="110"/>
         <source>Play (Space)</source>
         <translation>Abspielen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="109"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="111"/>
         <source>Stop (Space)</source>
         <translation>Stopp (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="111"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="113"/>
         <source>Record</source>
         <translation>Aufnahme</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="112"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="114"/>
         <source>Record while playing</source>
         <translation>Aufnahme beim Abspielen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/Editor.cpp" line="113"/>
+        <location filename="../../src/gui/editors/Editor.cpp" line="115"/>
         <source>Toggle Step Recording</source>
         <translation>Schrittaufnahme umschalten</translation>
     </message>
@@ -7698,6 +7815,7 @@ Press &lt;Shift&gt; for destructive splitting.</source>
     </message>
     <message>
         <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="81"/>
+        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="286"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
@@ -7712,195 +7830,184 @@ Press &lt;Shift&gt; for destructive splitting.</source>
         <translation>Alle</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="140"/>
+        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="145"/>
         <source>Search</source>
         <translation>Suchen</translation>
     </message>
     <message>
+        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="287"/>
+        <source>Description</source>
+        <translation>Beschreibung</translation>
+    </message>
+    <message>
         <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="288"/>
-        <source>&lt;b&gt;Name: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="289"/>
-        <source>&lt;b&gt;Author: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/EffectSelectDialog.cpp" line="291"/>
-        <source>&lt;b&gt;Description: &lt;/b&gt;</source>
-        <translation type="unfinished"/>
+        <source>Author</source>
+        <translation>Autor</translation>
     </message>
 </context>
 <context>
     <name>lmms::gui::EffectView</name>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="63"/>
-        <location filename="../../src/gui/EffectView.cpp" line="259"/>
+        <location filename="../../src/gui/EffectView.cpp" line="64"/>
         <source>On/Off</source>
         <translation>Ein/Aus</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="67"/>
+        <location filename="../../src/gui/EffectView.cpp" line="66"/>
         <source>W/D</source>
         <translation>W/D</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="70"/>
+        <location filename="../../src/gui/EffectView.cpp" line="69"/>
         <source>Wet Level:</source>
         <translation>Wet-Level:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="73"/>
+        <location filename="../../src/gui/EffectView.cpp" line="72"/>
         <source>DECAY</source>
         <translation>DECAY</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="76"/>
+        <location filename="../../src/gui/EffectView.cpp" line="75"/>
         <source>Time:</source>
         <translation>Zeit:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="82"/>
+        <location filename="../../src/gui/EffectView.cpp" line="81"/>
         <source>Controls</source>
         <translation>Regler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="166"/>
+        <location filename="../../src/gui/EffectView.cpp" line="192"/>
         <source>Move &amp;up</source>
         <translation>Nach &amp;oben verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="169"/>
+        <location filename="../../src/gui/EffectView.cpp" line="195"/>
         <source>Move &amp;down</source>
         <translation>Nach &amp;unten verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/EffectView.cpp" line="173"/>
+        <location filename="../../src/gui/EffectView.cpp" line="199"/>
         <source>&amp;Remove this plugin</source>
         <translation>Plugin entfe&amp;rnen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/EffectView.cpp" line="254"/>
-        <source>Corrupted audio detected: muting affected channels</source>
-        <translation type="unfinished"/>
     </message>
 </context>
 <context>
     <name>lmms::gui::EnvelopeAndLfoView</name>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="89"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="175"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="90"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="176"/>
         <source>AMT</source>
         <translation>INT</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="89"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="175"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="90"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="176"/>
         <source>Modulation amount:</source>
         <translation>Modulationsintensität:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="95"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="165"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="96"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="166"/>
         <source>DEL</source>
         <translation>DEL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="95"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="165"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="96"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="166"/>
         <source>Pre-delay:</source>
         <translation>Vorverzögerung:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="98"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="168"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="99"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="169"/>
         <source>ATT</source>
         <translation>ATT</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="98"/>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="168"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="99"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="169"/>
         <source>Attack:</source>
         <translation>Anschwellzeit (attack):</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="101"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="102"/>
         <source>HOLD</source>
         <translation>HOLD</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="101"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="102"/>
         <source>Hold:</source>
         <translation>Haltezeit (hold):</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="104"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="105"/>
         <source>DEC</source>
         <translation>DEC</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="104"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="105"/>
         <source>Decay:</source>
         <translation>Abfallzeit (decay):</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="107"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="108"/>
         <source>SUST</source>
         <translation>SUST</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="107"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="108"/>
         <source>Sustain:</source>
         <translation>Dauerpegel (sustain):</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="110"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="111"/>
         <source>REL</source>
         <translation>REL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="110"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="111"/>
         <source>Release:</source>
         <translation>Ausklingzeit (release):</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="171"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="172"/>
         <source>SPD</source>
         <translation>GSW</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="172"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="173"/>
         <source>Frequency:</source>
         <translation>Frequenz:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="181"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="182"/>
         <source>FREQ x 100</source>
         <translation>FREQ ×100</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="182"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="183"/>
         <source>Multiply LFO frequency by 100</source>
         <translation>LFO-Frequenz mit 100 multiplizieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="185"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="186"/>
         <source>MOD ENV AMOUNT</source>
         <translation>HÜLLK.INT. MOD.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="186"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="187"/>
         <source>Control envelope amount by this LFO</source>
         <translation>Hüllkurvenintensität mit dieser LFO steuern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="274"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="275"/>
         <source>Hint</source>
         <translation>Tipp</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="275"/>
+        <location filename="../../src/gui/instrument/EnvelopeAndLfoView.cpp" line="276"/>
         <source>Drag and drop a sample into this window.</source>
         <translation>Ziehen und legen Sie ein Sample in diesem Fenster ab.</translation>
     </message>
@@ -8003,32 +8110,32 @@ Press &lt;Shift&gt; for destructive splitting.</source>
         <translation>Ausgabeverstärkung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="111"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="112"/>
         <source>Bandwidth: </source>
         <translation>Bandbreite: </translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="111"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="112"/>
         <source> Octave</source>
         <translation> Oktave</translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="112"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="113"/>
         <source>Resonance: </source>
         <translation>Resonanz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="117"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="119"/>
         <source>Frequency:</source>
         <translation>Frequenz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="199"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="201"/>
         <source>LP group</source>
         <translation>TP-Gruppe</translation>
     </message>
     <message>
-        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="205"/>
+        <location filename="../../plugins/Eq/EqControlsDialog.cpp" line="207"/>
         <source>HP group</source>
         <translation>HP-Gruppe</translation>
     </message>
@@ -8067,123 +8174,37 @@ Please make sure you have write permission to the file and the directory contain
 Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch das Verzeichnis, das sie enthält, haben, und versuchen Sie es erneut!</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="56"/>
-        <source>File format:</source>
-        <translation>Dateiformat:</translation>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="47"/>
+        <source>Export project to %1</source>
+        <translation>Projekt nach %1 exportieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="58"/>
-        <source>Sampling rate:</source>
-        <translation>Sample-Rate:</translation>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="87"/>
+        <source>( Fastest - biggest )</source>
+        <translation>( Schnellstes – größtes )</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="60"/>
-        <source>Bit rate:</source>
-        <translation type="unfinished"/>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="88"/>
+        <source>( Slowest - smallest )</source>
+        <translation>( Langsamstes – kleinstes )</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="62"/>
-        <source>Bit depth:</source>
-        <translation>Bittiefe:</translation>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="103"/>
+        <source>%1 Hz</source>
+        <translation>%1 Hz</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="66"/>
-        <source>Compression level:</source>
-        <translation>Kompressionsstufe:</translation>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="260"/>
+        <source>Error</source>
+        <translation>Fehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="68"/>
-        <source>File format settings</source>
-        <translation>Dateiformateinstellungen</translation>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="261"/>
+        <source>Error while determining file-encoder device. Please try to choose a different output format.</source>
+        <translation>Fehler beim Bestimmen des Datei-Enkoder-Geräts. Bitte wählen Sie ein anderes Ausgabeformat.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="70"/>
-        <source>Export as loop (remove extra bar)</source>
-        <translation>Als Schleife exportieren (Zusatztakt entfernen)</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="71"/>
-        <source>Export between loop markers</source>
-        <translation>Export zwischen den Schleifenmarkierungen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="72"/>
-        <source>Render looped section:</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="74"/>
-        <source>Start</source>
-        <translation>Start</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="75"/>
-        <source>Cancel</source>
-        <translation>Abbrechen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="80"/>
-        <source>Export project</source>
-        <translation>Projekt exportieren</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="90"/>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="96"/>
-        <source>%1 %2</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="105"/>
-        <source>16 Bit integer</source>
-        <translation>16 Bit Ganzzahl</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="108"/>
-        <source>24 Bit integer</source>
-        <translation>24 Bit Ganzzahl</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="111"/>
-        <source>32 Bit float</source>
-        <translation>32 Bit Fließkommazahl</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="124"/>
-        <source>Mono</source>
-        <translation>Mono</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="127"/>
-        <source>Stereo</source>
-        <translation>Stereo</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="130"/>
-        <source>Joint stereo</source>
-        <translation>Verbund-Stereo</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="144"/>
-        <source>%1 (Fastest, biggest)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="147"/>
-        <source>%1 (Slowest, smallest)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="160"/>
-        <source>Export settings</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="183"/>
-        <source> time(s)</source>
-        <translation> mal</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="293"/>
+        <location filename="../../src/gui/modals/ExportProjectDialog.cpp" line="292"/>
         <source>Rendering: %1%</source>
         <translation>Rendern: %1 %</translation>
     </message>
@@ -8191,30 +8212,25 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::Fader</name>
     <message>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="91"/>
-        <source>Volume:</source>
-        <translation>Lautstärke:</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="137"/>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="152"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="136"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="151"/>
         <source>Set value</source>
         <translation>Wert setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="138"/>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="153"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="137"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="152"/>
         <source>Please enter a new value between %1 and %2:</source>
         <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="520"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="515"/>
         <source>Volume: %1 dB</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="527"/>
-        <location filename="../../src/gui/widgets/Fader.cpp" line="535"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="522"/>
+        <location filename="../../src/gui/widgets/Fader.cpp" line="530"/>
         <source>-inf</source>
         <translation>-unendl.</translation>
     </message>
@@ -8222,32 +8238,32 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::FileBrowser</name>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="94"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="92"/>
         <source>Browser</source>
         <translation>Browser</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="106"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="104"/>
         <source>Search</source>
         <translation>Suchen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="116"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="114"/>
         <source>Refresh list</source>
         <translation>Liste aktualisieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="193"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="185"/>
         <source>User content</source>
         <translation>Benutzerinhalt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="198"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="190"/>
         <source>Factory content</source>
         <translation>Mitgelieferter Inhalt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="202"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="194"/>
         <source>Hidden content</source>
         <translation>Versteckter Inhalt</translation>
     </message>
@@ -8255,112 +8271,113 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::FileBrowserTreeWidget</name>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="609"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="585"/>
         <source>Finder</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="611"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="587"/>
         <source>Explorer</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="613"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="589"/>
         <source>file manager</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="645"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="612"/>
         <source>Show in %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="653"/>
-        <source>Remove favorite file</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="658"/>
-        <source>Add favorite file</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="663"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="618"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="637"/>
         <source>Send to active instrument-track</source>
         <translation>An aktive Instrumentspur senden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="666"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="626"/>
+        <source>Remove favorite file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../../src/gui/FileBrowser.cpp" line="631"/>
+        <source>Add favorite file</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../../src/gui/FileBrowser.cpp" line="640"/>
         <source>Song Editor</source>
         <translation>Song-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="667"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="645"/>
         <source>Pattern Editor</source>
         <translation>Pattern-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="675"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="655"/>
         <source>Open in %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="681"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="661"/>
         <source>Remove favorite folder</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="685"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="665"/>
         <source>Add favorite folder</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="731"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="691"/>
         <source>Send to new AudioFileProcessor instance</source>
         <translation>Zu neuer AudioFileProcessor-Instanz senden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="732"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="692"/>
         <source>Send to new instrument track</source>
         <translation>Zu neuer Instrumentspur senden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="735"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="695"/>
         <source> (%2Enter)</source>
         <translation> (%2Enter)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="742"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="702"/>
         <source>Send to new sample track (Shift + Enter)</source>
         <translation>Zu neuer Sample-Spur senden (Umschalt + Enter)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="750"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="710"/>
         <source>Send to new SlicerT instance</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="809"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="767"/>
         <source>Loading sample</source>
         <translation>Sample laden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="810"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="768"/>
         <source>Please wait, loading sample for preview...</source>
         <translation>Bitte warten, lade Sample für Vorschau …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="840"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="798"/>
         <source>Error</source>
         <translation>Fehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="841"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="799"/>
         <source>%1 does not appear to be a valid %2 file</source>
         <translation>%1 scheint keine gültige »%2«-Datei zu sein</translation>
     </message>
     <message>
-        <location filename="../../src/gui/FileBrowser.cpp" line="1131"/>
+        <location filename="../../src/gui/FileBrowser.cpp" line="1091"/>
         <source>--- Factory files ---</source>
         <translation>--- Mitgelieferte Dateien ---</translation>
     </message>
@@ -8368,22 +8385,17 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::FileDialog</name>
     <message>
-        <location filename="../../src/gui/modals/FileDialog.cpp" line="149"/>
-        <source>Open audio file</source>
-        <translation>Audiodatei öffnen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/FileDialog.cpp" line="167"/>
+        <location filename="../../src/gui/SampleLoader.cpp" line="58"/>
         <source>%1 files</source>
         <translation>%1-Dateien</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/FileDialog.cpp" line="171"/>
+        <location filename="../../src/gui/SampleLoader.cpp" line="62"/>
         <source>All audio files</source>
         <translation>Alle Audiodateien</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/FileDialog.cpp" line="173"/>
+        <location filename="../../src/gui/SampleLoader.cpp" line="64"/>
         <source>Other files</source>
         <translation>Andere Dateien</translation>
     </message>
@@ -8391,7 +8403,7 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::FlangerControlsDialog</name>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="51"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="50"/>
         <source>DELAY</source>
         <translation>VERZÖ</translation>
     </message>
@@ -8406,52 +8418,52 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
         <translation>RATE</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="57"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="58"/>
         <source>Period:</source>
         <translation>Periode:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="59"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="60"/>
         <source>AMNT</source>
         <translation>STÄ</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="61"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="63"/>
         <source>Amount:</source>
         <translation>Stärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="63"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="65"/>
         <source>PHASE</source>
         <translation>PHASE</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="65"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="68"/>
         <source>Phase:</source>
         <translation>Phase:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="67"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="70"/>
         <source>FDBK</source>
         <translation>RÜKO</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="70"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="73"/>
         <source>Feedback amount:</source>
         <translation>Rückkopplungsstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="72"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="75"/>
         <source>NOISE</source>
         <translation>RAUSC</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="75"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="78"/>
         <source>White noise amount:</source>
         <translation>Weißes-Rauschen-Stärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="84"/>
+        <location filename="../../plugins/Flanger/FlangerControlsDialog.cpp" line="87"/>
         <source>Invert</source>
         <translation>Invertieren</translation>
     </message>
@@ -8459,22 +8471,28 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::FloatModelEditorBase</name>
     <message>
-        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="157"/>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="114"/>
         <source>Set linear</source>
         <translation>Linear einstellen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="157"/>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="114"/>
         <source>Set logarithmic</source>
         <translation>Logarithmisch einstellen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="505"/>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="385"/>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="402"/>
         <source>Set value</source>
         <translation>Wert setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="506"/>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="386"/>
+        <source>Please enter a new value between -96.0 dBFS and 6.0 dBFS:</source>
+        <translation>Bitte geben Sie einen neuen Wert zwischen -96.0 dBFS und 6.0 dBFS: ein:</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/widgets/FloatModelEditorBase.cpp" line="403"/>
         <source>Please enter a new value between %1 and %2:</source>
         <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
@@ -8670,82 +8688,6 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
         <location filename="../../plugins/FreeBoy/FreeBoy.cpp" line="669"/>
         <source>Wave pattern graph</source>
         <translation>Wellenmustergraph</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::FrequencyShifterControlDialog</name>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="90"/>
-        <source>Frequency Shift</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="121"/>
-        <source>Send</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="124"/>
-        <source>Route: Send</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="128"/>
-        <source>Pass</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="131"/>
-        <source>Route: Pass</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="135"/>
-        <source>Mute</source>
-        <translation>Stumm</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="138"/>
-        <source>Route: Mute</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="148"/>
-        <source>Reset Shifter</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="151"/>
-        <source>Reset the shifter&apos;s oscillator phases to 0 (automatable)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="156"/>
-        <source>Reset LFO</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="159"/>
-        <source>Reset the LFO phase to 0 (automatable)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="168"/>
-        <source>Open help window</source>
-        <translation>Hilfefenster öffnen</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::FrequencyShifterHelpView</name>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="178"/>
-        <source>&lt;div style=&apos;text-align: center;&apos;&gt;&lt;b&gt;Frequency Shifter&lt;/b&gt;&lt;br&gt;&lt;br&gt;Plugin by Lost Robot&lt;br&gt;GUI by Haeleon&lt;br&gt;&lt;/div&gt;&lt;h3&gt;Overview:&lt;/h3&gt;Frequency Shifter is &lt;b&gt;not&lt;/b&gt; a pitch shifter.&lt;br&gt;&lt;br&gt;While &amp;quot;frequency&amp;quot; refers to Hz, &amp;quot;pitch&amp;quot; refers to octaves, semitones, cents, etc. &lt;br&gt;So, pitch shifting impacts all partials in the audio multiplicatively, while frequency shifting impacts it additively.&lt;br&gt;For example: If you have frequencies 100, 200, and 300 Hz, a pitch shift upward by 1.2x would result in 120, 240, and 360 Hz. Meanwhile, a frequency shift upward by 20 Hz would result in 120, 220, and 320 Hz.&lt;br&gt;Notice that a pitch shifter preserves the harmonic relationships between these frequencies, while frequency shifting destroys them entirely, resulting in an inharmonic timbre.&lt;br&gt;&lt;br&gt;A frequency shifter can also be used as a &amp;quot;barberpole phaser&amp;quot;. This is similar to other phasers, but unlike those, it can audibly move upward or downward infinitely, similar to a Shepard tone.&lt;br&gt;To achieve this, simply set the frequency shift amount to your desired phaser rate, and set the Mix to 50%. The resulting phase cancellation will filter the audio.&lt;br&gt;You may also achieve this by simply increasing the delay feedback, and keeping the delay length very low.&lt;br&gt;&lt;br&gt;This frequency shifter sports a unique &amp;quot;anti-reflect&amp;quot; algorithm which eliminates all frequencies aliasing through Nyquist and 0 Hz.&lt;br&gt;&lt;br&gt;This plugin may also be used as a ring modulator via the RING parameter. Ring modulation is the result of frequency shifting the audio upward and downward by the same amount in parallel.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Shifter:&lt;/h3&gt;&lt;b&gt;Mix&lt;/b&gt; - Blends between the wet and dry signals.&lt;br&gt;&lt;b&gt;Frequency Shift&lt;/b&gt; - The amount of frequency shifting, in Hz.&lt;br&gt;&lt;b&gt;Spread&lt;/b&gt; - Offsets the frequency shift amount in opposite directions for the left and right channels.&lt;br&gt;Even very small amounts will add a lot of stereo width to the signal.&lt;br&gt;&lt;b&gt;Phase&lt;/b&gt; - Gives you manual control over the phase of the frequency shifter&apos;s internal oscillators.&lt;br&gt;When using the frequency shifter as a barberpole phaser, it is recommended to set the frequency shift amount to 0 and automate this Phase parameter.&lt;br&gt;&lt;b&gt;Ring&lt;/b&gt; - Blends in ring modulation, instead of just frequency shifting.&lt;br&gt;&lt;b&gt;Harm&lt;/b&gt; - Distorts the frequency shifter&apos;s internal sine oscillators. This brings them much closer to a smoothed square shape.&lt;br&gt;&lt;b&gt;Tone&lt;/b&gt; - A basic 1-pole lowpass on the frequency shifter&apos;s output, helpful for taming harsh high frequencies.&lt;br&gt;&lt;b&gt;Glide&lt;/b&gt; - Lowpass filters any frequency shift and phase parameter movements, so they move slowly over time rather than snapping to their target value instantly.&lt;br&gt;&lt;b&gt;Reset&lt;/b&gt; - Instantly resets the phases of the frequency shifter&apos;s internal oscillators. This is automatable.&lt;br&gt;&lt;b&gt;Anti-reflect&lt;/b&gt; - Magic.&lt;br&gt;It removes all aliased frequencies through Nyquist and through 0 Hz. This is done via clean and CPU-efficient math tricks, not oversampling.&lt;br&gt;&lt;br&gt;&lt;h3&gt;LFO:&lt;/h3&gt;This modulates the frequency shift amount. Audio-rate modulation is fully supported.&lt;br&gt;&lt;br&gt;&lt;b&gt;Amount&lt;/b&gt; - The amplitude of the LFO.&lt;br&gt;&lt;b&gt;Rate&lt;/b&gt; - LFO rate, in Hz.&lt;br&gt;&lt;b&gt;Stereo Phase&lt;/b&gt; - Offsets the phase of the LFO&apos;s right channel, making things stereo.&lt;br&gt;&lt;b&gt;Reset&lt;/b&gt; - Instantly resets the phases of the LFO&apos;s oscillators. This is automatable.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Routing:&lt;/h3&gt;&lt;b&gt;Send&lt;/b&gt; - Sends the frequency shifter output into the delay.&lt;br&gt;&lt;b&gt;Pass&lt;/b&gt; - The audio input bypasses the frequency shifter, and is sent to both the delay and the output. The frequency shifter is now located inside of the delay line. Use this if you want the frequency shifter to only impact the echoes.&lt;br&gt;&lt;b&gt;Mute&lt;/b&gt; - Like &amp;quot;Pass&amp;quot; routing, except the input signal isn&apos;t sent to the output, so all you hear is the output from the delay line.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Delay:&lt;/h3&gt;&lt;b&gt;Length&lt;/b&gt; - Delay time in milliseconds.&lt;br&gt;&lt;b&gt;Fine&lt;/b&gt; - Identical to delay Length, but with a smaller knob range. This is helpful when using the feedback to cause comb filtering, giving you access to a unique phaser/flanger hybrid.&lt;br&gt;&lt;b&gt;Feedback&lt;/b&gt; - Feeds the output of the delay back into the input of the frequency shifter.&lt;br&gt;The delay&apos;s feedback path has very gentle saturation at high amplitudes, so the plugin can&apos;t break from high feedback values.&lt;br&gt;&lt;b&gt;Damping&lt;/b&gt; - A 1-pole lowpass filter in the feedback loop, so high frequencies fade out sooner than low frequencies.&lt;br&gt;&lt;b&gt;Glide&lt;/b&gt; - Lowpass filters any delay length changes, so they move slowly over time rather than snapping to their target value instantly.&lt;br&gt;&lt;b&gt;Help&lt;/b&gt; - Instantly spawns a kiwano in a randomized location on the planet. 30 second cooldown.&lt;br&gt;</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/FrequencyShifter/FrequencyShifterControlDialog.cpp" line="247"/>
-        <source>Frequency Shifter Help</source>
-        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -9184,205 +9126,200 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::InstrumentTrackView</name>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="85"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="81"/>
         <source>Mixer channel</source>
         <translation>Mischkanal</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="88"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="84"/>
         <source>VOL</source>
         <translation>LAU</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="90"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="87"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="93"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="90"/>
         <source>PAN</source>
         <translation>BAL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="93"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="90"/>
         <source>Panning</source>
         <translation>Balance</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="95"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="92"/>
         <source>Panning:</source>
         <translation>Balance:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="98"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="95"/>
         <source>MIDI</source>
         <translation>MIDI</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="130"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="127"/>
         <source>Input</source>
         <translation>Eingang</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="131"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="128"/>
         <source>Output</source>
         <translation>Ausgang</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="133"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="130"/>
         <source>Open/Close MIDI CC Rack</source>
         <translation>MIDI-CC-Rack öffnen/schließen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="397"/>
+        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="389"/>
         <source>%1: %2</source>
         <translation>%1: %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/tracks/InstrumentTrackView.cpp" line="434"/>
-        <source>Corrupted audio detected: muting affected channels</source>
-        <translation type="unfinished"/>
     </message>
 </context>
 <context>
     <name>lmms::gui::InstrumentTrackWindow</name>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="138"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="149"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="142"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="153"/>
         <source>Mute this instrument</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="145"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="156"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="149"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="160"/>
         <source>Solo this instrument</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="155"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="166"/>
         <source>Volume</source>
         <translation>Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="156"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="168"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="161"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="173"/>
         <source>VOL</source>
         <translation>LAU</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="167"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="179"/>
         <source>Panning</source>
         <translation>Balance</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="168"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="180"/>
         <source>Panning:</source>
         <translation>Balance:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="173"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="185"/>
         <source>PAN</source>
         <translation>BAL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="181"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="193"/>
         <source>Pitch</source>
         <translation>Tonhöhe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="182"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="194"/>
         <source>Pitch:</source>
         <translation>Tonhöhe:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="182"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="194"/>
         <source>cents</source>
         <translation>Cent</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="187"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="199"/>
         <source>PITCH</source>
         <translation>HÖHE</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="193"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="205"/>
         <source>Pitch range (semitones)</source>
         <translation>Tonhöhenbereich (Halbtöne)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="198"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="210"/>
         <source>RANGE</source>
         <translation>BEREI</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="206"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="218"/>
         <source>Mixer channel</source>
         <translation>Mischkanal</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="211"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="223"/>
         <source>CHAN</source>
         <translation>KANA</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="221"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="233"/>
         <source>Save current instrument track settings in a preset file</source>
         <translation>Aktuelle Instrumentenspur-Einstellungen in einer Presetdatei speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="225"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="237"/>
         <source>SAVE</source>
         <translation>SPEICHERN</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="264"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="276"/>
         <source>Envelope, filter &amp; LFO</source>
         <translation>Hüllkurve, Filter u. LFO</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="265"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="277"/>
         <source>Chord stacking &amp; arpeggio</source>
         <translation>Akkord-Stacking u. Arpeggio</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="266"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="278"/>
         <source>Effects</source>
         <translation>Effekte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="267"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="279"/>
         <source>MIDI</source>
         <translation>MIDI</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="268"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="280"/>
         <source>Tuning and transposition</source>
         <translation>Tuning und Transponierung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="407"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="420"/>
         <source>Save preset</source>
         <translation>Preset speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="407"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="420"/>
         <source>XML preset file (*.xpf)</source>
         <translation>XML-Presetdatei (*.xpf)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="467"/>
+        <location filename="../../src/gui/instrument/InstrumentTrackWindow.cpp" line="480"/>
         <source>Plugin</source>
         <translation>Plugin</translation>
     </message>
@@ -9982,7 +9919,7 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
         <translation>Weiß nicht</translation>
     </message>
     <message>
-        <location filename="../../plugins/LadspaBrowser/LadspaBrowser.cpp" line="165"/>
+        <location filename="../../plugins/LadspaBrowser/LadspaBrowser.cpp" line="170"/>
         <source>Type:</source>
         <translation>Typ:</translation>
     </message>
@@ -10083,22 +10020,22 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::LadspaMatrixControlDialog</name>
     <message>
-        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="70"/>
+        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="69"/>
         <source>Link Channels</source>
         <translation>Kanäle verknüpfen</translation>
     </message>
     <message>
-        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="107"/>
+        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="111"/>
         <source>Link</source>
         <translation>Verknüpfen</translation>
     </message>
     <message>
-        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="131"/>
+        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="135"/>
         <source>Channel %1</source>
         <translation>Kanal %1</translation>
     </message>
     <message>
-        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="151"/>
+        <location filename="../../plugins/LadspaEffect/LadspaMatrixControlDialog.cpp" line="155"/>
         <source>Link channels</source>
         <translation>Kanäle verknüpfen</translation>
     </message>
@@ -10190,166 +10127,166 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::Lb302SynthView</name>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="630"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="834"/>
         <source>Cutoff Freq:</source>
         <translation>Kennfrequenz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="634"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="838"/>
         <source>Resonance:</source>
         <translation>Resonanz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="638"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="842"/>
         <source>Env Mod:</source>
         <translation>Hüllkurven-Modulation:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="642"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="846"/>
         <source>Decay:</source>
         <translation>Abfallzeit (decay):</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="656"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="861"/>
         <source>303-es-que, 24dB/octave, 3 pole filter</source>
         <translation>303-artiger 3-Pol-Filter mit 24 dB/Oktave</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="660"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="866"/>
         <source>Slide Decay:</source>
         <translation>Slide-Abfallzeit:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="664"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="870"/>
         <source>DIST:</source>
         <translation>DIST:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="671"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="877"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="675"/>
-        <source>Click here for a sawtooth wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="884"/>
+        <source>Click here for a saw-wave.</source>
+        <translation>Klick für eine Sägezahnwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="678"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="886"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="682"/>
-        <source>Click here for a triangle wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="893"/>
+        <source>Click here for a triangle-wave.</source>
+        <translation>Klick für eine Dreieckwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="685"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="895"/>
         <source>Square wave</source>
         <translation>Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="689"/>
-        <source>Click here for a square wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="902"/>
+        <source>Click here for a square-wave.</source>
+        <translation>Klick für eine Rechteckwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="692"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="904"/>
         <source>Rounded square wave</source>
         <translation>Abgerundete Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="696"/>
-        <source>Click here for a square wave with a rounded end.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="911"/>
+        <source>Click here for a square-wave with a rounded end.</source>
+        <translation>Klick für eine abgerundete Rechteckwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="699"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="913"/>
         <source>Moog wave</source>
         <translation>Moog-Welle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="703"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="920"/>
         <source>Click here for a moog-like wave.</source>
         <translation>Klick für eine Moog-ähnliche Welle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="706"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="922"/>
         <source>Sine wave</source>
         <translation>Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="710"/>
-        <source>Click for a sine wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="929"/>
+        <source>Click for a sine-wave.</source>
+        <translation>Klick für eine Sinuswelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="713"/>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="720"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="931"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="940"/>
         <source>White noise wave</source>
         <translation>Weißes Rauschen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="717"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="938"/>
         <source>Click here for an exponential wave.</source>
         <translation>Klick für eine exponentielle-Welle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="724"/>
-        <source>Click here for white noise.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="947"/>
+        <source>Click here for white-noise.</source>
+        <translation>Klick für weißes Rauschen.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="727"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="949"/>
         <source>Bandlimited saw wave</source>
         <translation>Bandbegrenzte Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="731"/>
-        <source>Click here for bandlimited sawtooth wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="956"/>
+        <source>Click here for bandlimited saw wave.</source>
+        <translation>Klick für eine bandbegrenzte Sägezahnwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="734"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="958"/>
         <source>Bandlimited square wave</source>
         <translation>Bandbegrenzte Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="738"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="965"/>
         <source>Click here for bandlimited square wave.</source>
         <translation>Klick für eine bandbegrenzte Rechteckwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="741"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="967"/>
         <source>Bandlimited triangle wave</source>
         <translation>Bandbegrenzte Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="745"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="974"/>
         <source>Click here for bandlimited triangle wave.</source>
         <translation>Klick für eine bandbegrenzte Dreieckwelle.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="748"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="976"/>
         <source>Bandlimited moog saw wave</source>
         <translation>Bandbegrenzte Moog-Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Lb302/Lb302.cpp" line="752"/>
-        <source>Click here for bandlimited moog-like wave.</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/Lb302/Lb302.cpp" line="983"/>
+        <source>Click here for bandlimited moog saw wave.</source>
+        <translation>Klick für eine bandbegrenzte Moog-Sägezahnwelle.</translation>
     </message>
 </context>
 <context>
     <name>lmms::gui::LcdFloatSpinBox</name>
     <message>
-        <location filename="../../src/gui/widgets/LcdFloatSpinBox.cpp" line="216"/>
+        <location filename="../../src/gui/widgets/LcdFloatSpinBox.cpp" line="213"/>
         <source>Set value</source>
         <translation>Wert setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/LcdFloatSpinBox.cpp" line="217"/>
+        <location filename="../../src/gui/widgets/LcdFloatSpinBox.cpp" line="214"/>
         <source>Please enter a new value between %1 and %2:</source>
         <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
@@ -10357,12 +10294,12 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::LcdSpinBox</name>
     <message>
-        <location filename="../../src/gui/widgets/LcdSpinBox.cpp" line="166"/>
+        <location filename="../../src/gui/widgets/LcdSpinBox.cpp" line="162"/>
         <source>Set value</source>
         <translation>Wert setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/LcdSpinBox.cpp" line="167"/>
+        <location filename="../../src/gui/widgets/LcdSpinBox.cpp" line="163"/>
         <source>Please enter a new value between %1 and %2:</source>
         <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
@@ -10370,22 +10307,26 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
 <context>
     <name>lmms::gui::LeftRightNav</name>
     <message>
-        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="58"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="38"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="65"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="68"/>
         <source>Previous</source>
         <translation>Vorheriges</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="59"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="39"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="66"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="69"/>
         <source>Next</source>
         <translation>Nächstes</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="76"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="93"/>
         <source>Previous (%1)</source>
         <translation>Vorheriges (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="77"/>
+        <location filename="../../src/gui/widgets/LeftRightNav.cpp" line="94"/>
         <source>Next (%1)</source>
         <translation>Nächstes (%1)</translation>
     </message>
@@ -10524,22 +10465,22 @@ Doppelklick, um eine Datei auszuwählen.</translation>
 <context>
     <name>lmms::gui::MainWindow</name>
     <message>
-        <location filename="../../src/core/ConfigManager.cpp" line="541"/>
+        <location filename="../../src/core/ConfigManager.cpp" line="540"/>
         <source>Configuration file</source>
         <translation>Konfigurationsdatei</translation>
     </message>
     <message>
-        <location filename="../../src/core/ConfigManager.cpp" line="542"/>
+        <location filename="../../src/core/ConfigManager.cpp" line="541"/>
         <source>Error while parsing configuration file at line %1:%2: %3</source>
         <translation>Fehler beim Parsen der Konfigurationsdatei in Zeile %1:%2: %3</translation>
     </message>
     <message>
-        <location filename="../../src/core/ConfigManager.cpp" line="680"/>
+        <location filename="../../src/core/ConfigManager.cpp" line="679"/>
         <source>Could not open file</source>
         <translation>Konnte Datei nicht öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/core/ConfigManager.cpp" line="681"/>
+        <location filename="../../src/core/ConfigManager.cpp" line="680"/>
         <source>Could not open file %1 for writing.
 Please make sure you have write permission to the file and the directory containing the file and try again!</source>
         <translation>Datei %1 konnte nicht zum Schreiben geöffnet werden.
@@ -10633,47 +10574,47 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
         <translation>Hintergrundbild laden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="281"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="270"/>
         <source>&amp;File</source>
         <translation>&amp;Datei</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="283"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="272"/>
         <source>&amp;New</source>
         <translation>&amp;Neu</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="289"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="280"/>
         <source>&amp;Open...</source>
         <translation>Ö&amp;ffnen …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="294"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="287"/>
         <source>&amp;Save</source>
         <translation>&amp;Speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="297"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="291"/>
         <source>Save &amp;As...</source>
         <translation>Speichern &amp;unter …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="300"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="295"/>
         <source>Save as New &amp;Version</source>
         <translation>Als neue &amp;Version speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="303"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="300"/>
         <source>Save as default template</source>
         <translation>Als Standardvorlage speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="308"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="305"/>
         <source>Import...</source>
         <translation>Importieren …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="311"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="309"/>
         <source>E&amp;xport...</source>
         <translation>E&amp;xportieren …</translation>
     </message>
@@ -10683,336 +10624,321 @@ Bitte stellen Sie sicher, dass Sie Schreibrechte sowohl auf die Datei als auch d
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="317"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="320"/>
         <source>Export &amp;MIDI...</source>
         <translation>&amp;MIDI exportieren …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="322"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="326"/>
         <source>&amp;Quit</source>
         <translation>&amp;Verlassen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="326"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="331"/>
         <source>&amp;Edit</source>
         <translation>&amp;Bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="328"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="333"/>
         <source>Undo</source>
         <translation>Rückgängig</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="331"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="337"/>
         <source>Redo</source>
         <translation>Wiederholen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="338"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="351"/>
         <source>Scales and keymaps</source>
         <translation>Tonleitern und Keymaps</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="340"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="353"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="346"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="359"/>
         <source>&amp;View</source>
         <translation>&amp;Ansicht</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="363"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="375"/>
         <source>&amp;Tools</source>
         <translation>&amp;Werkzeuge</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="371"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="383"/>
         <source>&amp;Help</source>
         <translation>&amp;Hilfe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="376"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="388"/>
         <source>Online Help</source>
         <translation>Online-Hilfe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="382"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="394"/>
         <source>Help</source>
         <translation>Hilfe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="387"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="399"/>
         <source>About</source>
         <translation>Über</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="392"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="404"/>
         <source>Create new project</source>
         <translation>Neues Projekt erstellen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="395"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="407"/>
         <source>Create new project from template</source>
         <translation>Neues Projekt aus Vorlage erstellen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="400"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="412"/>
         <source>Open existing project</source>
         <translation>Existierendes Projekt öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="403"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="415"/>
         <source>Recently opened projects</source>
         <translation>Zuletzt geöffnete Projekte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="408"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="420"/>
         <source>Save current project</source>
         <translation>Aktuelles Projekt speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="411"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="423"/>
         <source>Export current project</source>
         <translation>Aktuelles Projekt exportieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="415"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="427"/>
         <source>Metronome</source>
         <translation>Metronom</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="432"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1046"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="444"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1049"/>
         <source>Song Editor</source>
         <translation>Song-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="437"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1050"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="449"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1053"/>
         <source>Pattern Editor</source>
         <translation>Pattern-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="441"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1054"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="453"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1057"/>
         <source>Piano Roll</source>
         <translation>Piano-Roll</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="445"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1058"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="457"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1061"/>
         <source>Automation Editor</source>
         <translation>Automations-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="449"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1063"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="461"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1066"/>
         <source>Mixer</source>
         <translation>Mixer</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="453"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="465"/>
         <source>Show/hide controller rack</source>
         <translation>Zeige/verstecke Controller-Einheit</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="457"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="469"/>
         <source>Show/hide project notes</source>
         <translation>Zeige/verstecke Projektnotizen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="484"/>
-        <source>Failed to setup audio device for playback. Try adjusting your audio device settings (e.g. the sample rate), then restart LMMS.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="574"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="575"/>
         <source>Untitled</source>
         <translation>Unbenannt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="589"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="590"/>
         <source>Recover session. Please save your work!</source>
         <translation>Wiederherstellungssitzung. Bitte speichern Sie Ihre Arbeit!</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="592"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="593"/>
         <source>LMMS %1</source>
         <translation>LMMS %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="611"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="612"/>
         <source>Recovered project not saved</source>
         <translation>Wiederhergestelltes Projekt nicht gespeichert</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="612"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="613"/>
         <source>This project was recovered from the previous session. It is currently unsaved and will be lost if you don&apos;t save it. Do you want to save it now?</source>
         <translation>Dieses Projekt wurde von der vorherigen Sitzung wiederhergestellt. Es ist im Moment nicht gespeichert und wird verloren gehen, wenn Sie es nicht speichern. Möchten Sie es jetzt speichern?</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="617"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="618"/>
         <source>Project not saved</source>
         <translation>Projekt nicht gespeichert</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="618"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="619"/>
         <source>The current project was modified since last saving. Do you want to save it now?</source>
         <translation>Das aktuelle Projekt wurde seit dem letzten Speichern geändert. Wollen Sie es jetzt speichern?</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="749"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="755"/>
         <source>Open Project</source>
         <translation>Projekt öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="749"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="755"/>
         <source>LMMS (*.mmp *.mmpz)</source>
         <translation>LMMS (*.mmp *.mmpz)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="792"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="798"/>
         <source>Save Project</source>
         <translation>Projekt speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="793"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="799"/>
         <source>LMMS Project</source>
         <translation>LMMS-Projekt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="794"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="800"/>
         <source>LMMS Project Template</source>
         <translation>LMMS-Projektvorlage</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="824"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="830"/>
         <source>Save project template</source>
         <translation>Projektvorlage speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="872"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="878"/>
         <source>Overwrite default template?</source>
         <translation>Standardvorlage überschreiben?</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="873"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="879"/>
         <source>This will overwrite your current default template.</source>
         <translation>Dies wird Ihre aktuelle Standardvorlage überschreiben.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="906"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="912"/>
         <source>Help not available</source>
         <translation>Hilfe nicht verfügbar</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="907"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="913"/>
         <source>Currently there's no help available in LMMS.
 Please visit http://lmms.sf.net/wiki for documentation on LMMS.</source>
         <translation>Derzeit ist in LMMS keine Hilfe verfügbar.
 Bitte besuchen Sie http://lmms.sf.net/wiki für Dokumentationen über LMMS.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1067"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1070"/>
         <source>Controller Rack</source>
         <translation>Controller-Einheit</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1071"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1074"/>
         <source>Project Notes</source>
         <translation>Projektnotizen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1078"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1081"/>
         <source>Fullscreen</source>
         <translation>Vollbild</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1085"/>
-        <source>Detach all subwindows</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
         <location filename="../../src/gui/MainWindow.cpp" line="1090"/>
-        <source>Attach all subwindows</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1103"/>
         <source>Smooth scroll</source>
         <translation>Weiches Scrollen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1117"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1104"/>
         <source>Enable note labels in piano roll</source>
         <translation>Notenbeschriftung in Piano-Roll aktivieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1426"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1398"/>
         <source>MIDI File (*.mid)</source>
         <translation>MIDI-Datei (*.mid)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1438"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1495"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1410"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1467"/>
         <source>untitled</source>
         <translation>Unbenannt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1442"/>
-        <location filename="../../src/gui/MainWindow.cpp" line="1498"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1414"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1470"/>
         <source>Select file for project-export...</source>
         <translation>Datei für Projekt-Export wählen …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1467"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1439"/>
         <source>Select directory for writing exported tracks...</source>
         <translation>Verzeichnis für das Schreiben der zu exportierenden Spuren wählen …</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1529"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1501"/>
         <source>Save project</source>
         <translation>Projekt speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1548"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1518"/>
         <source>Project saved</source>
         <translation>Projekt gespeichert</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1548"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1518"/>
         <source>The project %1 is now saved.</source>
         <translation>Das Projekt %1 ist nun gespeichert.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1555"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1525"/>
         <source>Project NOT saved.</source>
         <translation>Projekt NICHT gespeichert.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1555"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1525"/>
         <source>The project %1 was not saved!</source>
         <translation>Das Projekt %1 wurde nicht gespeichert!</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1594"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1564"/>
         <source>Import file</source>
         <translation>Datei importieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1596"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1566"/>
         <source>MIDI sequences</source>
         <translation>MIDI-Sequenzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1598"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1568"/>
         <source>Hydrogen projects</source>
         <translation>Hydrogen-Projekte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MainWindow.cpp" line="1600"/>
+        <location filename="../../src/gui/MainWindow.cpp" line="1570"/>
         <source>All file types</source>
         <translation>Alle Dateitypen</translation>
     </message>
@@ -11178,23 +11104,23 @@ Bitte besuchen Sie http://lmms.sf.net/wiki für Dokumentationen über LMMS.</tra
 <context>
     <name>lmms::gui::ManageVSTEffectView</name>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="327"/>
+        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="338"/>
         <source> - VST parameter control</source>
         <translation> - VST-Parameter-Controller</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="336"/>
+        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="347"/>
         <source>VST sync</source>
         <translation>VST-Sync</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="342"/>
-        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="469"/>
+        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="353"/>
+        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="479"/>
         <source>Automated</source>
         <translation>Automatisiert</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="349"/>
+        <location filename="../../plugins/VstEffect/VstEffectControls.cpp" line="360"/>
         <source>    Close    </source>
         <translation>    Schließen    </translation>
     </message>
@@ -11202,24 +11128,24 @@ Bitte besuchen Sie http://lmms.sf.net/wiki für Dokumentationen über LMMS.</tra
 <context>
     <name>lmms::gui::ManageVestigeInstrumentView</name>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="919"/>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="1174"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="948"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="1238"/>
         <source> - VST plugin control</source>
         <translation> - VST-Plugin-Controller</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="928"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="957"/>
         <source>VST Sync</source>
         <translation>VST-Sync</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="934"/>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="1059"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="963"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="1087"/>
         <source>Automated</source>
         <translation>Automatisiert</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="941"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="970"/>
         <source>    Close    </source>
         <translation>    Schließen    </translation>
     </message>
@@ -11268,74 +11194,74 @@ Bitte besuchen Sie http://lmms.sf.net/wiki für Dokumentationen über LMMS.</tra
     </message>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="61"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="149"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="159"/>
         <source>First key</source>
         <translation>Erste Taste</translation>
     </message>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="62"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="155"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="165"/>
         <source>Last key</source>
         <translation>Letzte Taste</translation>
     </message>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="63"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="161"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="171"/>
         <source>Middle key</source>
         <translation>Mitteltaste</translation>
     </message>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="64"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="167"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="177"/>
         <source>Base key</source>
         <translation>Basistaste</translation>
     </message>
     <message>
         <location filename="../../src/gui/MicrotunerConfig.cpp" line="65"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="173"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="176"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="183"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="186"/>
         <source>Base note frequency</source>
         <translation>Basisnotenfrequenz</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="68"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="78"/>
         <source>Microtuner Configuration</source>
         <translation>Mikrotuner-Konfiguration</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="77"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="87"/>
         <source>Scale slot to edit:</source>
         <translation>Zu bearbeitender Tonleiter-Slot:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="90"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="100"/>
         <source>Scale description. Cannot start with &quot;!&quot; and cannot contain a newline character.</source>
         <translation>Tonleiterbeschreibung. Darf nicht mit »!« anfangen und kann kein Newline-Zeichen enthalten.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="93"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="131"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="103"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="141"/>
         <source>Load</source>
         <translation>Laden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="94"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="132"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="104"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="142"/>
         <source>Save</source>
         <translation>Speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="95"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="105"/>
         <source>Load scale definition from a file.</source>
         <translation>Tonleiterdefinition aus einer Datei laden.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="96"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="106"/>
         <source>Save scale definition to a file.</source>
         <translation>Tonleiterdefinition in eine Datei speichern.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="104"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="114"/>
         <source>Enter intervals on separate lines. Numbers containing a decimal point are treated as cents.
 Other inputs are treated as integer ratios and must be in the form of 'a/b' or 'a'.
 Unity (0.0 cents or ratio 1/1) is always present as a hidden first value; do not enter it manually.</source>
@@ -11344,37 +11270,37 @@ Andere Eingaben werden als Ganzzahlverhältnisse behandelt und müssen in der Fo
 Die Einheit (0.0 Cent oder Verhältnis 1/1) ist immer als versteckter erster Wert verfügbar; geben Sie ihn nicht manuell ein.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="107"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="117"/>
         <source>Apply scale changes</source>
         <translation>Tonleiteränderungen anwenden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="108"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="118"/>
         <source>Verify and apply changes made to the selected scale. To use the scale, select it in the settings of a supported instrument.</source>
         <translation>Änderungen der gewählten Tonleiter verifizieren und anwenden. Um sie zu benutzen, wählen Sie sie in den Einstellungen eines unterstützten Instruments aus.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="115"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="125"/>
         <source>Keymap slot to edit:</source>
         <translation>Zu bearbeitender Keymap-Slot:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="128"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="138"/>
         <source>Keymap description. Cannot start with &quot;!&quot; and cannot contain a newline character.</source>
         <translation>Keymapbeschreibung. Kann nicht mit »!« anfangen und kann kein Newline-Zeichen enthalten.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="133"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="143"/>
         <source>Load key mapping definition from a file.</source>
         <translation>Keymap-Definition aus einer Datei laden.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="134"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="144"/>
         <source>Save key mapping definition to a file.</source>
         <translation>Keymap-Definition in eine Datei speichern.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="142"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="152"/>
         <source>Enter key mappings on separate lines. Each line assigns a scale degree to a MIDI key,
 starting with the middle key and continuing in sequence.
 The pattern repeats for keys outside of the explicit keymap range.
@@ -11383,191 +11309,191 @@ Enter &apos;x&apos; if you wish to leave the key disabled / not mapped.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="150"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="160"/>
         <source>FIRST</source>
         <translation>ERSTE</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="151"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="161"/>
         <source>First MIDI key that will be mapped</source>
         <translation>Die erste MIDI-Taste, die zugewiesen wird</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="156"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="166"/>
         <source>LAST</source>
         <translation>LETZTE</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="157"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="167"/>
         <source>Last MIDI key that will be mapped</source>
         <translation>Die letzte MIDI-Taste, die zugewiesen wird</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="162"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="172"/>
         <source>MIDDLE</source>
         <translation>MITTEL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="163"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="173"/>
         <source>First line in the keymap refers to this MIDI key</source>
         <translation>Die erste Zeile in der Keymap bezieht sich auf diese MIDI-Taste</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="168"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="178"/>
         <source>BASE N.</source>
         <translation>BASISN.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="169"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="179"/>
         <source>Base note frequency will be assigned to this MIDI key</source>
         <translation>Basisnotenfrequenz wird zu dieser MIDI-Taste zugewiesen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="174"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="184"/>
         <source>BASE NOTE FREQ</source>
         <translation>BASISN.-FREQ.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="179"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="189"/>
         <source>Apply keymap changes</source>
         <translation>Keymapänderungen anwenden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="180"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="190"/>
         <source>Verify and apply changes made to the selected key mapping. To use the mapping, select it in the settings of a supported instrument.</source>
         <translation>Änderungen der gewählten Keymap verifizieren und anwenden. Um sie zu benutzen, wählen Sie sie in den Einstellungen eines unterstützten Instruments aus.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="297"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="328"/>
         <source>Scale parsing error</source>
         <translation>Tonleiner-Parsing-Fehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="301"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="332"/>
         <source>Scale name cannot start with an exclamation mark</source>
         <translation>Tonleitername darf nicht mit einem Ausrufezeichen anfangen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="302"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="333"/>
         <source>Scale name cannot contain a new-line character</source>
         <translation>Tonleitername darf kann kein Newline-Zeichen enthalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="315"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="350"/>
         <source>Interval defined in cents cannot be converted to a number</source>
         <translation>Ein in Cent angegebenes Intervall kann nicht zu einer Zahl konvertiert werden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="322"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="357"/>
         <source>Numerator of an interval defined as a ratio cannot be converted to a number</source>
         <translation>Der Zähler eines Intervalls, das als Verhältnis definiert ist, kann nicht zu einer Zahl konvertiert werden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="327"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="362"/>
         <source>Denominator of an interval defined as a ratio cannot be converted to a number</source>
         <translation>Der Nenner eines Intervalls, das als Verhältnis definiert ist, kann nicht zu einer Zahl konvertiert werden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="328"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="363"/>
         <source>Interval defined as a ratio cannot be negative</source>
         <translation>Ein als Verhältnis angegebenes Intervall kann nicht negativ sein</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="337"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="376"/>
         <source>Keymap parsing error</source>
         <translation>Keymap-Parse-Fehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="341"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="380"/>
         <source>Keymap name cannot start with an exclamation mark</source>
         <translation>Keymap-Name kann nicht mit einem Ausrufezeichen beginnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="342"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="381"/>
         <source>Keymap name cannot contain a new-line character</source>
         <translation>Keymap-Name kann kein Newline-Zeichen enthalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="356"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="399"/>
         <source>Scale degree cannot be converted to a whole number</source>
         <translation>Tonstufe kann nicht zu einer Ganzzahl konvertiert werden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="357"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="400"/>
         <source>Scale degree cannot be negative</source>
         <translation>Tonstufe kann nicht negativ sein</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="438"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="497"/>
         <source>Invalid keymap</source>
         <translation>Ungültige Keymap</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="438"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="497"/>
         <source>Base key is not mapped to any scale degree. No sound will be produced as there is no way to assign reference frequency to any note.</source>
         <translation>Die Basistaste wurde nicht zu einer Tonstufe zugewiesen. Es wird kein Ton erzeugt, da es keine Möglichkeit gibt, eine Referenzfrequenz zu irgendeiner Note zuzuweisen.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="446"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="509"/>
         <source>Open scale</source>
         <translation>Tonleiter öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="446"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="522"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="509"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="593"/>
         <source>Scala scale definition (*.scl)</source>
         <translation>Scala-Tonleiterdefinition (*.scl)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="451"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="514"/>
         <source>Scale load failure</source>
         <translation>Tonleiter-Ladefehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="451"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="482"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="514"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="549"/>
         <source>Unable to open selected file.</source>
         <translation>Die gewählte Datei konnte nicht geöffnet werden.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="477"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="544"/>
         <source>Open keymap</source>
         <translation>Keymap öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="477"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="554"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="544"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="629"/>
         <source>Scala keymap definition (*.kbm)</source>
         <translation>Scala-Keymap-Definition (*.kbm)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="482"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="549"/>
         <source>Keymap load failure</source>
         <translation>Ladefehler für Keymap</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="522"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="593"/>
         <source>Save scale</source>
         <translation>Tonleiter speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="528"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="599"/>
         <source>Scale save failure</source>
         <translation>Tonleiter-Speicherfehler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="528"/>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="560"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="599"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="635"/>
         <source>Unable to open selected file for writing.</source>
         <translation>Die gewählte Datei könnte nicht zum Schreiben geöffnet werden.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="554"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="629"/>
         <source>Save keymap</source>
         <translation>Keymap speichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MicrotunerConfig.cpp" line="560"/>
+        <location filename="../../src/gui/MicrotunerConfig.cpp" line="635"/>
         <source>Keymap save failure</source>
         <translation>Speicherfehler für Keymap</translation>
     </message>
@@ -11576,17 +11502,17 @@ Enter &apos;x&apos; if you wish to leave the key disabled / not mapped.</source>
     <name>lmms::gui::MidiCCRackView</name>
     <message>
         <location filename="../../src/gui/MidiCCRackView.cpp" line="50"/>
-        <location filename="../../src/gui/MidiCCRackView.cpp" line="123"/>
+        <location filename="../../src/gui/MidiCCRackView.cpp" line="124"/>
         <source>MIDI CC Rack - %1</source>
         <translation>MIDI-CC-Rack – %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MidiCCRackView.cpp" line="69"/>
+        <location filename="../../src/gui/MidiCCRackView.cpp" line="70"/>
         <source>MIDI CC Knobs:</source>
         <translation>MIDI-CC-Regler:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MidiCCRackView.cpp" line="92"/>
+        <location filename="../../src/gui/MidiCCRackView.cpp" line="93"/>
         <source>CC %1</source>
         <translation>CC %1</translation>
     </message>
@@ -11694,82 +11620,82 @@ Enter &apos;x&apos; if you wish to leave the key disabled / not mapped.</source>
 <context>
     <name>lmms::gui::MixerChannelView</name>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="88"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="87"/>
         <source>Channel send amount</source>
         <translation>Kanal-Sendemenge</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="120"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="119"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="122"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="123"/>
         <source>Mute this channel</source>
         <translation>Diesen Kanal stummschalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="126"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="125"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="128"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="129"/>
         <source>Solo this channel</source>
         <translation>Diesen Kanal als Solo verwenden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="138"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="137"/>
         <source>Fader %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="170"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="169"/>
         <source>Move &amp;left</source>
         <translation>Nach &amp;links verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="171"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="170"/>
         <source>Move &amp;right</source>
         <translation>Nach &amp;rechts verschieben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="174"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="173"/>
         <source>Rename &amp;channel</source>
         <translation>&amp;Kanal umbenennen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="180"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="179"/>
         <source>R&amp;emove channel</source>
         <translation>Kanal &amp;entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="185"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="184"/>
         <source>Remove &amp;unused channels</source>
         <translation>&amp;Unbenutzte Kanäle entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="188"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="187"/>
         <source>Color</source>
         <translation>Farbe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="190"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="189"/>
         <source>Change</source>
         <translation>Ändern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="191"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="190"/>
         <source>Reset</source>
         <translation>Zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="192"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="191"/>
         <source>Pick random</source>
         <translation>Zufällig wählen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="334"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="339"/>
         <source>This Mixer Channel is being used.
 Are you sure you want to remove this channel?
 
@@ -11780,12 +11706,12 @@ Sind Sie sich sicher, dass Sie ihn entfernen wollen?
 Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="338"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="343"/>
         <source>Confirm removal</source>
         <translation>Entfernen bestätigen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/MixerChannelView.cpp" line="339"/>
+        <location filename="../../src/gui/MixerChannelView.cpp" line="344"/>
         <source>Don&apos;t ask again</source>
         <translation>Nicht erneut fragen</translation>
     </message>
@@ -11793,7 +11719,7 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::MixerView</name>
     <message>
-        <location filename="../../src/gui/MixerView.cpp" line="72"/>
+        <location filename="../../src/gui/MixerView.cpp" line="82"/>
         <source>Mixer</source>
         <translation>Mixer</translation>
     </message>
@@ -11811,230 +11737,230 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
         <translation>Matrix-Ansicht</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1678"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1689"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1702"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1668"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1681"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1696"/>
         <source>Volume</source>
         <translation>Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1679"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1690"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1703"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1669"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1682"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1697"/>
         <source>Panning</source>
         <translation>Balance</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1680"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1691"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1704"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1670"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1683"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1698"/>
         <source>Coarse detune</source>
         <translation>Grobverstimmung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1680"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1691"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1704"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1670"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1683"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1698"/>
         <source> semitones</source>
         <translation> Halbtöne</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1681"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1692"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1671"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1684"/>
         <source>Fine tune left</source>
         <translation>Feinabstimmung links</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1681"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1682"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1692"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1693"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1671"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1672"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1684"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1685"/>
         <source> cents</source>
         <translation> Cent</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1682"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1693"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1672"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1685"/>
         <source>Fine tune right</source>
         <translation>Feinabstimmung rechts</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1683"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1694"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1705"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1673"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1686"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1699"/>
         <source>Stereo phase offset</source>
         <translation>Stereophasenversatz</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1683"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1694"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1705"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1722"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1729"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1673"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1686"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1699"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1718"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1725"/>
         <source> deg</source>
         <translation> Grad</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1684"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1674"/>
         <source>Pulse width</source>
         <translation>Pulsbreite</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1686"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1678"/>
         <source>Send sync on pulse rise</source>
         <translation>Sync bei Pulsanstieg senden</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1687"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1679"/>
         <source>Send sync on pulse fall</source>
         <translation>Sync bei Pulsabfall senden</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1699"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1693"/>
         <source>Hard sync oscillator 2</source>
         <translation>Hard-sync für Oszillator 2</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1700"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1694"/>
         <source>Reverse sync oscillator 2</source>
         <translation>Reverse-sync für Oszillator 2</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1706"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1700"/>
         <source>Sub-osc mix</source>
         <translation>Sub-Osz-Mix</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1714"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1710"/>
         <source>Hard sync oscillator 3</source>
         <translation>Hard-sync für Oszillator 3</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1715"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1711"/>
         <source>Reverse sync oscillator 3</source>
         <translation>Reverse-sync für Oszillator 3</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1720"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1727"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1732"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1741"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1716"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1723"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1728"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1737"/>
         <source>Attack</source>
         <translation>Anschwellzeit (attack)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1721"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1728"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1717"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1724"/>
         <source>Rate</source>
         <translation>Rate</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1722"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1729"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1718"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1725"/>
         <source>Phase</source>
         <translation>Phase</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1731"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1740"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1727"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1736"/>
         <source>Pre-delay</source>
         <translation>Vorverzögerung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1733"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1742"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1729"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1738"/>
         <source>Hold</source>
         <translation>Haltezeit (hold)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1734"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1743"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1730"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1739"/>
         <source>Decay</source>
         <translation>Abfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1736"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1744"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1732"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1740"/>
         <source>Sustain</source>
         <translation>Haltepegel (sustain)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1737"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1745"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1733"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1741"/>
         <source>Release</source>
         <translation>Ausklingzeit (release)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1738"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1746"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1734"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1742"/>
         <source>Slope</source>
         <translation>Neigung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1753"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1749"/>
         <source>Mix osc 2 with osc 3</source>
         <translation>Oszillator 2 mit Oszillator 3 mischen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1759"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1755"/>
         <source>Modulate amplitude of osc 3 by osc 2</source>
         <translation>Amplitude von Oszillator 3 mit Oszillator 2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1765"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1761"/>
         <source>Modulate frequency of osc 3 by osc 2</source>
         <translation>Frequenz von Oszillator 3 mit Oszillator 2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1771"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1767"/>
         <source>Modulate phase of osc 3 by osc 2</source>
         <translation>Phase von Oszillator 3 mit Oszillator 2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1792"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1788"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1789"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1790"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1791"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1793"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1794"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1795"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1796"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1797"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1798"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1799"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1800"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1801"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1802"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1803"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1804"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1805"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1806"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1807"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1808"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1809"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1810"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1811"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1812"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1813"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1814"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1815"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1816"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1817"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1818"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1819"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1820"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1821"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1822"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1823"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1824"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1825"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1826"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1827"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1828"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1829"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1830"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1831"/>
-        <location filename="../../plugins/Monstro/Monstro.cpp" line="1832"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1833"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1834"/>
         <location filename="../../plugins/Monstro/Monstro.cpp" line="1835"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1836"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1838"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1839"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1840"/>
+        <location filename="../../plugins/Monstro/Monstro.cpp" line="1841"/>
         <source>Modulation amount</source>
         <translation>Modulationsintensität</translation>
     </message>
@@ -12241,26 +12167,26 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::OpulenzInstrumentView</name>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="801"/>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="803"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="789"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="791"/>
         <source>Attack</source>
         <translation>Anschwellzeit (attack)</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="805"/>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="807"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="793"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="795"/>
         <source>Decay</source>
         <translation>Abfallzeit</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="809"/>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="811"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="797"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="799"/>
         <source>Release</source>
         <translation>Ausklingzeit (release)</translation>
     </message>
     <message>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="813"/>
-        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="815"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="801"/>
+        <location filename="../../plugins/OpulenZ/OpulenZ.cpp" line="803"/>
         <source>Frequency multiplier</source>
         <translation>Frequenzfaktor</translation>
     </message>
@@ -12268,48 +12194,48 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::OrganicInstrumentView</name>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="411"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="429"/>
         <source>Distortion:</source>
         <translation>Verzerrung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="418"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="437"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="422"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="441"/>
         <source>Randomise</source>
         <translation>Zufallswerte</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="479"/>
-        <location filename="../../plugins/Organic/Organic.cpp" line="524"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="498"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="544"/>
         <source>Osc %1 waveform:</source>
         <translation>Oszillator-%1-Wellenform:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="485"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="505"/>
         <source>Osc %1 volume:</source>
         <translation>Oszillator-%1-Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="491"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="511"/>
         <source>Osc %1 panning:</source>
         <translation>Oszillator-%1-Balance:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="497"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="517"/>
         <source>Osc %1 stereo detuning</source>
         <translation>Oszillator-%1-Stereoverstimmung</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="499"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="519"/>
         <source>cents</source>
         <translation>Cent</translation>
     </message>
     <message>
-        <location filename="../../plugins/Organic/Organic.cpp" line="522"/>
+        <location filename="../../plugins/Organic/Organic.cpp" line="542"/>
         <source>Osc %1 harmonic:</source>
         <translation>Oszillator-%1-Harmonie:</translation>
     </message>
@@ -12325,53 +12251,6 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
         <location filename="../../src/gui/widgets/Oscilloscope.cpp" line="205"/>
         <source>Click to enable</source>
         <translation>Klicken zum Aktivieren</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::OscilloscopeControlDialog</name>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="56"/>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="57"/>
-        <source>Pause</source>
-        <translation>Pause</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="64"/>
-        <source>Stereo</source>
-        <translation>Stereo</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="68"/>
-        <source>Window Size</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="73"/>
-        <source>Offset</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/Oscilloscope/OscilloscopeControlDialog.cpp" line="77"/>
-        <source>Scale</source>
-        <translation>Tonleiter</translation>
-    </message>
-</context>
-<context>
-    <name>lmms::gui::PatchesDialog</name>
-    <message>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.cpp" line="92"/>
-        <source>Patch</source>
-        <translation>Patch</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.cpp" line="92"/>
-        <source>Name</source>
-        <translation>Name</translation>
-    </message>
-    <message>
-        <location filename="../../plugins/Sf2Player/PatchesDialog.cpp" line="124"/>
-        <source>Search</source>
-        <translation>Suchen</translation>
     </message>
 </context>
 <context>
@@ -12420,17 +12299,17 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::PatternClipView</name>
     <message>
-        <location filename="../../src/gui/clips/PatternClipView.cpp" line="65"/>
+        <location filename="../../src/gui/clips/PatternClipView.cpp" line="57"/>
         <source>Open in Pattern Editor</source>
         <translation>Im Pattern-Editor öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/PatternClipView.cpp" line="71"/>
+        <location filename="../../src/gui/clips/PatternClipView.cpp" line="63"/>
         <source>Reset name</source>
         <translation>Name zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/clips/PatternClipView.cpp" line="74"/>
+        <location filename="../../src/gui/clips/PatternClipView.cpp" line="66"/>
         <source>Change name</source>
         <translation>Name ändern</translation>
     </message>
@@ -12438,62 +12317,62 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::PatternEditorWindow</name>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="283"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="282"/>
         <source>Pattern Editor</source>
         <translation>Pattern-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="301"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="300"/>
         <source>Play/pause current pattern (Space)</source>
         <translation>Aktuelles Pattern abspielen/pausieren (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="302"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="301"/>
         <source>Stop playback of current pattern (Space)</source>
         <translation>Wiedergabe des aktuellen Patterns stoppen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="306"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="305"/>
         <source>Pattern selector</source>
         <translation>Pattern-Wähler</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="316"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="315"/>
         <source>Track and step actions</source>
         <translation>Spur-und-Schritt-Aktionen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="319"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="318"/>
         <source>New pattern</source>
         <translation>Neues Pattern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="321"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="320"/>
         <source>Clone pattern</source>
         <translation>Pattern klonen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="323"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="322"/>
         <source>Add sample-track</source>
         <translation>Sample-Spur hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="325"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="324"/>
         <source>Add automation-track</source>
         <translation>Automations-Spur hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="334"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="333"/>
         <source>Remove steps</source>
         <translation>Schritte entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="336"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="335"/>
         <source>Add steps</source>
         <translation>Schritte hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PatternEditor.cpp" line="338"/>
+        <location filename="../../src/gui/editors/PatternEditor.cpp" line="337"/>
         <source>Clone Steps</source>
         <translation>Schritte klonen</translation>
     </message>
@@ -12595,130 +12474,108 @@ Achtung: Diese Aktion kann nicht rückgängig gemacht werden.</translation>
 <context>
     <name>lmms::gui::PianoRoll</name>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="230"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="221"/>
         <source>Note Velocity</source>
         <translation>Noten-Lautst.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="231"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="222"/>
         <source>Note Panning</source>
         <translation>Noten-Balance</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="244"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="235"/>
         <source>Mark/unmark current semitone</source>
         <translation>Aktuellen Halbton markieren/demarkieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="245"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="236"/>
         <source>Mark/unmark all corresponding octave semitones</source>
         <translation>Alle korrespondierenden Oktavenhalbtöne markieren/demarkieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="246"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="237"/>
         <source>Mark current scale</source>
         <translation>Aktuelle Tonleiter markieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="247"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="238"/>
         <source>Mark current chord</source>
         <translation>Aktuellen Akkord markieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="248"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="239"/>
         <source>Unmark all</source>
         <translation>Alles Markierungen entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="249"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="240"/>
         <source>Select all notes on this key</source>
         <translation>Alle Noten an dieser Taste auswählen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="345"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="335"/>
         <source>Note lock</source>
         <translation>Notenraster</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="355"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="345"/>
         <source>Last note</source>
         <translation>Letzte Note</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="379"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="369"/>
         <source>No key</source>
         <translation>Keine Tonart</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="392"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="382"/>
         <source>No scale</source>
         <translation>Keine Tonleiter</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="409"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="399"/>
         <source>No chord</source>
         <translation>Kein Akkord</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="439"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="429"/>
         <source>Nudge</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="440"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="430"/>
         <source>Snap</source>
         <translation>Einrasten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="483"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="464"/>
         <source>Velocity: %1%</source>
         <translation>Lautstärke: %1 %</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="492"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="473"/>
         <source>Panning: %1% left</source>
         <translation>Balance: %1 % links</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="496"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="477"/>
         <source>Panning: %1% right</source>
         <translation>Balance: %1 % rechts</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="500"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="481"/>
         <source>Panning: center</source>
         <translation>Balance: mittig</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="2240"/>
-        <source>Knife Tool</source>
-        <translation type="unfinished"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="3727"/>
+        <source>Please open a clip by double-clicking on it!</source>
+        <translation>Bitte öffnen Sie einen Clip, indem Sie ihn doppelklicken!</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="2241"/>
-        <source>Click and drag over notes to cut along a line
-Hold Shift to automatically remove short ends</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="3332"/>
-        <source>Double-click on an instrument clip in Song Editor to open it here</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4544"/>
-        <source>Pitch Bending</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4545"/>
-        <source>Click and drag on a note or selection to edit its detuning curve
-Shift-click to open the note in Automation Editor</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4645"/>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4664"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4408"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4427"/>
         <source>Please enter a new value between %1 and %2:</source>
         <translation>Bitte geben Sie einen neuen Wert zwischen %1 und %2 ein:</translation>
     </message>
@@ -12726,256 +12583,256 @@ Shift-click to open the note in Automation Editor</source>
 <context>
     <name>lmms::gui::PianoRollWindow</name>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5184"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4888"/>
         <source>Play/pause current clip (Space)</source>
         <translation>Aktuellen Clip abspielen/pausieren (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5185"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4889"/>
         <source>Record notes from MIDI-device/channel-piano</source>
         <translation>Noten von einem MIDI-Gerät/Kanal-Piano aufzeichnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5186"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4890"/>
         <source>Record notes from MIDI-device/channel-piano while playing song or pattern track</source>
         <translation>Noten von einem MIDI-Gerät/Kanal-Piano aufzeichnen, während der Song oder die Pattern-Spur abgespielt wird</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5187"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4891"/>
         <source>Record notes from MIDI-device/channel-piano, one step at the time</source>
         <translation>Noten von einem MIDI-Gerät/Kanal-Piano aufzeichnen, Schritt für Schritt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5188"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4892"/>
         <source>Stop playing of current clip (Space)</source>
         <translation>Wiedergabe des aktuellen Clips stoppen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5190"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4894"/>
         <source>Edit actions</source>
         <translation>Aktionen bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5194"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4898"/>
         <source>Draw mode (Shift+D)</source>
         <translation>Zeichnenmodus (Umschalt+D)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5195"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4899"/>
         <source>Erase mode (Shift+E)</source>
         <translation>Radiermodus (Umschalt+E)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5196"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4900"/>
         <source>Select mode (Shift+S)</source>
         <translation>Auswahlmodus (Umschalt+S)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5197"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4901"/>
         <source>Pitch Bend mode (Shift+T)</source>
         <translation>Tonhöhenverzerrungsmodus (Umschalt+T)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5212"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4916"/>
         <source>Quantize</source>
         <translation>Quantisieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5213"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4917"/>
         <source>Quantize positions</source>
         <translation>Positionen quantisieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5214"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4918"/>
         <source>Quantize lengths</source>
         <translation>Längen quantisieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5234"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4938"/>
         <source>File actions</source>
         <translation>Dateiaktionen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5242"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4946"/>
         <source>Import clip</source>
         <translation>Clip importieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5244"/>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5776"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4948"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5415"/>
         <source>Export clip</source>
         <translation>Clip exportieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5255"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4959"/>
         <source>Copy paste controls</source>
         <translation>Kopieren-Einfügen-Steuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5257"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4961"/>
         <source>Cut (%1+X)</source>
         <translation>Ausschneiden (%1+X)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5259"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4963"/>
         <source>Copy (%1+C)</source>
         <translation>Kopieren (%1+C)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5261"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4965"/>
         <source>Paste (%1+V)</source>
         <translation>Einfügen (%1+V)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5276"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4980"/>
         <source>Timeline controls</source>
         <translation>Zeitachsensteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5284"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4988"/>
         <source>Glue</source>
         <translation>Klebstoff</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5288"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4992"/>
         <source>Knife</source>
         <translation>Messer</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5292"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="4996"/>
         <source>Strum</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5296"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5000"/>
         <source>Fill</source>
         <translation>Füllen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5300"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5004"/>
         <source>Cut overlaps</source>
         <translation>Überlappungen ausschneiden</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5304"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5008"/>
         <source>Min length as last</source>
         <translation>Min. Länge als letzte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5307"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5011"/>
         <source>Max length as last</source>
         <translation>Max. Länge als letzte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5310"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5014"/>
         <source>Reverse Notes</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5328"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5032"/>
         <source>Zoom and note controls</source>
         <translation>Zoom- und Notensteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5336"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5040"/>
         <source>Horizontal zooming</source>
         <translation>Horizontales zoomen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5344"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5048"/>
         <source>Vertical zooming</source>
         <translation>Vertikales zoomen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5353"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5057"/>
         <source>Quantization</source>
         <translation>Quantisierung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5362"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5066"/>
         <source>Note length</source>
         <translation>Notenlänge</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5368"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5072"/>
         <source>Key</source>
         <translation>Tonart</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5377"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5081"/>
         <source>Scale</source>
         <translation>Tonleiter</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5386"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5090"/>
         <source>Chord</source>
         <translation>Akkord</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5395"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5099"/>
         <source>Snap mode</source>
         <translation>Einrastmodus</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5400"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5104"/>
         <source>Clear ghost notes</source>
         <translation>Geistnoten leeren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5509"/>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5753"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5213"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5392"/>
         <source>Piano-Roll - %1</source>
         <translation>Piano-Roll – %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5516"/>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5758"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5220"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5397"/>
         <source>Piano-Roll - no clip</source>
         <translation>Piano-Roll – kein Clip</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5777"/>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5838"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5416"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5477"/>
         <source>XML clip file (*.xpt *.xptz)</source>
         <translation>XML-Clipdatei (*.xpt *xptz)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5783"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5422"/>
         <source>Export only selected notes</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5811"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5450"/>
         <source>Export clip success</source>
         <translation>Clip-Export erfolgreich</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5812"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5451"/>
         <source>Clip saved to %1</source>
         <translation>Clip nach %1 abgespeichert</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5827"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5466"/>
         <source>Import clip.</source>
         <translation>Clip importieren.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5828"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5467"/>
         <source>You are about to import a clip, this will overwrite your current clip. Do you want to continue?</source>
         <translation>Sie sind im Begriff, einen Clip zu importieren, dies wird Ihren aktuellen Clip überschreiben. Möchten Sie fortfahren?</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5837"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5476"/>
         <source>Open clip</source>
         <translation>Clip öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5857"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5496"/>
         <source>Import clip success</source>
         <translation>Clip-Import erfolgreich</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5858"/>
+        <location filename="../../src/gui/editors/PianoRoll.cpp" line="5497"/>
         <source>Imported clip %1!</source>
         <translation>Clip %1 importiert!</translation>
     </message>
@@ -12983,17 +12840,17 @@ Shift-click to open the note in Automation Editor</source>
 <context>
     <name>lmms::gui::PianoView</name>
     <message>
-        <location filename="../../src/gui/instrument/PianoView.cpp" line="669"/>
+        <location filename="../../src/gui/instrument/PianoView.cpp" line="780"/>
         <source>Base note</source>
         <translation>Grundton</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/PianoView.cpp" line="674"/>
+        <location filename="../../src/gui/instrument/PianoView.cpp" line="785"/>
         <source>First note</source>
         <translation>Erste Note</translation>
     </message>
     <message>
-        <location filename="../../src/gui/instrument/PianoView.cpp" line="679"/>
+        <location filename="../../src/gui/instrument/PianoView.cpp" line="790"/>
         <source>Last note</source>
         <translation>Letzte Note</translation>
     </message>
@@ -13024,7 +12881,7 @@ Shift-click to open the note in Automation Editor</source>
 <context>
     <name>lmms::gui::PluginDescWidget</name>
     <message>
-        <location filename="../../src/gui/PluginBrowser.cpp" line="301"/>
+        <location filename="../../src/gui/PluginBrowser.cpp" line="299"/>
         <source>Send to new instrument track</source>
         <translation>Zu neuer Instrumentspur senden</translation>
     </message>
@@ -13102,77 +12959,77 @@ Shift-click to open the note in Automation Editor</source>
         <translation>Formataktionen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="169"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="167"/>
         <source>&amp;Bold</source>
         <translation>&amp;Fett</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="170"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="168"/>
         <source>%1+B</source>
         <translation>%1+B</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="176"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="174"/>
         <source>&amp;Italic</source>
         <translation>&amp;Kursiv</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="177"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="175"/>
         <source>%1+I</source>
         <translation>%1+l</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="184"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="182"/>
         <source>&amp;Underline</source>
         <translation>&amp;Unterstrichen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="185"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="183"/>
         <source>%1+U</source>
         <translation>%1+U</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="195"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="193"/>
         <source>&amp;Left</source>
         <translation>&amp;Links</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="196"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="194"/>
         <source>%1+L</source>
         <translation>%1+L</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="202"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="200"/>
         <source>C&amp;enter</source>
         <translation>Z&amp;entrieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="204"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="202"/>
         <source>%1+E</source>
         <translation>%1+E</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="209"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="207"/>
         <source>&amp;Right</source>
         <translation>&amp;Rechts</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="211"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="209"/>
         <source>%1+R</source>
         <translation>%1+R</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="217"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="215"/>
         <source>&amp;Justify</source>
         <translation>&amp;Blocksatz</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="218"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="216"/>
         <source>%1+J</source>
         <translation>%1+J</translation>
     </message>
     <message>
-        <location filename="../../src/gui/ProjectNotes.cpp" line="225"/>
+        <location filename="../../src/gui/ProjectNotes.cpp" line="223"/>
         <source>&amp;Color...</source>
         <translation>&amp;Farbe …</translation>
     </message>
@@ -13196,42 +13053,42 @@ Shift-click to open the note in Automation Editor</source>
 <context>
     <name>lmms::gui::ReverbSCControlDialog</name>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="49"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="48"/>
         <source>Input</source>
         <translation>Eingang</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="51"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="50"/>
         <source>Input gain:</source>
         <translation>Eingangsverstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="53"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="52"/>
         <source>Size</source>
         <translation>Größe</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="55"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="54"/>
         <source>Size:</source>
         <translation>Größe:</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="57"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="56"/>
         <source>Color</source>
         <translation>Farbe</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="59"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="58"/>
         <source>Color:</source>
         <translation>Farbe:</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="61"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="60"/>
         <source>Output</source>
         <translation>Ausgabe</translation>
     </message>
     <message>
-        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="63"/>
+        <location filename="../../plugins/ReverbSC/ReverbSCControlDialog.cpp" line="62"/>
         <source>Output gain:</source>
         <translation>Ausgabeverstärkung:</translation>
     </message>
@@ -13499,110 +13356,105 @@ Shift-click to open the note in Automation Editor</source>
 <context>
     <name>lmms::gui::SampleTrackView</name>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="68"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="66"/>
         <source>Mixer channel</source>
         <translation>Mischkanal</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="71"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="69"/>
         <source>VOL</source>
         <translation>LAU</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="71"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="69"/>
         <source>Track volume</source>
         <translation>Spurlautstärke</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="73"/>
-        <source>Volume:</source>
-        <translation>Lautstärke:</translation>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="72"/>
+        <source>Channel volume:</source>
+        <translation>Kanallautstärke:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="76"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="75"/>
         <source>PAN</source>
         <translation>BAL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="76"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="75"/>
         <source>Panning</source>
         <translation>Balance</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="78"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="77"/>
         <source>Panning:</source>
         <translation>Balance:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="156"/>
+        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="159"/>
         <source>%1: %2</source>
         <translation>%1: %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/tracks/SampleTrackView.cpp" line="253"/>
-        <source>Corrupted audio detected: muting affected channels</source>
-        <translation type="unfinished"/>
     </message>
 </context>
 <context>
     <name>lmms::gui::SampleTrackWindow</name>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="94"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="104"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="98"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="108"/>
         <source>Mute this sample track</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="101"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="111"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="105"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="115"/>
         <source>Solo this sample track</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="111"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="121"/>
         <source>Sample volume</source>
         <translation>Sample-Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="112"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="123"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="117"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="128"/>
         <source>VOL</source>
         <translation>LAU</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="123"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="134"/>
         <source>Panning</source>
         <translation>Balance</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="124"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="135"/>
         <source>Panning:</source>
         <translation>Balance:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="129"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="140"/>
         <source>PAN</source>
         <translation>BAL</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="138"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="149"/>
         <source>Mixer channel</source>
         <translation>Mixerkanal</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SampleTrackWindow.cpp" line="143"/>
+        <location filename="../../src/gui/SampleTrackWindow.cpp" line="154"/>
         <source>CHAN</source>
         <translation>KANA</translation>
     </message>
@@ -13629,7 +13481,7 @@ Shift-click to open the note in Automation Editor</source>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="197"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="880"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="872"/>
         <source>General</source>
         <translation>Allgemein</translation>
     </message>
@@ -13695,373 +13547,322 @@ Shift-click to open the note in Automation Editor</source>
     </message>
     <message>
         <location filename="../../src/gui/modals/SetupDialog.cpp" line="260"/>
-        <source>Attach and show when closed</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="261"/>
-        <source>Attach and hide when closed</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="262"/>
-        <source>Always detached</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="268"/>
-        <source>Detached window behavior</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="273"/>
         <source>Dual-button</source>
         <translation>Zweifachknopf</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="274"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="261"/>
         <source>Grab closest</source>
         <translation>Nächsten fangen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="275"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="262"/>
         <source>Handles</source>
         <translation>Greifer</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="281"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="268"/>
         <source>Loop edit mode</source>
         <translation>Schleifenbearbeitungsmodus</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="285"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1165"/>
-        <source>Disabled</source>
-        <translation>Deaktiviert</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="286"/>
-        <source>Stepped (Scroll once the playhead goes out of view)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="287"/>
-        <source>Continuous (Scroll constantly to keep the playhead in the center)</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="292"/>
-        <source>Default Autoscroll Mode</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="300"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="276"/>
         <source>Projects</source>
         <translation>Projekte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="303"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="279"/>
         <source>Compress project files by default</source>
         <translation>Projektdateien standardmäßig komprimieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="305"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="281"/>
         <source>Create a backup file when saving a project</source>
         <translation>Wiederherstellungsdatei beim Speichern eines Projekts erstellen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="307"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="283"/>
         <source>Reopen last project on startup</source>
         <translation>Zuletzt geöffnetes Projekt automatisch öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="315"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="291"/>
         <source>Language</source>
         <translation>Sprache</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="389"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="883"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="365"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="875"/>
         <source>Performance</source>
         <translation>Performanz</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="393"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="369"/>
         <source>Autosave</source>
         <translation>Autospeichern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="421"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="397"/>
         <source>Enable autosave</source>
         <translation>Automatisches Speichern aktivieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="424"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="400"/>
         <source>Allow autosave while playing</source>
         <translation>Auto-Speichern während der Wiedergabe erlauben</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="432"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="408"/>
         <source>User interface (UI) effects vs. performance</source>
         <translation>UI-Effekte vs. Performanz</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="435"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="411"/>
         <source>Smooth scroll in song editor</source>
         <translation>Weiches Scrollen im Song-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="437"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="413"/>
         <source>Display playback cursor in AudioFileProcessor</source>
         <translation>Wiedergabecursor in AudioFileProcessor anzeigen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="442"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="418"/>
         <source>Plugins</source>
         <translation>Plugins</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="446"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="422"/>
         <source>VST plugins embedding:</source>
         <translation>VST-Plugins-Einbettung:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="452"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="428"/>
         <source>No embedding</source>
         <translation>Keine Einbettung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="455"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="431"/>
         <source>Embed using Qt API</source>
         <translation>Mit Qt-API einbetten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="459"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="435"/>
         <source>Embed using native Win32 API</source>
         <translation>Mit nativer Win32-API einbetten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="463"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="439"/>
         <source>Embed using XEmbed protocol</source>
         <translation>Mit XEmbed-Protokoll einbetten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="470"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="446"/>
         <source>Keep plugin windows on top when not embedded</source>
         <translation>Pluginfenster oben halten, wenn nicht eingebettet</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="473"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="449"/>
         <source>Keep effects running even without input</source>
         <translation>Effekte auch ohne Eingabe weiterlaufen lassen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="491"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="886"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="467"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="878"/>
         <source>Audio</source>
         <translation>Audio</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="494"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="470"/>
         <source>Audio interface</source>
         <translation>Audio-Interface</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="569"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="562"/>
         <source>Sample rate</source>
         <translation>Sample-Rate</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="594"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="587"/>
         <source>Sample rate: %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="608"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="601"/>
         <source>Buffer size</source>
         <translation>Puffergröße</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="630"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="623"/>
         <source>Reset to default value</source>
         <translation>Auf Standardwert zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="644"/>
-        <source>Other</source>
-        <translation>Andere</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="647"/>
-        <source>Enable mix sanitization</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="649"/>
-        <source>Provides protection from any plugins or tracks that generate corrupted audio, but may negatively impact performance.</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="667"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="889"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="652"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="881"/>
         <source>MIDI</source>
         <translation>MIDI</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="670"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="655"/>
         <source>MIDI interface</source>
         <translation>MIDI-Interface</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="741"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="733"/>
         <source>Automatically assign MIDI controller to selected track</source>
         <translation>Automatisch MIDI-Controller zur gewählten Spur zuweisen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="762"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="754"/>
         <source>Behavior when recording</source>
         <translation>Verhalten bei Aufnahme</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="765"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="757"/>
         <source>Auto-quantize notes in Piano Roll</source>
         <translation>Noten im Piano-Roll automatisch quantisieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="769"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="761"/>
         <source>If enabled, notes will be automatically quantized when recording them from a MIDI controller. If disabled, they are always recorded at the highest possible resolution.</source>
         <translation>Falls aktiviert, werden die Noten bei der Aufnahme von einem MIDI-Controller automatisch quantisiert. Falls deaktiviert, werden sie immer an der höchst möglichen Auflösung aufgenommen.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="788"/>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="892"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="780"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="884"/>
         <source>Paths</source>
         <translation>Pfade</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="825"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="817"/>
         <source>LMMS working directory</source>
         <translation>LMMS-Arbeitsverzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="829"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="821"/>
         <source>VST plugins directory</source>
         <translation>VST-Plugin-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="833"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="825"/>
         <source>LADSPA plugins directories</source>
         <translation>LADSPA-Plugin-Verzeichnisse</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="837"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="829"/>
         <source>SF2 directory</source>
         <translation>SF2-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="842"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="834"/>
         <source>Default SF2</source>
         <translation>Standard-SF2</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="847"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="839"/>
         <source>GIG directory</source>
         <translation>GIG-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="851"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="843"/>
         <source>Theme directory</source>
         <translation>Themen-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="855"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="847"/>
         <source>Background artwork</source>
         <translation>Hintergrundgrafik</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="912"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="904"/>
         <source>Some changes require restarting.</source>
         <translation>Einige Änderungen benötigen einen Neustart.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="916"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="908"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="921"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="913"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1163"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1147"/>
         <source>minutes</source>
         <translation>Minuten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1163"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1147"/>
         <source>minute</source>
         <translation>Minute</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1167"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1149"/>
+        <source>Disabled</source>
+        <translation>Deaktiviert</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1151"/>
         <source>Autosave interval: %1</source>
         <translation>Autospeichern-Intervall: %1</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1251"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1229"/>
         <source>The currently selected value is not a power of 2 (32, 64, 128, 256). Some plugins may not be available.</source>
         <translation>Der momentan gewählte Wert ist keine Zweierpotenz (32, 64, 128, 256). Einige Plugins könnten nicht verfügbar sein.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1256"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1234"/>
         <source>The currently selected value is less than or equal to 32. Some plugins may not be available.</source>
         <translation>Der momentan gewählte Wert ist kleinergleich 32. Einige Plugins könnten nicht verfügbar sein.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1287"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1265"/>
         <source>Frames: %1
 Latency: %2 ms</source>
         <translation>Frames: %1
 Latenz: %2 ms</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1323"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1301"/>
         <source>Choose the LMMS working directory</source>
         <translation>Wählen Sie das LMMS-Arbeitsverzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1340"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1318"/>
         <source>Choose your VST plugins directory</source>
         <translation>Wählen Sie Ihr VST-Plugin-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1357"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1335"/>
         <source>Choose your LADSPA plugins directory</source>
         <translation>Wählen Sie Ihr VST-Plugin-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1382"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1360"/>
         <source>Choose your SF2 directory</source>
         <translation>Wählen Sie Ihr SF2-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1400"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1378"/>
         <source>Choose your default SF2</source>
         <translation>Wählen Sie Ihr Standard-SF2</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1421"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1399"/>
         <source>Choose your GIG directory</source>
         <translation>Wählen Sie Ihr GIG-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1438"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1416"/>
         <source>Choose your theme directory</source>
         <translation>Wählen Sie Ihr Themen-Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1472"/>
+        <location filename="../../src/gui/modals/SetupDialog.cpp" line="1450"/>
         <source>Choose your background picture</source>
         <translation>Wählen Sie Ihr Hintergrundbild</translation>
     </message>
@@ -14069,69 +13870,69 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::Sf2InstrumentView</name>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="943"/>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1152"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="973"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1182"/>
         <source>Open SoundFont file</source>
         <translation>SoundFont-Datei öffnen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="955"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="985"/>
         <source>Choose patch</source>
         <translation>Patch wählen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="989"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1019"/>
         <source>Gain:</source>
         <translation>Verstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1002"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1032"/>
         <source>Apply reverb (if supported)</source>
         <translation>Hall anwenden (wenn unterstützt)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1006"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1036"/>
         <source>Room size:</source>
         <translation>Raumgröße:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1010"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1040"/>
         <source>Damping:</source>
         <translation>Dämpfung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1014"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1044"/>
         <source>Width:</source>
         <translation>Weite:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1018"/>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1045"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1048"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1075"/>
         <source>Level:</source>
         <translation>Stufe:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1038"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1068"/>
         <source>Apply chorus (if supported)</source>
         <translation>Chorus-Effekt anwenden (wenn unterstützt)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1041"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1071"/>
         <source>Voices:</source>
         <translation>Stimmen:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1049"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1079"/>
         <source>Speed:</source>
         <translation>Geschwindigkeit:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1053"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1083"/>
         <source>Depth:</source>
         <translation>Tiefe:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1156"/>
+        <location filename="../../plugins/Sf2Player/Sf2Player.cpp" line="1186"/>
         <source>SoundFont Files (*.sf2 *.sf3)</source>
         <translation>SoundFont-Dateien (*.sf2 *.sf3)</translation>
     </message>
@@ -14139,126 +13940,126 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::SidInstrumentView</name>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="477"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="484"/>
         <source>Volume:</source>
         <translation>Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="481"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="488"/>
         <source>Resonance:</source>
         <translation>Resonanz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="485"/>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="672"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="492"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="679"/>
         <source>Cutoff frequency:</source>
         <translation>Kennfrequenz:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="492"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="499"/>
         <source>High-pass filter </source>
         <translation>Hochpassfilter </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="498"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="505"/>
         <source>Band-pass filter </source>
         <translation>Bandpassfilter </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="504"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="511"/>
         <source>Low-pass filter </source>
         <translation>Tiefpassfilter </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="516"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="523"/>
         <source>Voice 3 off </source>
         <translation>Stimme 3 lautlos </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="522"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="529"/>
         <source>MOS6581 SID </source>
         <translation>MOS6581 SID </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="528"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="535"/>
         <source>MOS8580 SID </source>
         <translation>MOS8580 SID </translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="537"/>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="647"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="544"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="654"/>
         <source>Attack:</source>
         <translation>Anschwellzeit (attack):</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="541"/>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="653"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="548"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="660"/>
         <source>Decay:</source>
         <translation>Abfallzeit (decay):</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="545"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="552"/>
         <source>Sustain:</source>
         <translation>Dauerpegel (sustain):</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="549"/>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="659"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="556"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="666"/>
         <source>Release:</source>
         <translation>Ausklingzeit (release):</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="553"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="560"/>
         <source>Pulse Width:</source>
         <translation>Pulsbreite:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="557"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="564"/>
         <source>Coarse:</source>
         <translation>Grob:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="566"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="573"/>
         <source>Pulse wave</source>
         <translation>Pulswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="574"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="581"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="582"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="589"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="590"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="597"/>
         <source>Noise</source>
         <translation>Rauschen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="606"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="613"/>
         <source>Sync</source>
         <translation>Synchron</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="615"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="622"/>
         <source>Ring modulation</source>
         <translation>Ringmodulation</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="624"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="631"/>
         <source>Filtered</source>
         <translation>Gefiltert</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="633"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="640"/>
         <source>Test</source>
         <translation>Test</translation>
     </message>
     <message>
-        <location filename="../../plugins/Sid/SidInstrument.cpp" line="665"/>
+        <location filename="../../plugins/Sid/SidInstrument.cpp" line="672"/>
         <source>Pulse width:</source>
         <translation>Pulsbreite:</translation>
     </message>
@@ -14524,7 +14325,7 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::SlicerTWaveform</name>
     <message>
-        <location filename="../../plugins/SlicerT/SlicerTWaveform.cpp" line="219"/>
+        <location filename="../../plugins/SlicerT/SlicerTWaveform.cpp" line="218"/>
         <source>Click to load sample</source>
         <translation>Klicken, um Sample zu laden</translation>
     </message>
@@ -14532,92 +14333,92 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::SongEditor</name>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="169"/>
+        <location filename="../../src/core/DataFile.cpp" line="166"/>
         <source>Could not open file</source>
         <translation>Konnte Datei nicht öffnen</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="170"/>
+        <location filename="../../src/core/DataFile.cpp" line="167"/>
         <source>Could not open file %1. You probably have no permissions to read this file.
  Please make sure to have at least read permissions to the file and try again.</source>
         <translation>Konnte die Datei %1 nicht öffnen. Sie sind wahrscheinlich nicht berechtigt, diese Datei zu lesen.
  Bitte stellen Sie sicher, dass Sie wenigstens Leserechte auf diese Datei besitzen und versuchen es erneut.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="359"/>
+        <location filename="../../src/core/DataFile.cpp" line="356"/>
         <source>Operation denied</source>
         <translation>Aktion verweigert</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="360"/>
+        <location filename="../../src/core/DataFile.cpp" line="357"/>
         <source>A bundle folder with that name already exists on the selected path. Can&apos;t overwrite a project bundle. Please select a different name.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="370"/>
-        <location filename="../../src/core/DataFile.cpp" line="378"/>
-        <location filename="../../src/core/DataFile.cpp" line="386"/>
+        <location filename="../../src/core/DataFile.cpp" line="367"/>
+        <location filename="../../src/core/DataFile.cpp" line="375"/>
+        <location filename="../../src/core/DataFile.cpp" line="383"/>
         <source>Error</source>
         <translation>Fehler</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="371"/>
+        <location filename="../../src/core/DataFile.cpp" line="368"/>
         <source>Couldn&apos;t create bundle folder.</source>
         <translation>Konnte Bundle-Ordner nicht erstellen.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="379"/>
+        <location filename="../../src/core/DataFile.cpp" line="376"/>
         <source>Couldn&apos;t create resources folder.</source>
         <translation>Konnte Ressourcenordner nicht erstellen.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="387"/>
+        <location filename="../../src/core/DataFile.cpp" line="384"/>
         <source>Failed to copy resources.</source>
         <translation>Fehler beim Kopieren von Ressourcen.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="396"/>
-        <location filename="../../src/core/DataFile.cpp" line="420"/>
+        <location filename="../../src/core/DataFile.cpp" line="393"/>
+        <location filename="../../src/core/DataFile.cpp" line="417"/>
         <source>Could not write file</source>
         <translation>Konnte Datei nicht schreiben</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="397"/>
+        <location filename="../../src/core/DataFile.cpp" line="394"/>
         <source>Could not open %1 for writing. You probably are not permitted to write to this file. Please make sure you have write-access to the file and try again.</source>
         <translation>Konnte %1 nicht zum Schreiben öffnen. Sie sind wahrscheinlich nicht dazu berechtigt, in diese Datei zu schreiben. Bitte stellen Sie sicher, dass Sie Schreibrechte für diese Datei haben und versuchen Sie es erneut.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="421"/>
+        <location filename="../../src/core/DataFile.cpp" line="418"/>
         <source>An unknown error has occurred and the file could not be saved.</source>
         <translation>Ein unbekannter Fehler ist aufgetreten und die Datei konnte nicht gespeichert werden.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2125"/>
+        <location filename="../../src/core/DataFile.cpp" line="2146"/>
         <source>Error in file</source>
         <translation>Fehler in Datei</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2126"/>
+        <location filename="../../src/core/DataFile.cpp" line="2147"/>
         <source>The file %1 seems to contain errors and therefore can&apos;t be loaded.</source>
         <translation>Die Datei %1 scheint fehlerhaft zu sein und kann daher nicht geladen werden.</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2166"/>
+        <location filename="../../src/core/DataFile.cpp" line="2187"/>
         <source>template</source>
         <translation>Vorlage</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2166"/>
+        <location filename="../../src/core/DataFile.cpp" line="2187"/>
         <source>project</source>
         <translation>Projekt</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2169"/>
+        <location filename="../../src/core/DataFile.cpp" line="2190"/>
         <source>Version difference</source>
         <translation>Versionsunterschied</translation>
     </message>
     <message>
-        <location filename="../../src/core/DataFile.cpp" line="2170"/>
+        <location filename="../../src/core/DataFile.cpp" line="2191"/>
         <source>This %1 was created with LMMS %2</source>
         <translation>%1 wurde mit LMMS %2 erstellt</translation>
     </message>
@@ -14627,51 +14428,51 @@ Latenz: %2 ms</translation>
         <translation>Zoom</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="137"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="136"/>
         <source>Tempo</source>
         <translation>Tempo</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="139"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="138"/>
         <source>TEMPO</source>
         <translation>TEMPO</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="140"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="139"/>
         <source>Tempo in BPM</source>
         <translation>Tempo in BPM</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="158"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="165"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="177"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="157"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="164"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="176"/>
         <source>Master volume</source>
         <translation>Master-Lautstärke</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="190"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="197"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="208"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="189"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="196"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="207"/>
         <source>Global transposition</source>
         <translation>Globale Transponierung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="321"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="316"/>
         <source>1/%1 Bar</source>
         <translation>1/%1 Takt</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="325"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="320"/>
         <source>%1 Bars</source>
         <translation>%1 Takte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="661"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="664"/>
         <source>Value: %1%</source>
         <translation>Wert: %1 %</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="703"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="706"/>
         <source>Value: %1 keys</source>
         <translation>Wert: %1 Tonarten</translation>
     </message>
@@ -14679,119 +14480,119 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::SongEditorWindow</name>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="922"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="923"/>
         <source>Song-Editor</source>
         <translation>Song-Editor</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="932"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="933"/>
         <source>Play song (Space)</source>
         <translation>Song abspielen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="933"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="934"/>
         <source>Record samples from Audio-device</source>
         <translation>Samples vom Audiogerät aufzeichnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="934"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="935"/>
         <source>Record samples from Audio-device while playing song or pattern track</source>
         <translation>Samples vom Audiogerät beim Abspielen des Songs oder der Pattern-Spur aufzeichnen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="935"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="936"/>
         <source>Stop song (Space)</source>
         <translation>Song stoppen (Leertaste)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="939"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="940"/>
         <source>Track actions</source>
         <translation>Spuraktionen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="942"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="943"/>
         <source>Add pattern-track</source>
         <translation>Pattern-Spur hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="945"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="946"/>
         <source>Add sample-track</source>
         <translation>Sample-Spur hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="948"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="949"/>
         <source>Add automation-track</source>
         <translation>Automations-Spur hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="960"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="961"/>
         <source>Edit actions</source>
         <translation>Aktionen bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="963"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="964"/>
         <source>Draw mode</source>
         <translation>Zeichenmodus</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="964"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="965"/>
         <source>Knife mode (split clips)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="965"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="966"/>
         <source>Edit mode (select and move)</source>
         <translation>Bearbeitungsmodus (auswählen und verschieben)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="976"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="977"/>
         <source>Timeline controls</source>
         <translation>Zeitachsensteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="979"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="980"/>
         <source>Bar insert controls</source>
         <translation>Takteinfügesteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="980"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="981"/>
         <source>Insert bar</source>
         <translation>Takt einfügen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="981"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="982"/>
         <source>Remove bar</source>
         <translation>Takt entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="987"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="988"/>
         <source>Zoom controls</source>
         <translation>Zoomsteuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="993"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="999"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="994"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1000"/>
         <source>Zoom</source>
         <translation>Zoom</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="1006"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1007"/>
         <source>Snap controls</source>
         <translation>Einraststeuerung</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="1014"/>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="1049"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1015"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1050"/>
         <source>Clip snapping size</source>
         <translation>Clip-Einrastgröße</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="1018"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1019"/>
         <source>Toggle proportional snap on/off</source>
         <translation>Proportionales Einrasten ein-/ausschalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/SongEditor.cpp" line="1045"/>
+        <location filename="../../src/gui/editors/SongEditor.cpp" line="1046"/>
         <source>Base snapping size</source>
         <translation>Basiseinrastgröße</translation>
     </message>
@@ -14812,12 +14613,12 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::StereoEnhancerControlDialog</name>
     <message>
-        <location filename="../../plugins/StereoEnhancer/StereoEnhancerControlDialog.cpp" line="44"/>
+        <location filename="../../plugins/StereoEnhancer/StereoEnhancerControlDialog.cpp" line="43"/>
         <source>WIDTH</source>
         <translation>WEITE</translation>
     </message>
     <message>
-        <location filename="../../plugins/StereoEnhancer/StereoEnhancerControlDialog.cpp" line="46"/>
+        <location filename="../../plugins/StereoEnhancer/StereoEnhancerControlDialog.cpp" line="45"/>
         <source>Width:</source>
         <translation>Weite:</translation>
     </message>
@@ -14848,43 +14649,43 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::SubWindow</name>
     <message>
-        <location filename="../../src/gui/SubWindow.cpp" line="79"/>
+        <location filename="../../src/gui/SubWindow.cpp" line="61"/>
         <source>Close</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SubWindow.cpp" line="82"/>
+        <location filename="../../src/gui/SubWindow.cpp" line="64"/>
         <source>Maximize</source>
         <translation>Maximieren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/SubWindow.cpp" line="85"/>
+        <location filename="../../src/gui/SubWindow.cpp" line="67"/>
         <source>Restore</source>
         <translation>Wiederherstellen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/SubWindow.cpp" line="88"/>
-        <source>Detach</source>
-        <translation type="unfinished"/>
     </message>
 </context>
 <context>
     <name>lmms::gui::TapTempoView</name>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="56"/>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="139"/>
-        <source>Tap to begin</source>
-        <translation type="unfinished"/>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="54"/>
+        <source>0</source>
+        <translation>0</translation>
     </message>
     <message>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="56"/>
         <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="59"/>
+        <source>Precision</source>
+        <translation>Präzision</translation>
+    </message>
+    <message>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="58"/>
         <source>Display in high precision</source>
         <translation>In hoher Präzision anzeigen</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="60"/>
-        <source>Precision</source>
-        <translation>Präzision</translation>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="61"/>
+        <source>0.0 ms</source>
+        <translation>0,0 ms</translation>
     </message>
     <message>
         <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="63"/>
@@ -14897,31 +14698,24 @@ Latenz: %2 ms</translation>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="67"/>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="68"/>
         <source>BPM in milliseconds</source>
         <translation>BPM in Millisekunden</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="68"/>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="140"/>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="69"/>
         <source>0 ms</source>
         <translation>0 ms</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="71"/>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="73"/>
         <source>Frequency of BPM</source>
         <translation>Frequenz von BPM</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="72"/>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="141"/>
-        <source>0.0000 Hz</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="75"/>
-        <source>Reset counter and sidebar information</source>
-        <translation>Zähler und Seitenleisteninformation zurücksetzen</translation>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="74"/>
+        <source>0.0000 hz</source>
+        <translation>0,0000 Hz</translation>
     </message>
     <message>
         <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="76"/>
@@ -14929,9 +14723,9 @@ Latenz: %2 ms</translation>
         <translation>Zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="79"/>
-        <source>Sync with project tempo</source>
-        <translation>Mit Projekt-Tempo synchronisieren</translation>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="78"/>
+        <source>Reset counter and sidebar information</source>
+        <translation>Zähler und Seitenleisteninformation zurücksetzen</translation>
     </message>
     <message>
         <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="80"/>
@@ -14939,13 +14733,18 @@ Latenz: %2 ms</translation>
         <translation>Sync</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="133"/>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="82"/>
+        <source>Sync with project tempo</source>
+        <translation>Mit Projekt-Tempo synchronisieren</translation>
+    </message>
+    <message>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="150"/>
         <source>%1 ms</source>
         <translation>%1 ms</translation>
     </message>
     <message>
-        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="134"/>
-        <source>%1 Hz</source>
+        <location filename="../../plugins/TapTempo/TapTempoView.cpp" line="151"/>
+        <source>%1 hz</source>
         <translation>%1 Hz</translation>
     </message>
 </context>
@@ -15206,82 +15005,82 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::TimeLineWidget</name>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="84"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="88"/>
         <source>Auto scrolling</source>
         <translation>Autoscrollen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="85"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="89"/>
         <source>Stepped auto scrolling</source>
         <translation>Schrittweises Autoscrollen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="86"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="90"/>
         <source>Continuous auto scrolling</source>
         <translation>Kontinuierliches Autoscrollen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="87"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="91"/>
         <source>Auto scrolling disabled</source>
         <translation>Autoscrollen deaktiviert</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="93"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="96"/>
         <source>Loop points</source>
         <translation>Schleifenpunkte</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="103"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="106"/>
         <source>After stopping go back to beginning</source>
         <translation>Nach dem Stopp zurück zum Anfang springen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="106"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="109"/>
         <source>After stopping go back to position at which playing was started</source>
         <translation>Nach dem Stopp zurück zur Position, wo die Wiedergabe gestartet wurde, springen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="110"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="113"/>
         <source>After stopping keep position</source>
         <translation>Nach dem Stopp die Position halten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="312"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="315"/>
         <source>Hint</source>
         <translation>Tipp</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="313"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="316"/>
         <source>Press &lt;%1&gt; to disable magnetic loop points.</source>
         <translation>Drücken Sie &lt;%1&gt;, um magnetische Schleifenpunkte zu deaktivieren.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="416"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="420"/>
         <source>Set loop begin here</source>
         <translation>Schleifenanfang hier setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="424"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="428"/>
         <source>Set loop end here</source>
         <translation>Schleifenende hier setzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="435"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="439"/>
         <source>Loop edit mode (hold shift)</source>
         <translation>Schleifenbearbeitungsmodus (Umschalt halten)</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="444"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="448"/>
         <source>Dual-button</source>
         <translation>Zweifachknopf</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="445"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="449"/>
         <source>Grab closest</source>
         <translation>Nächsten fangen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="446"/>
+        <location filename="../../src/gui/editors/TimeLineWidget.cpp" line="450"/>
         <source>Handles</source>
         <translation>Greifer</translation>
     </message>
@@ -15289,7 +15088,7 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::TrackContentWidget</name>
     <message>
-        <location filename="../../src/gui/tracks/TrackContentWidget.cpp" line="604"/>
+        <location filename="../../src/gui/tracks/TrackContentWidget.cpp" line="696"/>
         <source>Paste</source>
         <translation>Einfügen</translation>
     </message>
@@ -15297,99 +15096,99 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::TrackOperationsWidget</name>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="59"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="65"/>
         <source>Press &lt;%1&gt; while clicking on move-grip to begin a new drag&apos;n&apos;drop action.</source>
         <translation>Drücken Sie &lt;%1&gt; während des Klicks auf den Verschiebegriff, um eine neue Drag-and-Drop-Aktion zu beginnen.</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="86"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="92"/>
         <source>Actions</source>
         <translation>Aktionen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="89"/>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="91"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="94"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="96"/>
         <source>Mute</source>
         <translation>Stumm</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="93"/>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="95"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="98"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="100"/>
         <source>Solo</source>
         <translation>Solo</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="129"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="171"/>
         <source>After removing a track, it can not be recovered. Are you sure you want to remove track &quot;%1&quot;?</source>
         <translation>Nachdem Sie eine Spur entfernt haben, kann sie nicht wiederhergestellt werden. Möchten Sie die Spur »%1« wirklich entfernen?</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="132"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="174"/>
         <source>Confirm removal</source>
         <translation>Entfernen bestätigen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="133"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="175"/>
         <source>Don&apos;t ask again</source>
         <translation>Nicht erneut fragen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="248"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="298"/>
         <source>Clone this track</source>
         <translation>Diese Spur klonen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="251"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="301"/>
         <source>Remove this track</source>
         <translation>Diese Spur entfernen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="256"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="306"/>
         <source>Clear this track</source>
         <translation>Diese Spur leeren</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="258"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="308"/>
         <source>Channel %1: %2</source>
         <translation>Kanal %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="258"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="308"/>
         <source>Assign to new Mixer Channel</source>
         <translation>Zu neuem Mischkanal zuweisen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="270"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="320"/>
         <source>Turn all recording on</source>
         <translation>Alle Aufnahmen einschalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="271"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="321"/>
         <source>Turn all recording off</source>
         <translation>Alle Aufnahmen ausschalten</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="276"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="326"/>
         <source>Track color</source>
         <translation>Spurfarbe</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="278"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="328"/>
         <source>Change</source>
         <translation>Ändern</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="279"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="329"/>
         <source>Reset</source>
         <translation>Zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="280"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="330"/>
         <source>Pick random</source>
         <translation>Zufällig wählen</translation>
     </message>
     <message>
-        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="282"/>
+        <location filename="../../src/gui/tracks/TrackOperationsWidget.cpp" line="332"/>
         <source>Reset clip colors</source>
         <translation>Clip-Farben zurücksetzen</translation>
     </message>
@@ -15447,99 +15246,99 @@ Latenz: %2 ms</translation>
         <translation>Frequenz von Oszillator 2 mit Oszillator 3 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="557"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="558"/>
         <source>Osc %1 volume:</source>
         <translation>Oszillator %1 Lautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="563"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="564"/>
         <source>Osc %1 panning:</source>
         <translation>Oszillator %1 Balance:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="568"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="569"/>
         <source>Osc %1 coarse detuning:</source>
         <translation>Oszillator %1 Grobverstimmung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="569"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="570"/>
         <source>semitones</source>
         <translation>Halbtöne</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="574"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="575"/>
         <source>Osc %1 fine detuning left:</source>
         <translation>Oszillator %1 Feinverstimmung links:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="576"/>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="583"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="577"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="584"/>
         <source>cents</source>
         <translation>Cent</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="581"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="582"/>
         <source>Osc %1 fine detuning right:</source>
         <translation>Oszillator %1 Feinverstimmung rechts:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="588"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="589"/>
         <source>Osc %1 phase-offset:</source>
         <translation>Oszillator %1 Phasenverschiebung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="590"/>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="597"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="591"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="598"/>
         <source>degrees</source>
         <translation>Grad</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="595"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="596"/>
         <source>Osc %1 stereo phase-detuning:</source>
         <translation>Oszillator %1 Stereophasenverschiebung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="608"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="609"/>
         <source>Sine wave</source>
         <translation>Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="617"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="618"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="626"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="627"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="635"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="636"/>
         <source>Square wave</source>
         <translation>Rechteckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="644"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="645"/>
         <source>Moog-like saw wave</source>
         <translation>Moog-ähnliche Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="653"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="654"/>
         <source>Exponential wave</source>
         <translation>Exponentielle Welle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="662"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="663"/>
         <source>White noise</source>
         <translation>Weißes Rauschen</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="670"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="671"/>
         <source>User-defined wave</source>
         <translation>Benutzerdefinierte Welle</translation>
     </message>
     <message>
-        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="679"/>
+        <location filename="../../plugins/TripleOscillator/TripleOscillator.cpp" line="680"/>
         <source>Use alias-free wavetable oscillators.</source>
         <translation>Aliasfreie Wellentabellenoszillatoren benutzen.</translation>
     </message>
@@ -15606,83 +15405,83 @@ Latenz: %2 ms</translation>
 <context>
     <name>lmms::gui::VestigeInstrumentView</name>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="501"/>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="657"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="507"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="672"/>
         <source>Open VST plugin</source>
         <translation>VST-Plugin öffnen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="513"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="519"/>
         <source>Control VST plugin from LMMS host</source>
         <translation>VST-Plugin von LMMS-Host steuern</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="526"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="532"/>
         <source>Open VST plugin preset</source>
         <translation>VST-Plugin-Preset öffnen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="535"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="545"/>
         <source>Previous (-)</source>
         <translation>Vorheriges (-)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="550"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="560"/>
         <source>Save preset</source>
         <translation>Preset speichern</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="559"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="573"/>
         <source>Next (+)</source>
         <translation>Nächstes (+)</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="575"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="590"/>
         <source>Show/hide GUI</source>
         <translation>GUI zeigen/verstecken</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="582"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="597"/>
         <source>Turn off all notes</source>
         <translation>Alle Noten ausschalten</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="662"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="677"/>
         <source>VST2 files (*.dll)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="665"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="680"/>
         <source>All VST files (*.dll *.so)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="666"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="681"/>
         <source>Windows VST2 files (*.dll)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="668"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="683"/>
         <source>LinuxVST files (*.so)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="873"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="888"/>
         <source>No VST plugin loaded</source>
         <translation>Kein VST-Plugin geladen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="881"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="896"/>
         <source>Preset</source>
         <translation>Preset</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="889"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="904"/>
         <source>by </source>
         <translation>von </translation>
     </message>
     <message>
-        <location filename="../../plugins/Vestige/Vestige.cpp" line="898"/>
+        <location filename="../../plugins/Vestige/Vestige.cpp" line="913"/>
         <source> - VST plugin control</source>
         <translation> - VST-Plugin-Controller</translation>
     </message>
@@ -15696,171 +15495,158 @@ Latenz: %2 ms</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="282"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="392"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="393"/>
         <source>Smooth waveform</source>
         <translation>Wellenform glätten</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="283"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="399"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="400"/>
         <source>Normalize waveform</source>
         <translation>Wellenform normalisieren</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="284"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="405"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="406"/>
         <source>Sine wave</source>
         <translation>Sinuswelle</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="285"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="411"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="412"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="286"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="417"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="418"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="287"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="423"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="424"/>
         <source>Square wave</source>
         <translation>Rechteckwelle</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="288"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="429"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="430"/>
         <source>White noise</source>
         <translation>Weißes Rauschen</translation>
     </message>
     <message>
         <location filename="../../plugins/Vibed/Vibed.cpp" line="289"/>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="435"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="436"/>
         <source>User-defined wave</source>
         <translation>Benutzerdefinierte Welle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="297"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="298"/>
         <source>String volume:</source>
         <translation>Saitenlautstärke:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="300"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="301"/>
         <source>String stiffness:</source>
         <translation>Saitenhärte:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="303"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="304"/>
         <source>Pick position:</source>
         <translation>Zupf-Position:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="306"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="307"/>
         <source>Pickup position:</source>
         <translation>Abnehmer-Position:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="309"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="310"/>
         <source>String panning:</source>
         <translation>Saitenbalance:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="312"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="313"/>
         <source>String detune:</source>
         <translation>Saitenverstimmung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="315"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="316"/>
         <source>String fuzziness:</source>
         <translation>Saitenunschärfe:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="318"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="319"/>
         <source>String length:</source>
         <translation>Saitenlänge:</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="320"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="321"/>
         <source>Impulse Editor</source>
         <translation>Impuls-Editor</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="326"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="327"/>
         <source>Impulse</source>
         <translation>Impuls</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="329"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="330"/>
         <source>Enable/disable string</source>
         <translation>Saite aktivieren/deaktivieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="355"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="356"/>
         <source>Octave</source>
         <translation>Oktave</translation>
     </message>
     <message>
-        <location filename="../../plugins/Vibed/Vibed.cpp" line="382"/>
+        <location filename="../../plugins/Vibed/Vibed.cpp" line="383"/>
         <source>String</source>
         <translation>Saite</translation>
     </message>
 </context>
 <context>
-    <name>lmms::gui::VolumeKnob</name>
-    <message>
-        <location filename="../../src/gui/widgets/Knob.cpp" line="582"/>
-        <source>Set value</source>
-        <translation>Wert setzen</translation>
-    </message>
-    <message>
-        <location filename="../../src/gui/widgets/Knob.cpp" line="583"/>
-        <source>Please enter a new value between %1 dBFS and %2 dBFS:</source>
-        <translation type="unfinished"/>
-    </message>
-</context>
-<context>
     <name>lmms::gui::VstEffectControlDialog</name>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="76"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="86"/>
         <source>Show/hide</source>
         <translation>Anzeigen/ausblenden</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="103"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="113"/>
         <source>Control VST plugin from LMMS host</source>
         <translation>VST-Plugin von LMMS-Host steuern</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="119"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="129"/>
         <source>Open VST plugin preset</source>
         <translation>VST-Plugin-Preset öffnen</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="135"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="149"/>
         <source>Previous (-)</source>
         <translation>Vorheriges (-)</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="149"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="171"/>
         <source>Next (+)</source>
         <translation>Nächstes (+)</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="177"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="205"/>
         <source>Save preset</source>
         <translation>Preset speichern</translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="221"/>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="236"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="248"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="263"/>
         <source>Effect by: </source>
         <translation>Effekt von: </translation>
     </message>
     <message>
-        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="237"/>
+        <location filename="../../plugins/VstEffect/VstEffectControlDialog.cpp" line="264"/>
         <source>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;br /&gt;</source>
         <translation>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;br /&gt;</translation>
     </message>
@@ -15950,142 +15736,142 @@ Latenz: %2 ms</translation>
         <translation>Übersprechen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="731"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="737"/>
         <source>Select oscillator A1</source>
         <translation>Oszillator A1 auswählen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="737"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="743"/>
         <source>Select oscillator A2</source>
         <translation>Oszillator A2 auswählen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="743"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="749"/>
         <source>Select oscillator B1</source>
         <translation>Oszillator B1 auswählen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="749"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="755"/>
         <source>Select oscillator B2</source>
         <translation>Oszillator B2 auswählen</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="764"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="770"/>
         <source>Mix output of A2 to A1</source>
         <translation>Mische Ausgang von A2 zu A1</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="770"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="776"/>
         <source>Modulate amplitude of A1 by output of A2</source>
         <translation>Amplitude von A1 mit der Ausgabe von A2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="776"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="782"/>
         <source>Ring modulate A1 and A2</source>
         <translation>A1 und A2 ringmodulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="782"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="788"/>
         <source>Modulate phase of A1 by output of A2</source>
         <translation>Phase von A1 mit der Ausgabe von A2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="795"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="801"/>
         <source>Mix output of B2 to B1</source>
         <translation>Mische Ausgang von B2 zu B1</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="801"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="807"/>
         <source>Modulate amplitude of B1 by output of B2</source>
         <translation>Amplitude von B1 mit der Ausgabe von B2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="807"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="813"/>
         <source>Ring modulate B1 and B2</source>
         <translation>B1 und B2 ringmodulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="813"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="819"/>
         <source>Modulate phase of B1 by output of B2</source>
         <translation>Phase von B1 mit der Ausgabe von B2 modulieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="830"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="838"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="846"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="854"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="836"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="844"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="852"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="860"/>
         <source>Draw your own waveform here by dragging your mouse on this graph.</source>
         <translation>Zeichnen Sie heier eigene Wellenformen, indem Sie die Maus über den Graph ziehen.</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="861"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="867"/>
         <source>Load waveform</source>
         <translation>Wellenform laden</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="865"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="871"/>
         <source>Load a waveform from a sample file</source>
         <translation>Eine Wellenform aus einer Sampledatei laden</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="867"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="873"/>
         <source>Phase left</source>
         <translation>Nach links verschieben</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="871"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="877"/>
         <source>Shift phase by -15 degrees</source>
         <translation>Phase um -15 Grad verschieben</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="873"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="879"/>
         <source>Phase right</source>
         <translation>Nach rechts verschieben</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="877"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="883"/>
         <source>Shift phase by +15 degrees</source>
         <translation>Phase um +15 Grad verschieben</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="879"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="883"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="885"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="889"/>
         <source>Normalize</source>
         <translation>Normalisieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="886"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="890"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="892"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="896"/>
         <source>Invert</source>
         <translation>Invertieren</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="892"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="896"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="898"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="902"/>
         <source>Smooth</source>
         <translation>Glätten</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="900"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="904"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="906"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="910"/>
         <source>Sine wave</source>
         <translation>Sinuswelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="906"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="910"/>
         <location filename="../../plugins/Watsyn/Watsyn.cpp" line="912"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="916"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="918"/>
         <source>Triangle wave</source>
         <translation>Dreieckwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="916"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="922"/>
         <source>Saw wave</source>
         <translation>Sägezahnwelle</translation>
     </message>
     <message>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="918"/>
-        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="922"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="924"/>
+        <location filename="../../plugins/Watsyn/Watsyn.cpp" line="928"/>
         <source>Square wave</source>
         <translation>Rechteckwelle</translation>
     </message>
@@ -16098,51 +15884,51 @@ Latenz: %2 ms</translation>
         <translation>EING</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="67"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="68"/>
         <source>Input gain:</source>
         <translation>Eingangsverstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="69"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="70"/>
         <source>OUTPUT</source>
         <translation>AUSG</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="73"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="75"/>
         <source>Output gain:</source>
         <translation>Ausgabeverstärkung:</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="75"/>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="80"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="77"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="82"/>
         <source>Reset wavegraph</source>
         <translation>Wellenform zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="82"/>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="87"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="84"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="89"/>
         <source>Smooth wavegraph</source>
         <translation>Wellengraph glätten</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="89"/>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="94"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="91"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="96"/>
         <source>Increase wavegraph amplitude by 1 dB</source>
         <translation>Die Amplitude des Wellengraphen um 1 dB erhöhen</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="96"/>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="101"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="98"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="103"/>
         <source>Decrease wavegraph amplitude by 1 dB</source>
         <translation>Die Amplitude des Wellengraphen um 1 dB verringern</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="103"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="105"/>
         <source>Clip input</source>
         <translation>Eingang begrenzen</translation>
     </message>
     <message>
-        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="106"/>
+        <location filename="../../plugins/WaveShaper/WaveShaperControlDialog.cpp" line="108"/>
         <source>Clip input signal to 0 dB</source>
         <translation>Eingangssignal auf 0 dB begrenzen</translation>
     </message>

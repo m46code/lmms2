@@ -2,7 +2,6 @@
  * endian_handling.h - handle endianness
  *
  * Copyright (c) 2005-2014 Tobias Doerffel <tobydox/at/users.sourceforge.net>
- * Copyright (c) 2026      Dalton Messmer <messmer.dalton/at/gmail.com>
  *
  * This file is part of LMMS - https://lmms.io
  *
@@ -26,43 +25,34 @@
 #ifndef LMMS_ENDIAN_HANDLING_H
 #define LMMS_ENDIAN_HANDLING_H
 
-#include <bit>
-#include <concepts>
+#include <cstdint>
+#include <QSysInfo>
 
-namespace lmms {
 
-//! TODO C++23: Use std::byteswap
-template<std::integral Int>
-requires (0 < sizeof(Int) && sizeof(Int) <= 4 && std::has_single_bit(sizeof(Int)))
-constexpr Int byteswap(Int i) noexcept
+namespace lmms
 {
-	if constexpr (sizeof(Int) == 1) { return i; }
-	else if constexpr (sizeof(Int) == 2)
-	{
-		return ((i & 0xFF) << 8) | ((i >> 8) & 0xFF);
-	}
-	else if constexpr (sizeof(Int) == 4)
-	{
-		return ((i & 0xff000000) >> 24)
-		     | ((i & 0x00ff0000) >> 8)
-		     | ((i & 0x0000ff00) << 8)
-		     | ((i & 0x000000ff) << 24);
-	}
-	else { static_assert(sizeof(Int) == 1, "invalid size"); }
+
+
+inline bool isLittleEndian()
+{
+	return( QSysInfo::ByteOrder == QSysInfo::LittleEndian );
 }
 
-template<std::endian e, typename Int>
-constexpr Int byteswapIf(Int i) noexcept
+
+inline int16_t swap16IfBE( int16_t i )
 {
-	if constexpr (std::endian::native == e) { return byteswap(i); }
-	else { return i; }
+	return( isLittleEndian() ? i : ( ( i & 0xFF ) << 8) | ( ( i >> 8 ) & 0xFF ) );
 }
 
-template<typename Int>
-constexpr Int byteswapIfBE(Int i) noexcept { return byteswapIf<std::endian::big>(i); }
 
-template<typename Int>
-constexpr Int byteswapIfLE(Int i) noexcept { return byteswapIf<std::endian::little>(i); }
+inline int32_t swap32IfBE( int32_t i )
+{
+	return( isLittleEndian() ? i : ( ( i & 0xff000000 ) >> 24 ) |
+					( ( i & 0x00ff0000 ) >> 8 )  |
+					( ( i & 0x0000ff00 ) << 8 )  |
+					( ( i & 0x000000ff ) << 24 ) );
+}
+
 
 } // namespace lmms
 

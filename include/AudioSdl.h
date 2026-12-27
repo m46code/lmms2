@@ -76,10 +76,10 @@ private:
 	void startProcessingImpl() override;
 	void stopProcessingImpl() override;
 
-	static void sdlAudioCallback(void* _udata, Uint8* _buf, int _len) noexcept;
+	static void sdlAudioCallback( void * _udata, Uint8 * _buf, int _len );
 	void sdlAudioCallback( Uint8 * _buf, int _len );
 
-	static void sdlInputAudioCallback(void* _udata, Uint8* _buf, int _len) noexcept;
+	static void sdlInputAudioCallback( void * _udata, Uint8 * _buf, int _len );
 	void sdlInputAudioCallback( Uint8 * _buf, int _len );
 
 	SDL_AudioSpec m_audioHandle;

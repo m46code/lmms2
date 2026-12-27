@@ -26,7 +26,6 @@
 
 #include <QFile>
 #include <QString>
-#include <algorithm>
 #include <memory>
 #include <sndfile.h>
 
@@ -67,7 +66,7 @@ auto decodeSampleSF(const QString& audioFile) -> std::optional<SampleDecoder::Re
 	if (!file.open(QIODevice::ReadOnly)) { return std::nullopt; }
 
 	sndFile = sf_open_fd(file.handle(), SFM_READ, &sfInfo, false);
-	if (!sndFile) { return std::nullopt; }
+	if (sf_error(sndFile) != 0) { return std::nullopt; }
 
 	auto buf = std::vector<sample_t>(sfInfo.channels * sfInfo.frames);
 	sf_read_float(sndFile, buf.data(), buf.size());
@@ -205,16 +204,17 @@ auto SampleDecoder::supportedAudioTypes() -> const std::vector<AudioType>&
 			sfFormatInfo.format = simple;
 			sf_command(nullptr, SFC_GET_SIMPLE_FORMAT, &sfFormatInfo, sizeof(sfFormatInfo));
 
-			auto it = std::ranges::find(types, sfFormatInfo.extension, &AudioType::extension);
+			auto it = std::find_if(types.begin(), types.end(),
+				[&](const AudioType& type) { return sfFormatInfo.extension == type.extension; });
 			if (it != types.end()) { continue; }
 
 			auto name = std::string{sfFormatInfo.extension};
-			std::ranges::transform(name, name.begin(), [](unsigned char ch) { return std::toupper(ch); });
+			std::transform(name.begin(), name.end(), name.begin(), [](unsigned char ch) { return std::toupper(ch); });
 
 			types.push_back(AudioType{std::move(name), sfFormatInfo.extension});
 		}
 
-		std::ranges::sort(types, {}, &AudioType::name);
+		std::sort(types.begin(), types.end(), [&](const AudioType& a, const AudioType& b) { return a.name < b.name; });
 		return types;
 	}();
 	return s_audioTypes;

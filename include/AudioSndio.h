@@ -75,7 +75,7 @@ public:
 private:
 	void startProcessingImpl() override;
 	void stopProcessingImpl() override;
-	void run() noexcept override;
+	void run() override;
 
 	struct sio_hdl *m_hdl;
 	struct sio_par m_par;

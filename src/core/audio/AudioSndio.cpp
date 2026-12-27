@@ -27,15 +27,16 @@
 
 #ifdef LMMS_HAVE_SNDIO
 
+#include <cstdlib>
 #include <QFormLayout>
 #include <QLineEdit>
-#include <cstdlib>
 
-#include "AudioEngine.h"
-#include "ConfigManager.h"
-#include "LcdSpinBox.h"
-#include "LmmsCommonMacros.h"
 #include "endian_handling.h"
+#include "LcdSpinBox.h"
+#include "AudioEngine.h"
+
+#include "ConfigManager.h"
+
 
 namespace lmms
 {
@@ -127,7 +128,7 @@ void AudioSndio::stopProcessingImpl()
 	stopProcessingThread( this );
 }
 
-void AudioSndio::run() noexcept LMMS_NONBLOCKING
+void AudioSndio::run()
 {
 	const auto framesPerAudioBuffer = audioEngine()->framesPerAudioBuffer();
 	const auto samplesPerAudioBuffer = framesPerAudioBuffer * channels();
@@ -137,7 +138,17 @@ void AudioSndio::run() noexcept LMMS_NONBLOCKING
 	while (AudioDevice::isRunning())
 	{
 		audioEngine()->renderNextBuffer({fbuf.data(), channels(), framesPerAudioBuffer});
-		toInt16(fbuf, ibuf); // No need to convert endianness since we initialized with SIO_LE_NATIVE
+
+		// Sndio doesn't speak float, so convert samples to signed int.
+		// While convertToS16() exists, it is intentionally not used
+		// here. There is no need to convert endian-ness since sndio was
+		// initialized with SIO_LE_NATIVE, and there's no reason to
+		// also convert to SampleFrame.
+		for (auto i = 0u; i < samplesPerAudioBuffer; ++i)
+		{
+			ibuf[i] = static_cast<int_sample_t>(AudioEngine::clip(fbuf[i]) * OUTPUT_SAMPLE_MULTIPLIER);
+		}
+
 		sio_write(m_hdl, ibuf.data(), ibuf.size() * sizeof(int_sample_t));
 	}
 }

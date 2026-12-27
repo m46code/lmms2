@@ -40,8 +40,6 @@
 #include "TrackContainer.h"
 #include "VstSyncController.h"
 
-#include <filesystem> // QTBUG-73263
-
 namespace lmms
 {
 
@@ -310,7 +308,7 @@ public:
 		return m_tempoModel;
 	}
 
-	void exportProjectMidi(const std::filesystem::path& filePath) const;
+	void exportProjectMidi(QString const & exportFileName) const;
 
 	inline void setLoadOnLaunch(bool value) { m_loadOnLaunch = value; }
 	SaveOptions &getSaveOptions() {
@@ -327,8 +325,6 @@ public:
 	const std::string& syncKey() const noexcept { return m_vstSyncController.sharedMemoryKey(); }
 
 	Metronome& metronome() { return m_metronome; }
-
-	void removeOldAutomatedValue(AutomatableModel* am);
 
 public slots:
 	void playSong();
