@@ -172,7 +172,7 @@ private:
 	struct ChannelChain
 	{
 		bool bypassed = false;
-		std::vector<FxSlot> slots;
+		std::vector<FxSlot> fxSlots;
 	};
 
 	ChannelChain& ensureChannel(std::uint32_t channelId);

@@ -291,15 +291,15 @@ std::uint32_t ReaperFxChain::addFx(std::uint32_t channelId, const std::string& p
 	slot.cpuEstimatePercent = (slot.format == "Built-in") ? 0.4f : 1.2f;
 	slot.pinRouting.configureStereo12();
 
-	ensureChannel(channelId).slots.push_back(std::move(slot));
-	return m_chains[channelId].slots.back().instanceId;
+	ensureChannel(channelId).fxSlots.push_back(std::move(slot));
+	return m_chains[channelId].fxSlots.back().instanceId;
 }
 
 bool ReaperFxChain::removeFx(std::uint32_t channelId, std::uint32_t instanceId)
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return false; }
-	auto& slots = it->second.slots;
+	auto& slots = it->second.fxSlots;
 	auto sit = std::find_if(slots.begin(), slots.end(),
 		[instanceId](const FxSlot& s) { return s.instanceId == instanceId; });
 	if (sit == slots.end()) { return false; }
@@ -311,7 +311,7 @@ std::uint32_t ReaperFxChain::duplicateFx(std::uint32_t channelId, std::uint32_t 
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return 0; }
-	auto& slots = it->second.slots;
+	auto& slots = it->second.fxSlots;
 	auto sit = std::find_if(slots.begin(), slots.end(),
 		[instanceId](const FxSlot& s) { return s.instanceId == instanceId; });
 	if (sit == slots.end()) { return 0; }
@@ -327,7 +327,7 @@ bool ReaperFxChain::moveFx(std::uint32_t channelId, std::size_t fromIndex, std::
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return false; }
-	auto& slots = it->second.slots;
+	auto& slots = it->second.fxSlots;
 	if (fromIndex >= slots.size() || toIndex >= slots.size()) { return false; }
 	if (fromIndex == toIndex) { return true; }
 
@@ -341,7 +341,7 @@ bool ReaperFxChain::moveFxUp(std::uint32_t channelId, std::uint32_t instanceId)
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return false; }
-	auto& slots = it->second.slots;
+	auto& slots = it->second.fxSlots;
 	for (std::size_t i = 0; i < slots.size(); ++i)
 	{
 		if (slots[i].instanceId == instanceId)
@@ -357,7 +357,7 @@ bool ReaperFxChain::moveFxDown(std::uint32_t channelId, std::uint32_t instanceId
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return false; }
-	auto& slots = it->second.slots;
+	auto& slots = it->second.fxSlots;
 	for (std::size_t i = 0; i < slots.size(); ++i)
 	{
 		if (slots[i].instanceId == instanceId)
@@ -373,7 +373,7 @@ FxSlot* ReaperFxChain::findFx(std::uint32_t channelId, std::uint32_t instanceId)
 {
 	auto it = m_chains.find(channelId);
 	if (it == m_chains.end()) { return nullptr; }
-	for (auto& s : it->second.slots)
+	for (auto& s : it->second.fxSlots)
 	{
 		if (s.instanceId == instanceId) { return &s; }
 	}
@@ -384,7 +384,7 @@ const FxSlot* ReaperFxChain::findFx(std::uint32_t channelId, std::uint32_t insta
 {
 	const auto* ch = findChannel(channelId);
 	if (!ch) { return nullptr; }
-	for (const auto& s : ch->slots)
+	for (const auto& s : ch->fxSlots)
 	{
 		if (s.instanceId == instanceId) { return &s; }
 	}
@@ -395,7 +395,7 @@ const std::vector<FxSlot>& ReaperFxChain::slotsForChannel(std::uint32_t channelI
 {
 	static const std::vector<FxSlot> kEmpty;
 	const auto* ch = findChannel(channelId);
-	return ch ? ch->slots : kEmpty;
+	return ch ? ch->fxSlots : kEmpty;
 }
 
 bool ReaperFxChain::setFxBypassed(std::uint32_t channelId, std::uint32_t instanceId, bool bypassed)
@@ -464,7 +464,7 @@ float ReaperFxChain::totalCpuEstimate(std::uint32_t channelId) const
 	const auto* ch = findChannel(channelId);
 	if (!ch || ch->bypassed) { return 0.0f; }
 	float sum = 0.0f;
-	for (const auto& s : ch->slots)
+	for (const auto& s : ch->fxSlots)
 	{
 		if (!s.bypassed)
 		{
@@ -629,11 +629,11 @@ bool ReaperFxChain::loadChainPreset(std::uint32_t channelId, const std::string& 
 
 	if (!sawHeader) { return false; }
 	auto& ch = ensureChannel(channelId);
-	if (replaceExisting) { ch.slots.clear(); }
+	if (replaceExisting) { ch.fxSlots.clear(); }
 	ch.bypassed = chainBypassed;
 	for (auto& s : loaded)
 	{
-		ch.slots.push_back(std::move(s));
+		ch.fxSlots.push_back(std::move(s));
 	}
 	if (outPresetName) { *outPresetName = presetName; }
 	return true;

@@ -130,6 +130,9 @@ private:
 	studio::FlexibleRouting* m_routing = nullptr;
 	studio::PatternCategory m_activeCategory = studio::PatternCategory::Pattern;
 	bool m_songMode = true;
+	studio::HybridAutomationEngine* m_automation = nullptr;
+	std::uint32_t m_activeTrackId = 0;
+	bool m_automationLanesViewOpen = false;
 
 	QPushButton* m_catPatternsBtn = nullptr;
 	QPushButton* m_catAudioBtn = nullptr;
