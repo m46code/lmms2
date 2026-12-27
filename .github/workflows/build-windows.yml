@@ -30,7 +30,7 @@ jobs:
             vcpkg-lmms-x-x64-
 
       - name: Install NSIS and ccache
-        run: choco install nsis ccache -y --no-progress
+        run: choco install nsis ccache ninja -y --no-progress
 
       - name: Detect Qt6 vs Qt5
         id: qt_detect
