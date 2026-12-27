@@ -5,7 +5,6 @@
  */
 
 #include "MediaBrowser.h"
-#include "MediaBrowser.moc"
 #include <QCheckBox>
 #include <QComboBox>
 #include <QDockWidget>
@@ -131,3 +130,5 @@ private:
 };
 
 } // namespace lmms::gui
+
+#include "MediaBrowser.moc"
