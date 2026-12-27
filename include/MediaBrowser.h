@@ -5,7 +5,6 @@
  * and drag-and-drop payload encoding are fully unit-testable in standalone C++17.
  */
 
-#include "MediaBrowser.moc"
 #ifndef LMMS_MEDIA_BROWSER_H
 #define LMMS_MEDIA_BROWSER_H
 
