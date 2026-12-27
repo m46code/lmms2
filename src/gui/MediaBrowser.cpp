@@ -5,7 +5,7 @@
  */
 
 #include "MediaBrowser.h"
-
+#include "MediaBrowser.moc"
 #include <QCheckBox>
 #include <QComboBox>
 #include <QDockWidget>
