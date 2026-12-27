@@ -60,7 +60,7 @@ set(LMMS_SRCS
 	core/ReaperFxChain.cpp
 	core/WindowWorkspace.cpp
 	core/UnifiedPreset.cpp
-	InstrumentPicker.cpp
+	core/InstrumentPicker.cpp
 	core/DeviceChainModel.cpp
 	core/Note.cpp
 	core/NotePlayHandle.cpp

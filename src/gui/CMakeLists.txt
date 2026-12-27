@@ -60,9 +60,9 @@ SET(LMMS_SRCS
 	gui/ThemeTweakerDialog.cpp
 	gui/GlobalThemeEditorDialog.cpp
 	gui/ElementThemeEditorDialog.cpp
-	InstrumentPickerDialog.cpp
-	gui/DeviceChainStrip.cpp
 	gui/ReaperFxChainDialog.cpp
+	gui/InstrumentPickerDialog.cpp
+	gui/DeviceChainStrip.cpp
 	gui/editors/PianoRoll.cpp
 	gui/editors/PositionLine.cpp
 	gui/editors/Rubberband.cpp
