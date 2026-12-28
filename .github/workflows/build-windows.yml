@@ -1,4 +1,4 @@
-﻿name: Build LMMS X (Windows x86_64 Installer + Portable)
+name: Build LMMS X (Windows x86_64 Installer + Portable)
 
 on:
   workflow_dispatch:
@@ -61,7 +61,8 @@ jobs:
       - name: Configure LMMS X (CMake + Ninja + vcpkg)
         shell: pwsh
         run: |
-          $qtFlag = if ("${{ steps.qt_detect.outputs.use_qt6 }}" -eq "true") { "-DWANT_QT6=ON" } else { "-DWANT_QT5=ON" }
+          $qtFlag = if ("${{ steps.qt_detect.outputs.use_qt6 }}" -eq "true") { "-DWANT_QT6=ON" }
+          else { "-DWANT_QT5=ON" }
           $isMiss = "${{ steps.cache-vcpkg.outputs.cache-hit }}" -ne "true"
           $manifestFlag = if ((Test-Path "vcpkg.json") -and $isMiss) {
             "-DVCPKG_MANIFEST_INSTALL=YES"

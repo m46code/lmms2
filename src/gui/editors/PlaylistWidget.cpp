@@ -941,7 +941,6 @@ void PlaylistWidget::dropEvent(QDropEvent* event)
 	QWidget::dropEvent(event);
 }
 
-} // namespace lmms::gui
 
 void PlaylistWidget::showMixerChannelContextMenu(std::uint32_t channelId, const QPoint& globalPos)
 {
@@ -1092,3 +1091,5 @@ void PlaylistWidget::keyPressEvent(QKeyEvent* event)
 	}
 	QWidget::keyPressEvent(event);
 }
+
+} // namespace lmms::gui
