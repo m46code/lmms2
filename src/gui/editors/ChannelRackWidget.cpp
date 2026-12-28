@@ -251,7 +251,7 @@ void ChannelRackWidget::rebuildView()
 		if (m_selectedGraphChannel == ch.id)
 		{
 			auto* gLabel = new QLabel(gMode == studio::GraphEditorMode::Velocity ? tr("VEL")
-				: (gMode == studio::GraphEditorMode::Pitch ? tr("PCH") : tr("PAN")));
+				: (gMode == studio::GraphEditorMode::FinePitch ? tr("PCH") : tr("PAN")));
 			gLabel->setStyleSheet("color: #F29F4B; font-size: 9px;");
 			row->addWidget(gLabel);
 		}
